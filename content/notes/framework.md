@@ -1,8 +1,9 @@
 ---
 title: "Building Business Models: A Framework v1-alpha"
-created: 2023-03-28 
-authors: [ theo-cox, rufuspollock]
+date: 2023-03-28
+authors: [ theo-cox, rufus-pollock]
 type: Blog
+layout: post
 ---
 
 Our [glossary](notes/glossary.md) outlines the key terms necesssary for understanding business model design. The diagram below gives a visual overview of how these concepts fit together in the design process:

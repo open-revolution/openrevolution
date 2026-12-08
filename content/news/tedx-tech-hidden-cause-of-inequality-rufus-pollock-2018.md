@@ -1,7 +1,9 @@
 ---
 title: "Digital Tech + Exclusive Ownership: the Hidden Source of Inequality and Instability"
-created: 2018-04-22
---- 
+date: 2018-04-22
+type: Blog
+layout: post
+---
 
 https://www.youtube.com/watch?v=6V6x7jySLvc&t=6s
 

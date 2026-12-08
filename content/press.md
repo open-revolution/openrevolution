@@ -6,6 +6,24 @@ This page is intended for journalists and those interested in writing about or s
 
 # Table of contents
 
+- [Contact](#contact)
+- [Announce](#announce)
+- [Synopses](#synopses)
+  - [One sentence](#one-sentence)
+  - [One paragraph](#one-paragraph)
+    - [Tech-y](#tech-y)
+  - [Long](#long)
+- [Bio](#bio)
+  - [1 Sentence](#1-sentence)
+  - [Short](#short)
+  - [Medium](#medium)
+  - [Long](#long-1)
+- [Images](#images)
+  - [Bio Picture](#bio-picture)
+  - [Cover](#cover)
+- [Links](#links)
+- [Other related project info](#other-related-project-info)
+
 # Contact
 
 See the [contact page][contact] or email <a href="mailto:rufus@openrevolution.net">`rufus@openrevolution.net`</a>
@@ -84,7 +102,7 @@ He holds a PhD in Economics and a double first in Mathematics from the Universit
 
 ## Bio Picture
 
-<div className="img-holder">
+<div class="img-holder">
   <img src="https://rufuspollock.com/images/Rufus_Pollock_square.jpeg" />
   <a href="https://rufuspollock.com/images/rufuspollock-high-res.jpg" >
   <br/>
@@ -92,18 +110,18 @@ He holds a PhD in Economics and a double first in Mathematics from the Universit
   </a>
 </div>
 
-<div className="img-holder">
+<div class="img-holder">
   <img src="https://rufuspollock.com/images/19933597778_bc072d208f.jpg"/><br />
   <a href="https://rufuspollock.com/images/rufuspollock-high-res02.jpg" >Click through for higher-res versions.</a>
 </div>
 
-<div className="img-holder">
+<div class="img-holder">
   <img src="https://rufuspollock.com/images/6.jpg"/>
 </div>
 
 ## Cover
 
-<img src="/img/open-revolution-cover.jpg" className="" alt="Open Revolution Cover" style={{height: "500px"}} />
+<img src="/img/open-revolution-cover.jpg"  alt="Open Revolution Cover" style="height: 500px" />
 <br />
 <a href="/img/open-revolution-cover.jpg">Click here for full resolution</a>
 

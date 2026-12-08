@@ -1,7 +1,8 @@
 ---
 title: "Open Information Funds: Strategy and Steps to their Creation"
-created: 2017-05-13
+date: 2017-05-13
 type: Blog
+layout: post
 ---
 
 How can we fund market driven research and innovation and have the resulting information freely and universally accessible for all to use, build on and share?

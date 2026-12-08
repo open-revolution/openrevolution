@@ -6,6 +6,18 @@ Some of our most frequently asked questions (FAQs).
 
 ## Table of Contents
 
+- [What is an open world?](#what-is-an-open-world)
+- [Where would the money for remuneration rights come from?](#where-would-the-money-for-remuneration-rights-come-from)
+  - [Example: Pharmaceuticals](#example-pharmaceuticals)
+  - [Example: Music](#example-music)
+- [Who would run the remuneration right fund and how would they allocate the funds?](#who-would-run-the-remuneration-right-fund-and-how-would-they-allocate-the-funds)
+- [Would the same entity that administers the remuneration fund also provide the service to the customer?](#would-the-same-entity-that-administers-the-remuneration-fund-also-provide-the-service-to-the-customer)
+- [How would we decide how much money to allocate to each remuneration right fund, and who would decide that?](#how-would-we-decide-how-much-money-to-allocate-to-each-remuneration-right-fund-and-who-would-decide-that)
+- [How would the money (for the remuneration fund) be collected](#how-would-the-money-for-the-remuneration-fund-be-collected)
+- [How would the free-rider problem be solved?](#how-would-the-free-rider-problem-be-solved)
+- [When we move to an Open world, what about the existing Patents and Copyrights?](#when-we-move-to-an-open-world-what-about-the-existing-patents-and-copyrights)
+- [What about international obligations? How feasible would it be for a WTO signatory country to move to remuneration rights?](#what-about-international-obligations-how-feasible-would-it-be-for-a-wto-signatory-country-to-move-to-remuneration-rights)
+
 ## What is an open world?
 
 An Open world is a world where all digital information is open, free for everyone to use, build on and share freely.

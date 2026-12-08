@@ -1,7 +1,9 @@
 ---
 title: "Diane Coyle's Enlightened Economist Review of the Open Revolution"
-created: 2018-07-13
+date: 2018-07-13
 authors: [rufus-pollock]
+type: Blog
+layout: post
 ---
 
 Diane Coyle, the Bennett Professor of Public Policy at the University of Cambridge, has written a [nice review of the Open Revolution on the Enlightened Economist blog][rev].

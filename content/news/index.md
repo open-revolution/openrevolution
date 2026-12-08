@@ -1,8 +1,12 @@
 ---
 title: News
-layout: simple
-data:
-  - blogs
 ---
 
-<BlogsList blogs={blogs}/>
+```list
+from: /
+where:
+  type: Blog
+sort: date desc
+media: none
+fields: [title, date, description]
+```

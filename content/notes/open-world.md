@@ -67,7 +67,7 @@ graph TD
     4. Individual voluntarism
       * Very limited scale. Rewarding for individuals and a way to motivate engagement (more fun to build buildings than work on building regulations)
     5. Open business models: complementary goods ("fries and ketchup")
-      * Very limited again in scale. Also in terms of what we can do: not much we can do to help -- maybe subsidies. In addition, they will be massively helped by remuneration rights => focus on the state option.
+      * Very limited again in scale. Also in terms of what we can do: not much we can do to help -- maybe subsidies. In addition, they will be massively helped by remuneration rights =&gt; focus on the state option.
 
 (1) is the only option to realise the goal
 
@@ -75,7 +75,7 @@ graph TD
 
 Why? It is states who have the means to provide collective funding and the governance systems to manage the legitimate distribution of those monies. [For more: see the book!]
 
-=> We need to a new policy at state level [to create open info funds etc]
+=&gt; We need to a new policy at state level [to create open info funds etc]
 
 ### Part II - State Level Implementation
 
@@ -127,9 +127,9 @@ The natural expansion logic is by country -- that way there are more and more pe
 
 > Comment: don't have to do incremental approach. Can go for "all in one" option with a global treaty. [cf. discussions with Jamie]
 
-=> We need a pilot or a global treaty
+=&gt; We need a pilot or a global treaty
 
-=> Policy change in one country or in one treaty
+=&gt; Policy change in one country or in one treaty
 
 ### Part III - A Pilot (or a Treaty)
 
@@ -165,7 +165,7 @@ To achieve practical change (B):
 2. Engagement with key policy-makers
 3. Create winning coalition for change (grow a pro group and reduce the anti group)
 
-To do this => build a movement.
+To do this =&gt; build a movement.
 
 > Comment: [importance of the narrative level] You can't just go in on the practical level, you need a context, a societal narrative. This creates the receptivity in policy-makers as well as the groundswell of support.
 
@@ -175,7 +175,7 @@ To do this => build a movement.
 
 * Goal and vision
 
-* "Leaders" => Vanguard
+* "Leaders" =&gt; Vanguard
   * Spread Message
   * Enroll others
   * Coordinate

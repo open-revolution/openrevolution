@@ -1,7 +1,9 @@
 ---
 title: "Talk at The Open Research Week 2021: The Open Revolution - Making a radically fairer and free future"
-created: 2021-02-09
+date: 2021-02-09
 authors: [rufus-pollock]
+type: Blog
+layout: post
 ---
 
 As part of The Open Research Week 2021 I presented my talk *The Open Revolution: Making a radically fairer and free future*. This event was hosted as a collaboration between the University of Liverpool, Liverpool John Mores University and Edge Hill University in February 2021.

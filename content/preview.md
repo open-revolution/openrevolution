@@ -4,6 +4,27 @@ title: Book Preview
 
 # Table of Contents
 
+- [Monopolising your attention](#monopolising-your-attention)
+  - [Openness and restoration of freedom and opportunity: free enterprise, free markets, free choice](#openness-and-restoration-of-freedom-and-opportunity-free-enterprise-free-markets-free-choice)
+- [Open Medicines](#open-medicines)
+  - [We have patents for a reason](#we-have-patents-for-a-reason)
+  - [But we have better open-compatible options for funding innovation](#but-we-have-better-open-compatible-options-for-funding-innovation)
+  - [This means more for everyone](#this-means-more-for-everyone)
+- [Robots and the Future of Work](#robots-and-the-future-of-work)
+  - [Robots should be wonderful - no more boring jobs!](#robots-should-be-wonderful---no-more-boring-jobs)
+  - [But who owns the robots?](#but-who-owns-the-robots)
+  - [Robots are owned by the few](#robots-are-owned-by-the-few)
+  - [Robots are made of information – not steel](#robots-are-made-of-information--not-steel)
+  - [Opening up information would democratise the robot revolution](#opening-up-information-would-democratise-the-robot-revolution)
+- [An Open World](#an-open-world)
+  - [The fundamental choice between open and closed](#the-fundamental-choice-between-open-and-closed)
+  - [Open means abundance for everyone](#open-means-abundance-for-everyone)
+  - [Is this too good to be true? (Something for nothing?)](#is-this-too-good-to-be-true-something-for-nothing)
+  - [Information is different because it is costlessly copyable](#information-is-different-because-it-is-costlessly-copyable)
+  - [We need to pay for the first copy – and we can open-compatibly](#we-need-to-pay-for-the-first-copy--and-we-can-open-compatibly)
+  - [It's about the rules not the technology](#its-about-the-rules-not-the-technology)
+  - [Choose open not closed](#choose-open-not-closed)
+
 # Monopolising your attention
 
 In 2015 researchers showed that Google could change an election. All they needed to do was tweak their algorithm to change what you found when you searched for a politician. Previously, in 2012 a different research group had shown that subtly shifting the contents of your Facebook newsfeed could make you happier or sadder or make you more likely to vote.

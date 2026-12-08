@@ -1,11 +1,12 @@
 ---
 title: "A starting point for comparing incentive models"
-created: 2023-03-21 
-authors: [ theo-cox, rufuspollock]
+date: 2023-03-21
+authors: [ theo-cox, rufus-pollock]
 type: Blog
+layout: post
 ---
 
-Having outlined the different archetypal models in our [prior blog](/summary-past-work.md), it’s time to compare them. The table below shows the comparisons we undertook during an internal brainstorming session, showing how the models stack up against one another across a variety of metrics:
+Having outlined the different archetypal models in our [prior blog](/notes/summary-past-work), it’s time to compare them. The table below shows the comparisons we undertook during an internal brainstorming session, showing how the models stack up against one another across a variety of metrics:
 
 ![Screenshot 2023-03-21 155927](https://user-images.githubusercontent.com/72795023/226667642-795e2cb8-0290-4f93-b5a9-cdbaef8b831d.png)
 

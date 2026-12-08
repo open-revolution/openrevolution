@@ -1,6 +1,5 @@
 ---
-id: rufuspollock
-name: Rufus Pollock
+title: Rufus Pollock
 avatar: /img/rufus.jpg
 ---
 

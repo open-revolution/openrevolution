@@ -1,8 +1,9 @@
 ---
 title: The Unlikely Convergence of Baking and Mechanism Design
-created: 2023-01-18
-authors: [theo-cox, rufuspollock]
+date: 2023-01-18
+authors: [theo-cox, rufus-pollock]
 type: Blog
+layout: post
 ---
 
 We hope that you've already read our blog on the iunlikely convergence between [mechanism design and baking bread](/notes/mechanisms-bread). The diagram below gives some insight into the background brainstorming which supported the writing process, and serves as useful background on thrust of the analogy.

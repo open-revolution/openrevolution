@@ -1,8 +1,9 @@
 ---
 title: The Unlikely Convergence of Baking and Mechanism Design
-created: 2023-01-23 
+date: 2023-01-23
 authors: [theo-cox]
 type: Blog
+layout: post
 ---
 
 ### What creating the perfect loaf can teach us about incentivizing the production and distribution of digital goods

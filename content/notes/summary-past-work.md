@@ -1,8 +1,9 @@
 ---
 title: "All our previous analyses of model types for incentivizing the production and distribution of data and information"
-created: 2023-03-13 
-authors: [ theo-cox, rufuspollock]
+date: 2023-03-13
+authors: [ theo-cox, rufus-pollock]
 type: Blog
+layout: post
 ---
 
 We have engaged in a variety of work over the years on the economics of data and information goods. We’ve been particularly interested in the question of mechanism design to incentivize data generation and sharing. As we’ve approached the problem of mechanism design in a number of contexts now, we’re consolidating the outputs of our work as a first step to creating a general guide to mechanism design in the data economy.
@@ -34,36 +35,42 @@ The report includes the following table, giving more detail on these models:
    <th>Grants</th>
    <td>A mechanism which funds medical R&D through unconditional, upfront funding. Grants are unconditional in that there is no direct conditioning of payment on outputs or outcomes, i.e. the researcher is paid irrespective of what their research produces. They are upfront in that the researcher is paid or promised payment prior to the work being done. Almost all university research is grant-based, and grants account for a good portion of all research funding and the majority of funding for basic research.</td>
    <td>
-     - Direct grants to companies, especially in low-income countries
-     - Traditional research grants to universities
+    <ul>
+      <li>Direct grants to companies, especially in low-income countries</li>
+      <li>Traditional research grants to universities</li>
+    </ul>
    </td>
   </tr>
   <tr>
    <th>Monopoly rights</th>
    <td>A mechanism which funds medical R&D by granting innovators a temporary monopoly (a patent) for a new discovery (such as a drug), and which allows them to set prices at the profit maximising point rather than health impact maximising point or linked to cost of research and manufacture. There are many small variations that can be made to improve an essentially monopoly rights based mechanism. We have included all such proposals under monopoly rights.</td>
    <td>
-    - Bulk buying
-    - Compulsory licensing
-    - Equitable access licences (EAL)
-    - Foreign filing licence approach (FFL)
-    - Patent buyouts
-    - Patent donations
-    - Regulatory harmonization
-    - Differential pricing
-    - Patent pools
-    - Transferable Fast Track (TFT)
-    - Transferable Intellectual Property Rights (TIPR)
-    - Volume-based pricing
+    <ul>
+      <li>Bulk buying</li>
+      <li>Compulsory licensing</li>
+      <li>Equitable access licences (EAL)</li>
+      <li>Foreign filing licence approach (FFL)</li>
+      <li>Patent buyouts</li>
+      <li>Patent donations</li>
+      <li>Regulatory harmonization</li>
+      <li>Differential pricing</li>
+      <li>Patent pools</li>
+      <li>Transferable Fast Track (TFT)</li>
+      <li>Transferable Intellectual Property Rights (TIPR)</li>
+      <li>Volume-based pricing</li>
+    </ul>
    </td>
   </tr>
   <tr>
    <td><strong>Prizes</strong></td>
    <td>A mechanism which funds medical R&D through pre-defined payments for specific one-off innovations or interim achievement, for example a new vaccine for HIV, or a new drug for Hepatitis C.</td>
    <td>
-   - End prizes
-    - Milestone prizes
-    - Tournaments
-    - Advanced Market/Purchase Commitments (AMC/APCs)
+    <ul>
+      <li>End prizes</li>
+      <li>Milestone prizes</li>
+      <li>Tournaments</li>
+      <li>Advanced Market/Purchase Commitments (AMC/APCs)</li>
+    </ul>
    </td>
   </tr>
   <tr>

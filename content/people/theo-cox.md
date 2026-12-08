@@ -1,6 +1,5 @@
 ---
-id: theo-cox
-name: Theo Cox
+title: Theo Cox
 avatar: /assets/Theo-cropped-1.jpeg
 ---
 

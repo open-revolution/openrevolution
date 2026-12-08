@@ -1,9 +1,11 @@
 ---
 title: "The Monopolists are Happy"
-created: 2018-07-04
+date: 2018-07-04
 slug: the-monopolists-are-happy
 authors: [rufus-pollock]
 link: https://www.freitag.de/autoren/der-freitag/die-monopolisten-freuen-sich
+type: Blog
+layout: post
 ---
 
 The Open Revolution is covered in [Der Freitag under the title "The Monopolists are Happy"][link]:

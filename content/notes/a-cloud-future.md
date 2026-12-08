@@ -1,7 +1,8 @@
 ---
 title: A Cloud Future? Is the current trend to cloud unstoppable or is it about to reverse?
-created: 2016-12-13 
+date: 2016-12-13
 type: Blog
+layout: post
 ---
 
 The move to the cloud is driven largely by continuing improvements in network reliability, bandwidth and latency -- which provide a good user experience when connecting over the network -- and the economies of scale in hosting and deployment. Whether these trends will continue is an open question. In particular, it is unclear whether the current increase in the coupling of software and service will continue.

@@ -2,7 +2,7 @@
 title: "Designing Digital Business Models for Public Interest Software, Content and Data"
 created: 2023-05-03
 authors:
-  - rufuspollock
+  - rufus-pollock
   - theo-cox
 ---
 
@@ -21,4 +21,4 @@ Why did we create this guide? Because digital goods are needed and we're not goo
 
 Need to start with diginomics 101 because digital goods have different rules to "normal" (physical) goods.
 
-<iframe width="540" height="305" src="https://1ebb0834.sibforms.com/serve/MUIEABue5qoZOeuzpfno5a4oxpNQt_srgeLesWr0bR3kazMdy2PZk-mTGluyNv5KTLbR5N81ZXUmUaaWFqfPCLWK4BrXtnCAec7VDUKrWtHs_Gyjn6k2TmARF-rGkkV5YCmrYB7DUUaPPxLbfndAYMusnJ0PRuf2r0tDueu0NHXfxMcahDJ2HxxUV0VUpKn1ubLoIrrc4hLMOChl" frameBorder="0" scrolling="auto" allowFullScreen className="block h-[350px] sm:h-[300px] -ml-8 -mt-8 -z-50 sm:-ml-12 w-full border-0 overflow-hidden"></iframe>
+<iframe style="height: 305px" width="540" height="305" src="https://1ebb0834.sibforms.com/serve/MUIEABue5qoZOeuzpfno5a4oxpNQt_srgeLesWr0bR3kazMdy2PZk-mTGluyNv5KTLbR5N81ZXUmUaaWFqfPCLWK4BrXtnCAec7VDUKrWtHs_Gyjn6k2TmARF-rGkkV5YCmrYB7DUUaPPxLbfndAYMusnJ0PRuf2r0tDueu0NHXfxMcahDJ2HxxUV0VUpKn1ubLoIrrc4hLMOChl" frameBorder="0" scrolling="auto" allowFullScreen class="block h-[350px] sm:h-[300px] -ml-8 -mt-8 -z-50 sm:-ml-12 w-full border-0 overflow-hidden"></iframe>

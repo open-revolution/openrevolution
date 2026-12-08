@@ -1,8 +1,9 @@
 ---
 title: "Why study diginomics?"
-created: 2023-04-28 
-authors: [ theo-cox, rufuspollock]
+date: 2023-04-28
+authors: [ theo-cox, rufus-pollock]
 type: Blog
+layout: post
 ---
 
 

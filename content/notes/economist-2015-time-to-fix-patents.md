@@ -1,4 +1,3 @@
-
 ---
 title: "Economist Article: Time to Fix Patents"
 created: 2015-08-08

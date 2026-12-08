@@ -1,10 +1,12 @@
 ---
 title: "Intellectual property as theft"
-created: 2018-06-21
+date: 2018-06-21
 slug: intellectual-property-as-theft
 authors: [elightenmenteco]
 imagePath: intellectual-property-as-theft.png
 link: "http://www.enlightenmenteconomics.com/blog/index.php/2018/06/intellectual-property-as-theft/"
+type: Blog
+layout: post
 ---
 
 

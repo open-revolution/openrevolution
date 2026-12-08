@@ -1,8 +1,9 @@
 ---
 title: "Digital goods ecosystems"
-created: 2023-03-23 
-authors: [ theo-cox, rufuspollock]
+date: 2023-03-23
+authors: [ theo-cox, rufus-pollock]
 type: Blog
+layout: post
 ---
 
 The production and supply of digital goods is a matter of more than just a single organization. It's better to think of digital goods _ecosystems_ when considering the flow of goods and of value. The diagram below gives a brief summary of how such an ecosystem might function, outlining the dfifferent ways suppliers can be compensated and how value flows.

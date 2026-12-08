@@ -1,8 +1,9 @@
 ---
 title: "Three Economic Ages: Agriculture, Industrial, Information"
-created: 2015-08-20
+date: 2015-08-20
 updated: 2016-12-08
 type: Blog
+layout: post
 ---
 
 We talk about the agricultural revolution and the industrial revolution. And now we have the information revolution. The agricultural revolution happened approx 8,000 years ago. the industrial approx 250 years ago. The information revolution is happening now.[^1]

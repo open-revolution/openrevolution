@@ -1,6 +1,6 @@
 ---
 created: 2016-12-13
-authors: [ rufuspollock ]
+authors: [ rufus-pollock ]
 ---
 
 # Why classic markets struggle to produce, allocate and distribute information goods

@@ -40,7 +40,7 @@ Open means everyone has the freedom to use, build on and share the information.
 
 Public: ...
 
-=> Realizing the better outcome - the power and the possibility of open knowledge - will not be easy. It will take dedication and ambition, focus as well as breadth of vision, discerning collaboration and gradual scale.
+=&gt; Realizing the better outcome - the power and the possibility of open knowledge - will not be easy. It will take dedication and ambition, focus as well as breadth of vision, discerning collaboration and gradual scale.
 
 * What
 * Why
@@ -194,7 +194,7 @@ A commitment to open knowledge means a commitment to:
 - Open minds: the purpose of digital technology is to support and enrich our lives. Information and technology on their own are of no value in themselves, their value comes from the well-being and wisdom they create and enable. Most importantly, a commitment to open knowledge is a commitment to use open information and open infrastructure to create "open minds", to develop freedom, self-expression, understanding, tolerance and insight that enriches individuals and societies.
 
 
-Agriculture age: productivity change in food production. But limited and after the initial burst slow (if any). No economies of scale (much) => population growth, rent extraction and social stratification => cities and states.
+Agriculture age: productivity change in food production. But limited and after the initial burst slow (if any). No economies of scale (much) =&gt; population growth, rent extraction and social stratification =&gt; cities and states.
 
 Industrial age: specialization, economies of scale, capital (machines). Sustained productivity growth across all sectors. Focused on the physical. Making "things"
 
@@ -237,7 +237,7 @@ This digital world, built around bits, will continue to evolve at its own frenet
 - Non-rival is natural - open should be the default: In the digital world, the natural state for information is to be shared (openly)
 - But, short-term, closure and control are king - the biggest bucks (short-term) are made through closure and control
 
-=> Realizing the better outcome - the power and the possibility of open knowledge - will not be easy. It will take dedication and ambition, focus as well as breadth of vision, discerning collaboration and gradual scale.
+=&gt; Realizing the better outcome - the power and the possibility of open knowledge - will not be easy. It will take dedication and ambition, focus as well as breadth of vision, discerning collaboration and gradual scale.
 
 ---
 
