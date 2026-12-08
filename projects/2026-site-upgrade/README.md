@@ -1,0 +1,17 @@
+---
+title: Open Revolution Site Upgrade — 2026
+type: project
+description: Move openrevolution.net to Flowershow Cloud, improve its content and layout, and give it a much better design.
+created: '2026-12-08'
+owner: rufus
+status: active
+tracker: beads
+beads:
+- openrev-ly4
+---
+
+# Open Revolution Site Upgrade — 2026
+
+Three tracks: port the site to Flowershow Cloud, plan its content and layout, then design the new look once the brief is agreed.
+
+Tasks: this repository's Beads, epic `openrev-ly4` (`bd show openrev-ly4`). Plans and notes for the upgrade go in this folder.
