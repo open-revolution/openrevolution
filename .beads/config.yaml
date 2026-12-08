@@ -74,3 +74,5 @@
 # sync.remote: "git+https://github.com/open-revolution/openrevolution.git"
 export:
     auto: false
+sync:
+    remote: "git+https://github.com/open-revolution/openrevolution.git"
