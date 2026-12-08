@@ -45,7 +45,7 @@ Criteria:
 
 - Name stays Open Revolution. Diginomics is a part of it, not a rival name.
 - The book is no longer the landing page; it moves to `/book`.
-- Sign-ups and paid courses are not a priority now.
+- Paid courses are not a priority now. Collecting emails is welcome where it is light: always optional, never a wall in front of reading.
 - Runs on Flowershow Cloud: Markdown, raw HTML, Tailwind and `custom.css`. No custom app.
 - The repository is public: nothing private goes in it, and meeting transcripts are sources, never pages.
 
@@ -151,12 +151,12 @@ After launch this grows into the full guide (the second course planned in 2023):
 
 ### Book (`/book`)
 
-1. Cover, one paragraph, and three buttons: read online, download (PDF, ePub), buy (paperback, Kindle).
+1. Cover, one paragraph, and three buttons: read online, download (PDF, ePub), buy (paperback, Kindle). The download button opens a short step: "Leave your email to hear about new work (optional)", with a plain "No thanks, just download" link beside it. Downloads are counted either way, so the site has a real figure to quote.
 2. Contents: the 13 chapters, each a link.
 3. What people say: all nine testimonials, plus the Diane Coyle review and the Economist interview.
 4. About the author; press kit link.
 
-Chapter pages are plain reading pages with previous/next links. The book's 33 footnotes carry across.
+The online book is a first-class edition, not a preview: chapter pages are set as carefully as a printed book, straight from the Markdown, with previous/next links. The book's 33 footnotes carry across.
 
 ### Library (`/library`)
 
@@ -207,12 +207,13 @@ The three redirects the migration added (`/news/index`, `/notes/index`, `/faqs`)
 
 If launch is slipping, cut in this order and ship: the Library's grouping (launch with plain lists); home sections 4 and 5; the Vision opening (launch with `/preview` lightly edited); the FAQ review. The book online, the lessons, the Funding first version and the redirects are not cut.
 
-**After launch, in batches** (each is AI-drafted from the sources and edited by Rufus):
+**In batches, alongside and after launch** (each is AI-drafted from the sources and edited by Rufus). Batch 0 comes first and does not wait for launch:
 
 | Batch | What | Sources |
 |---|---|---|
-| 1 | The full funding guide: model pages, decision guide, emissions-data case | 2023 course outline and diagrams, the notes, the 2022 report on incentives for sharing environmental data, session transcripts (as sources only) |
-| 2 | Medicines | iMed project material (about 80,000 words), with `imedproject.org` then redirected here |
+| 0 | An inventory of everything there is: Drive folders, the 2022–23 project reports, session recordings and transcripts, diagrams, repositories. Kept private, outside this repository; each item marked publish, use as source, or leave | Rufus's and Theo's Drive folders, Excalidraw, local repositories |
+| 1 | The full funding guide: model pages, decision guide, emissions-data case | 2023 course outline and diagrams, the notes, the 2022–23 reports on business models and incentives for environmental data (what can be published from them needs checking first), session transcripts (as sources only) |
+| 2 | Funding by area: medicines first, then software, academic papers and research, data, and music and other content. Each area gets the same treatment in detail: how it is funded today, what goes wrong, the open alternative and how it would be paid for | iMed project material (roughly 80,000 words) for medicines, with `imedproject.org` then redirected here; the book's chapters and offcuts, the notes and the 2022–23 project work for the others |
 | 3 | Book offcuts as essays and cases | Cutting-room floor, attic and bits-and-pieces files (about 60,000 words, some overlapping the book) |
 | 4 | Talks and slides | 2021 talks, incentive-model slides |
 
@@ -240,6 +241,7 @@ Small fixes carried along: "Audry Tang" is corrected to "Audrey Tang"; the publi
 
 **Constraints:**
 
+- The `/funding` area pages (medicines, software, papers, data, content) share one template, so the set reads as a series.
 - Flowershow Cloud: Markdown pages, raw HTML with Tailwind, `custom.css`, `layout: plain` for full-width pages, a custom footer. Scripts do not run inside Markdown pages.
 - Reading comes first: line length, type size and contrast are judged on a phone as well as a desktop.
 - Existing assets: the book cover, author photos, the TEDx video, the course diagrams. The Excalidraw sketches are a possible house style for diagrams.
@@ -257,6 +259,7 @@ Small fixes carried along: "Audry Tang" is corrected to "Audrey Tang"; the publi
 ## Ideas offered (parked)
 
 - A paid course or cohort.
+- Asking for an email before the course lessons or the funding guide (for now only the book download asks, and optionally).
 - An EPUB of the course and of the funding guide.
 - Merging Leaders into this site.
 - Search across the book and Library, and tags by topic (medicines, music, data, software).
