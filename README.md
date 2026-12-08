@@ -1,3 +1,3 @@
 # Open Revolution
 
-Source for https://openrevolution.net. The site is the `content/` folder, published with [Flowershow](https://flowershow.app).
+Source for https://openrevolution.net. The site is published from the repository root with [Flowershow](https://flowershow.app).

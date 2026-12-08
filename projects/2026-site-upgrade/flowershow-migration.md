@@ -6,7 +6,7 @@ created: '2026-12-08'
 
 # Flowershow Cloud migration — cutover note
 
-The port is on branch `claude/flowershow-cloud-9a0f46`. A preview is at https://openrevolution-preview-rufuspollock.flowershow.me (published from `content/` with the `fl` CLI, Free plan). The live site is untouched. Task: `openrev-ly4.1`.
+The port is on branch `claude/flowershow-cloud-9a0f46`. A preview is at https://openrevolution-preview-rufuspollock.flowershow.me (published from the repository root with the `fl` CLI, Free plan). The live site is untouched. Task: `openrev-ly4.1`.
 
 ## Hosting today
 
@@ -16,15 +16,15 @@ The port is on branch `claude/flowershow-cloud-9a0f46`. A preview is at https://
 
 ## The new setup
 
-- **Site root is `content/`**, set as "Root directory" when connecting the repository in Flowershow. `projects/`, `AGENTS.md`, `.beads/`, `brevo-assets/` and anything else outside `content/` are never read. The root `config.json` still excludes `/projects` as a backstop in case the root directory is ever unset.
-- Site settings are in `content/config.json`, styling in `content/custom.css`, the footer in `content/_footer.html` (Premium).
-- Not public today, so excluded: `content/full-summary.md` (committed locally, never deployed) and `content/SCRATCH.md`. To publish the summary, remove its line from `contentExclude`.
+- **Site root is the repository root**, so Flowershow needs no "Root directory" setting. `contentExclude` in `config.json` keeps `projects/`, `changelog/`, `brevo-assets/`, `AGENTS.md`, `CLAUDE.md`, `README.md` and the dot folders off the site. Anything else added to the repository is published. (`README.md` would also compete with `index.md` for the home page.)
+- Site settings are in `config.json`, styling in `custom.css`, the footer in `_footer.html` (Premium).
+- Not public today, so excluded: `full-summary.md` (committed locally, never deployed) and `SCRATCH.md`. `/content` is excluded too, because an untracked `content/SCRATCH.md` stays behind in the main checkout after the merge. To publish the summary, remove its line from `contentExclude`.
 
 ## Cutover
 
 1. In the Cloudflare dashboard, open Workers & Pages → `openrevolution` and note the last good deployment and whether it builds from Git. Pause automatic deployments if it does.
 2. Merge the branch into `main` and push.
-3. In Flowershow, create a site from `open-revolution/openrevolution`, branch `main`, root directory `content`, and put it on Premium. Check it on its `flowershow.me` address.
+3. In Flowershow, create a site from `open-revolution/openrevolution`, branch `main`, with the root directory left empty, and put it on Premium. Check it on its `flowershow.me` address.
 4. In the site's Settings → Access → Custom Domain, add `openrevolution.net`. Add the TXT record if Flowershow asks for one.
 5. In Cloudflare, remove `openrevolution.net` from the Pages project's custom domains, then set the `@` record to the A record Flowershow shows. Write down the old record first. Use "DNS only" until the certificate is issued. Leave the MX and TXT records alone, and keep the `www` redirect (its own record stays proxied).
 6. Run the URL check below against `https://openrevolution.net`.
@@ -35,9 +35,9 @@ Delete the new `@` record and add `openrevolution.net` back under the Pages proj
 
 ## URL check (2026-12-08)
 
-Every public URL on the live site was requested: 78 pages and 70 files returned 200, and each has a file at the same path in `content/`. Every page was also rendered through Flowershow's own Markdown pipeline (local source, `fd5594db`) and compared with the live HTML: text, links, heading anchors, images and embeds match, apart from the changes listed here. The home, Diginomics, Get Involved and FAQ pages were checked at 1280px and 375px in a local mock using Flowershow's theme CSS.
+Every public URL on the live site was requested: 78 pages and 70 files returned 200, and each has a file at the same path in the repository. Every page was also rendered through Flowershow's own Markdown pipeline (local source, `fd5594db`) and compared with the live HTML: text, links, heading anchors, images and embeds match, apart from the changes listed here. The home, Diginomics, Get Involved and FAQ pages were checked at 1280px and 375px in a local mock using Flowershow's theme CSS.
 
-**On the preview:** 148 of the 152 paths checked return 200, and files match live in size, including the PDF and ePub. The other four are `/search.json` and two `/_flowershow/*` files (old app parts) and `/full-summary` (excluded; 404 on live too). `/faq/` and `/news/` work with the trailing slash. `/projects`, `/full-summary`, `/SCRATCH` and `/AGENTS` return 404; `projects/` was never uploaded, so this does not test the `contentExclude` backstop. No page in the sitemap scrolls sideways at 375px. News, the A-Z index, author photos, Mermaid diagrams, the mobile menu and the sign-up form embeds were checked by eye.
+**On the preview:** 148 of the 152 paths checked return 200, and files match live in size, including the PDF and ePub. The other four are `/search.json` and two `/_flowershow/*` files (old app parts) and `/full-summary` (excluded; 404 on live too). `/faq/` and `/news/` work with the trailing slash. After the move to the repository root, `projects/` pages and their `.md` files, `AGENTS.md`, `README.md`, `.beads/` and `brevo-assets/` were requested and all return 404, so `contentExclude` works (tested with the `fl` CLI; repeat it on the GitHub-connected site). No page in the sitemap scrolls sideways at 375px. News, the A-Z index, author photos, Mermaid diagrams, the mobile menu and the sign-up form embeds were checked by eye.
 
 **Still to check once the site is on Premium:** the custom footer and the favicon, which the Free plan ignores.
 
