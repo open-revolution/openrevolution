@@ -1,0 +1,48 @@
+id,title,kind,date,size,where,part,state,plan,notes
+B1,The Open Revolution (book),Markdown,2018,34k words,local: data-revolution/v2/open-revolution.md,Book,finished,publish,13 chapters and 33 footnotes; goes online at /book
+B2,Book root drafts and extra chapters,Markdown,2016-2018,126k words,local: data-revolution/ (root),Library,drafts,source,Overlaps the book; includes genome android music drugs maps trials internet chapters
+B3,Cutting-room floor,Markdown,2017-2018,9.7k words,local: data-revolution/cutting-room-floor.md,Library,drafts,source,Batch 3: pick pieces that stand alone
+B4,Attic,Markdown,2016-2018,28.7k words,local: data-revolution/attic/,Library,drafts,source,Batch 3
+B5,Bits and pieces (13 essays),Markdown,2016-2018,21k words,local: data-revolution/bits-and-pieces/,Library,drafts,source,Capitalism and the digital; end of free markets; dream of the internet is dying; future of work; how to fix Facebook; information coops; open news
+S1,Site pages (platformnomics; remuneration-rights; kronos-effect; faq; preview; press),Markdown,2018-2023,25k words,repo: content/,Various,published,publish,See the brief's content table
+S2,News posts (13),Markdown,2018-2023,,repo: content/news/,Library,published,publish,URLs unchanged
+S3,Notes (41),Markdown,2017-2023,,repo: content/notes/,Library,published notes,publish,Strongest: concepts; comparing-models; mechanisms-bread; summary-past-work; open-world; open-world-manifesto; digital-goods-are-different; why-diginomics
+C1,Diginomics 101 lessons (welcome plus 7),Markdown,2023,9.4k words,local: life-itself/brevo-utils/diginomics-101/,Diginomics,finished,publish,Needs email-to-web edit; images in brevo-assets
+C2,Diginomics 101 email course v0.3,Google Doc,2023-06,9.7k words,Drive: Diginomics P2209 / Content,Diginomics,finished,source,Check against C1 for anything dropped
+C3,Diginomics 101 course v0.1 and v0.2 and Jan 2023 draft,Google Docs,2023-01 to 2023-05,,Drive: Diginomics P2209 / Content,Diginomics,drafts,source,Earlier versions
+C4,Promo copy; front page copy; next course sign-up text,Google Docs,2023-05 to 2023-07,,Drive: Diginomics P2209 / Content,Diginomics,finished,source,Copy for the course landing page
+C5,Diginomics 101 feedback form,Google Form,2023-06,,Drive: Diginomics P2209 / Content,Diginomics,live?,leave,Responses not read
+D1,Diginomics project README (SCQA and strategy),Google Doc,2023-04,3.3k words,Drive: Diginomics P2209,About,finished,source,Internal brief; not for publishing as it stands
+D2,Diginomics SCQA; sprint Jan 2023; content sheet,Google Docs and Sheet,2023-01 to 2023-05,,Drive: Diginomics P2209,About,working,source,Planning material
+D3,Terminology definitions (two versions),Google Docs,2023-03 to 2023-04,1.7k words,Drive: Diginomics P2209 / Content and EF project / Business Model,Funding,draft,publish,Glossary of the five model types; base for a glossary page
+D4,Why data is different (draft and past content),Google Docs,2023-04,,Drive: Diginomics P2209 / Content,Diginomics,draft,source,Compare with the note digital-goods-are-different
+D5,Mechanism design and baking bread (blog; marked done),Google Doc,2023-03,,Drive: Diginomics P2209 / Content,Funding,finished,publish,Compare with the note mechanisms-bread already on the site
+D6,Scratch including Twitter essays,Google Doc,2023-04,,Drive: Diginomics P2209 / Content,Library,rough,source,
+D7,Incentive model slides,Google Slides,2023-03,,Drive: Diginomics P2209,Funding,finished?,source,Diagrams may be reusable
+D8,Course slide images (cost of first copy; access vs innovation),PDF and PNG,2023-05,5 files,Drive: Diginomics P2209 / Content / Images,Diginomics,finished,publish,Illustrations for the lessons
+T1,Talk slides: Open Access Week Feb 2021,PDF and Keynote,2021-02,,Drive: Diginomics P2209 / Content / Slides,Library,finished,publish,Batch 4
+T2,Talk slides: Sensemaking council May 2021,PDF,2021-05,,Drive: Diginomics P2209 / Content / Slides,Library,finished,publish,Batch 4
+T3,TEDx talk 2018; Open Research Week 2021 talk; Diginomics talk (YouTube),Video,2018-2021,,YouTube; site news posts,Library,published,publish,
+E1,Report on business models for an environmental footprint database (with Theo Cox),Google Doc and PDF,2023 (cleaned copy 2025),11k words,Drive: EF project / Business Model,Funding,finished,hold,Rufus 2026-12-08: hold the text back; draw the core ideas from it for the funding guide
+E2,Business model interim report: draft and appendix (remuneration-rights worked examples),Google Docs,2023-04,3.9k words (appendix),Drive: EF project / Business Model,Funding,drafts,source,Ideas only; same hold as E1
+E3,Business model draft for the final report (recommends one model; costs a 10k-dataset database),Word,2024-06,3.4k words,Drive: shared drive,Funding,draft,source,Ideas only; same hold as E1
+E4,Models outline; 3 business model options; business model planning; summary table,Google Docs,2023-01 to 2023-05,,Drive: EF project / Business Model,Funding,working,source,The model typology as it developed
+E5,Detailed revenue and cost comparison table; survey cost,Sheets,2023-04 to 2023-05,,Drive: EF project / Business Model,Funding,working,source,Numbers are project-specific: do not publish
+E6,Drawings: building blocks; database phases 1 and 2; private and public database,Google Drawings,2023-03,5 files,Drive: EF project / Business Model,Funding,finished?,source,Redraw for the guide rather than reuse
+E7,Drawings: business model concepts; governance models,Google Drawings,2022-08,3 files,Drive: EF project / Background,Funding,working,source,
+E8,Consortium intermediate report (13 authors),PDF,2023-06,28k words,Drive: EF project,Funding,finished,leave,Marked confidential; not ours alone
+E9,Project admin: tender documents; proposal; consortium agreement; README; deliverables; meeting notes; stakeholder survey and focus groups,Various,2022-2023,about 20 files,Drive: EF project,-,-,leave,Contract and third-party material; never publish
+E10,Early brainstorm on the project (Theo),Google Doc,2023-01,,Drive: EF project,Funding,rough,source,
+G1,Environmental data-sharing incentives report 2022 (full and summary),Report,2022,,Drive; post on lifeitself.org blog,Funding,finished,source,Already public in summary; check what else can be used
+G2,Meeting notes on environmental data provision models,Google Doc,2022-02,,Drive,Funding,working,source,Internal
+M1,Rufus and Theo working sessions: transcripts (about 8) and recordings (about 10),Docs and video,2023-01 to 2024-04,,Drive: Meet recordings,Funding and Diginomics,raw,source,Sources only; never published; not yet read
+X1,Excalidraw sketches (guide layout and at least six others),Excalidraw,2023-01 to 2023-03,7+ links,Excalidraw (links in GitHub issues 22 33 70 71),Funding,working,source,Not yet opened; export needs the Excalidraw key from the secrets store
+X2,Coggle trees: Diginomics 101 and business-model guide skeleton,Coggle,2023-01 to 2023-04,2,Coggle (links in GitHub issue 70),Funding,working,source,The skeleton of the second course
+X3,GitHub issues: second course outline (70); taxonomy and decision tree (22 33); policy guide (71),GitHub issues,2023,,open-revolution/openrevolution issues,Funding,outlines,publish,Outline goes on /funding at launch marked in progress
+I1,iMed project site content,Markdown,2017-2021,80k words in 195 files,local: openrevolution/imedproject.org,Funding: medicines,published elsewhere,publish,Batch 2; then redirect imedproject.org
+I2,iMed white paper on remuneration rights; introduction slides; terms of reference draft,Google Docs and Slides,2017-2018,,Drive,Funding: medicines,finished,publish,Check against /remuneration-rights on the site
+I3,Remuneration rights illustrations,SVG JPG Sketch,2017,about 24 files,Drive,Funding,finished,publish,Check who made them and credit
+L1,Open Leaders programme site,Site,2019-2021,,leaders.openrevolution.net,About,published elsewhere,leave,Link from About
+W1,web3 and public-goods-funding notes,Markdown,2021-2022,359 files,local: life-itself/web3,Funding,published elsewhere,source,Includes a public-goods-funding diagram
+R1,rufuspollock.com pieces on openness (ubernomics; fixing-facebook; open-knowledge; papers),Markdown,various,,local: rufuspollock.com,Library,published elsewhere,publish,Link or republish; drafts stay there
+N1,Diginomics 2023 project notes,Markdown,2023,,private notebook,About,working,leave,Holds private contacts

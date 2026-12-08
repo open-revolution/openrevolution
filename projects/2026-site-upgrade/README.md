@@ -17,3 +17,5 @@ Three tracks: port the site to Flowershow Cloud, plan its content and layout, th
 Tasks: this repository's Beads, epic `openrev-ly4` (`bd show openrev-ly4`). Plans and notes for the upgrade go in this folder.
 
 Content and layout brief: [brief.md](brief.md).
+
+Inventory of material: [inventory.csv](inventory.csv).

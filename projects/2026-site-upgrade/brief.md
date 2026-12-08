@@ -2,12 +2,12 @@
 title: Site brief — content, layout and what the design needs
 type: note
 created: '2026-12-08'
-status: draft
+status: agreed
 ---
 
 # Site brief — content, layout and what the design needs
 
-Planning: brief (direction agreed with Rufus 2026-12-08; critiqued and revised; awaiting his sign-off) > next actions filed in Beads under `openrev-ly4` 2026-12-08
+Planning: brief (signed off 2026-12-08 by Rufus) > next actions filed in Beads under `openrev-ly4` > done 2026-12-08
 
 Done when (for the new site at launch):
 
@@ -211,8 +211,8 @@ If launch is slipping, cut in this order and ship: the Library's grouping (launc
 
 | Batch | What | Sources |
 |---|---|---|
-| 0 | An inventory of everything there is: Drive folders, the 2022–23 project reports, session recordings and transcripts, diagrams, repositories. Kept private, outside this repository; each item marked publish, use as source, or leave | Rufus's and Theo's Drive folders, Excalidraw, local repositories |
-| 1 | The full funding guide: model pages, decision guide, emissions-data case | 2023 course outline and diagrams, the notes, the 2022–23 reports on business models and incentives for environmental data (what can be published from them needs checking first), session transcripts (as sources only) |
+| 0 | An inventory of everything there is, each item marked publish, source, hold or leave. First version: [inventory.csv](inventory.csv), 47 rows. It carries titles and locations but no Drive links, because this repository is public | Drive folders, Excalidraw, Coggle, GitHub issues, local repositories |
+| 1 | The full funding guide: model pages, decision guide, emissions-data case | 2023 course outline and diagrams, the notes, the 2022–23 reports on business models and incentives for environmental data. Rufus's decision (2026-12-08): the business-models report's text is held back; the guide draws its core ideas (the model types, building blocks, how to compare and choose) and is written afresh, session transcripts (as sources only) |
 | 2 | Funding by area: medicines first, then software, academic papers and research, data, and music and other content. Each area gets the same treatment in detail: how it is funded today, what goes wrong, the open alternative and how it would be paid for | iMed project material (roughly 80,000 words) for medicines, with `imedproject.org` then redirected here; the book's chapters and offcuts, the notes and the 2022–23 project work for the others |
 | 3 | Book offcuts as essays and cases | Cutting-room floor, attic and bits-and-pieces files (about 60,000 words, some overlapping the book) |
 | 4 | Talks and slides | 2021 talks, incentive-model slides |
