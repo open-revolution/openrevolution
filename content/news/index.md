@@ -8,5 +8,5 @@ where:
   type: Blog
 sort: date desc
 media: none
-fields: [title, date, description]
+fields: [title, date]
 ```

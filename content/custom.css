@@ -31,3 +31,15 @@
 .or-prose a { color: #111827; font-weight: 500; text-decoration: underline; }
 .or-prose strong { color: #111827; font-weight: 600; }
 iframe { max-width: 100%; }
+
+/* Wide tables, code and diagrams scroll inside the column instead of widening the page on phones */
+.layout-inner-center { width: 100%; min-width: 0; }
+@media (max-width: 640px) { .rendered-mdx table { display: block; overflow-x: auto; } }
+
+/* A-Z index: no dates, so no date column */
+.list-component--compact, .list-component--compact .list-component-item { display: block; }
+.list-component--compact .list-component-item { margin: 0.5rem 0; }
+
+/* Sign-up form on the Designing Digital Business Models page */
+iframe.or-signup { height: 350px; }
+@media (min-width: 640px) { iframe.or-signup { height: 300px; } }

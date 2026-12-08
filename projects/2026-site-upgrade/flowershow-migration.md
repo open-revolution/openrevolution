@@ -6,7 +6,7 @@ created: '2026-12-08'
 
 # Flowershow Cloud migration — cutover note
 
-The port is on branch `claude/flowershow-cloud-9a0f46`. Nothing is published and the live site is untouched. Task: `openrev-ly4.1`.
+The port is on branch `claude/flowershow-cloud-9a0f46`. A preview is at https://openrevolution-preview-rufuspollock.flowershow.me (published from `content/` with the `fl` CLI, Free plan). The live site is untouched. Task: `openrev-ly4.1`.
 
 ## Hosting today
 
@@ -37,7 +37,11 @@ Delete the new `@` record and add `openrevolution.net` back under the Pages proj
 
 Every public URL on the live site was requested: 78 pages and 70 files returned 200, and each has a file at the same path in `content/`. Every page was also rendered through Flowershow's own Markdown pipeline (local source, `fd5594db`) and compared with the live HTML: text, links, heading anchors, images and embeds match, apart from the changes listed here. The home, Diginomics, Get Involved and FAQ pages were checked at 1280px and 375px in a local mock using Flowershow's theme CSS.
 
-**Still to check on a preview:** the real server's responses for every URL, trailing slashes (`/faq/`), the `/news` and `/_all` lists, author names and photos, Mermaid diagrams, PDF and ePub downloads, the sign-up and donation embeds, the mobile menu, and that `/projects`, `/full-summary` and `/SCRATCH` return 404.
+**On the preview:** 148 of the 152 paths checked return 200, and files match live in size, including the PDF and ePub. The other four are `/search.json` and two `/_flowershow/*` files (old app parts) and `/full-summary` (excluded; 404 on live too). `/faq/` and `/news/` work with the trailing slash. `/projects`, `/full-summary`, `/SCRATCH` and `/AGENTS` return 404; `projects/` was never uploaded, so this does not test the `contentExclude` backstop. No page in the sitemap scrolls sideways at 375px. News, the A-Z index, author photos, Mermaid diagrams, the mobile menu and the sign-up form embeds were checked by eye.
+
+**Still to check once the site is on Premium:** the custom footer and the favicon, which the Free plan ignores.
+
+**Broken on the live site too:** the `/newsletter` form (its Sendinblue address returns 404) and, on 2026-12-08, the Donorbox embed on `/pay-what-feels-right` (503, "Offline for maintenance"). Both are ported as they are.
 
 Redirects added: `/news/index`, `/notes/index`, and `/faqs` (a dead link on the Get Involved page) to `/faq`.
 
