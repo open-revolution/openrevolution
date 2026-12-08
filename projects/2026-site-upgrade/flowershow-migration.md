@@ -126,7 +126,7 @@ Redirects added: `/news/index`, `/notes/index`, and `/faqs` (a dead link on the 
 
 ## Not ported, or different
 
-- `/search.json` and `/_flowershow/*` are gone: they were parts of the old app and no page used them.
+- `/search.json` and `/_flowershow/*` are gone: they were parts of the old app. The grey placeholder photo beside outside authors (such as "bbc") goes with them.
 - `/news` shows all posts at once instead of ten and a "Show more" button. It still includes the `notes/` pages marked `type: Blog`.
 - The tables of contents on FAQ, Press, Preview and Platformnomics were generated at build time. They are now plain lists, so update them when headings change.
 - Cloudflare hides email addresses from scrapers today. That stops while the domain is "DNS only".
