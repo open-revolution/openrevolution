@@ -8,7 +8,6 @@ layout: plain
   <div class="or-wrap">
     <div>
       <h1><span class="or-hero-name">Open Revolution</span> <span class="or-hero-line">Rewriting the rules of the information age</span></h1>
-      <p>An open world: a world in which information is openly and freely available to us all, and those who create it are paid.</p>
       <p class="or-hero-second">Forget everything you know about the digital age. It’s not about privacy, surveillance, AI or blockchain—it’s about ownership. Because, in a digital age, who owns information owns the future.</p>
       <div class="or-actions">
         <a href="/vision" class="or-button">Read the Vision</a>

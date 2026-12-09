@@ -351,3 +351,6 @@ a.or-row:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; 
 .or-hero-art { position: relative; align-self: stretch; margin-bottom: 0; max-width: 40rem; }
 .or-hero-art img { position: absolute; top: 2.25rem; left: 0; width: 100%; height: auto; max-width: none; }
 @media (max-width: 800px) { .or-hero-art { margin: 1.5rem 0 -3rem; max-width: 100%; } .or-hero-art img { position: static; aspect-ratio: 1300 / 1003; object-fit: cover; object-position: left top; } }
+/* Hero art: short stalk that fades out, not one that runs to the bottom */
+.or-hero-art img { aspect-ratio: 1300 / 900; object-fit: cover; object-position: left top; -webkit-mask-image: linear-gradient(#000 62%, transparent 98%); mask-image: linear-gradient(#000 62%, transparent 98%); }
+@media (max-width: 800px) { .or-hero-art { margin-bottom: -1rem; } .or-hero-art img { aspect-ratio: 1300 / 900; } }
