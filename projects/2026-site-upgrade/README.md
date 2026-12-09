@@ -19,3 +19,5 @@ Tasks: this repository's Beads, epic `openrev-ly4` (`bd show openrev-ly4`). Plan
 Content and layout brief: [brief.md](brief.md).
 
 Inventory of material: [inventory.csv](inventory.csv).
+
+Sister projects: [classifying and choosing](../2026-how-to-choose/README.md), [funding models](../2026-funding-models/README.md), [email move to the Life Itself mailer](../2026-email-crm/README.md), [talks and decks](../2026-talks-and-decks/README.md).
