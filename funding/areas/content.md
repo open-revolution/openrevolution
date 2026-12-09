@@ -50,7 +50,7 @@ And the gain: a study led by Professor Bernt Hugenholtz at Amsterdam University 
 
 ### Raising the money
 
-Globally, suppose that 40% of today's revenues were to go to artists. The funding necessary to replace income from monopoly rights would then be around \$6 billion a year. This revenue could be raised by governments by several methods:
+Globally, initial funding for music in an Open world could begin at current levels. In an Open world, artists would generally receive a higher percentage but pay towards marketing of their own music. Suppose, for instance, that 40% of today's revenues were to go to artists. The funding necessary to replace income from monopoly rights would then be around \$6 billion a year globally, with the lion's share coming from the US and EU (each around a third of the global music market) and from Japan (18%). This revenue could be raised by governments by several methods:
 
 * **General taxation**: less than a dollar a month per person in the US.
 * **A levy** on digital devices that play or store music, or on connections: with 264 million internet and mobile data plans in the US in 2015, the addition to each bill would be \$0.62 per month.
@@ -85,12 +85,12 @@ For news, the proposal is "Open News". This combines two parts:
 |---|---|
 | [Monopoly rights](/funding/models/monopoly-rights) | Copyright: sales, subscriptions and paywalls. Spotify and Netflix are flat-fee but still closed. |
 | [Remuneration rights](/funding/models/remuneration-rights) | The proposal: a levy or tax, shared out by plays, views or readership. Collecting societies already work this way for radio. |
-| [Grants](/funding/models/grants) | Public arts programmes; public service broadcasters funded by a licence fee. |
+| [Grants](/funding/models/grants) | Public arts programmes. Public service broadcasters are close: a licence fee raises the money and the broadcaster decides what to make. |
 | [Complementary goods](/funding/models/complementary-goods) | Advertising; live performance, which is often a major part of the business for artists. |
 | [Mandating](/funding/models/mandating) | Blanket compulsory licences: the law requires rights-holders to license to all comers on standard terms. |
-| [Commons-based peer production](/funding/models/commons-based-peer-production) | Wikipedia. A music co-op owned by its listeners faces a chicken and egg problem: members will be reluctant to join without a good catalogue, and the catalogue needs up-front money ([information co-ops](/news/information-coops)). |
+| [Commons-based peer production](/funding/models/commons-based-peer-production) | Volunteer work freely shared, as with Wikipedia. |
 
-[Prizes](/funding/models/prizes) play little part, beyond the user-choice share above.
+[Prizes](/funding/models/prizes) play little part. A co-operative owned by its listeners is another route, but it faces a chicken and egg problem: members will be reluctant to join without a good catalogue, and the catalogue needs up-front money ([information co-ops](/news/information-coops)).
 
 ## Read more
 

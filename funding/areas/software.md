@@ -34,11 +34,11 @@ This has got a long way. More and more of the world's software is Open. Four out
 
 ### With open software: fries and ketchup
 
-That model does not work very well: the complementary goods don't generate enough money needed for investment in the core product. Put crudely: it is as if you gave away fries for free and tried just to make money on the ketchup. (See [open source does not work (mostly)](/notes/open-source-does-not-work) and, for one case, [Sandstorm shutting down](/notes/sandstorm-shutting-down).)
+The complementary goods model does not work very well: the complementary goods don't generate enough money needed for investment in the core product. Put crudely: it is as if you gave away fries for free and tried just to make money on the ketchup. (See [open source does not work (mostly)](/notes/open-source-does-not-work) and, for one case, [Sandstorm shutting down](/notes/sandstorm-shutting-down).)
 
 Databases and pieces of software disappear over time as funding runs out, or have repeated sustainability crises. People funding or building ecosystems for digital goods production often create things which are fundamentally unsustainable, particularly if there are multiple stakeholders whose participation must be incentivised for the ecosystem to survive.
 
-Could we fund most of the open information we need via open business models? Probably not. However, what about information industries which are highly cumulative and incremental like software? Here, maybe it is more feasible -- the small cost improvements will be covered by a small "first-mover" advantage or surpluses from selling complementary goods.
+**Software may be a partial exception.** Could we fund most of the open information we need via open business models? Probably not. However, what about information industries which are highly cumulative and incremental like software? Here, maybe it is more feasible -- the small cost improvements will be covered by a small "first-mover" advantage or surpluses from selling complementary goods.
 
 ## The open alternative and how it would be paid for
 
@@ -48,6 +48,8 @@ The solution to platform monopolies is to make the platform open: accessible to 
 
 - Opening the software, protocols and non-personal data that power the platform.
 - Opening the "order book": universal, equitable access to the "order book" with pricing set to cover the cost of maintenance. Preferably this would involve the order book being run and managed by an independent third-party with governance in place to ensure a transparent and equitable pricing and access policy. However, it can also involve regulation of the monopolist to force them to "open" the order book on reasonable terms (e.g. API access to Facebook friends, regulating Amazon's listing charges etc).
+
+(The order book is the marketplace itself: who is offering and who is seeking what. See [Platformnomics](/platformnomics).)
 
 It is worth emphasizing that competition between proprietary, closed, platforms is not sufficient. Openness is essential.
 

@@ -30,13 +30,13 @@ Patents are not the only source of money. Even today, approximately half of all 
 
 **The trajectory is unsustainable.** In 1980, \$30 billion was spent on prescription drugs in the United States, adjusting for inflation; in 2016 this figure soared to \$329 billion. Just 16% of new drugs in 2016 had even a possible advantage over their predecessors, compared with 42% in 1992.
 
-Under the patent system, where innovators are only rewarded through the final sale of their product, access and innovation necessarily conflict; if we wish to develop any new medicines tomorrow then we must, reluctantly, restrict access today. As a society we obviously want both access and innovation. At an extreme, one is practically worthless without the other: imagine a world in which everyone has access to what medicines there are, but there are virtually none available; conversely, imagine a world in which all diseases have a cure but no one can afford them.
-
-There are good reasons we use patents: they provide effective incentives for innovation, ensuring that innovators are rewarded. Simply voiding patents, as some people have argued, is unlikely to be a viable solution either practically or politically. However, the trade off is merely an artefact created by the nature of patents as a funding mechanism.
-
 ## The open alternative: two payments, not one
 
 ![Medicines with remuneration rights: taxpayers and the insured pay as today; governments and insurers split the medicines budget in two; most goes into a remuneration rights fund that pays innovators by health impact; innovators share the formula openly; a small part of the budget buys medicines from competing manufacturers close to cost; patients who need the medicine get it.](/assets/funding/models/medicines-two-part.svg)
+
+Under the patent system, where innovators are only rewarded through the final sale of their product, access and innovation necessarily conflict; if we wish to develop any new medicines tomorrow then we must, reluctantly, restrict access today. As a society we obviously want both access and innovation. At an extreme, one is practically worthless without the other: imagine a world in which everyone has access to what medicines there are, but there are virtually none available; conversely, imagine a world in which all diseases have a cure but no one can afford them.
+
+There are good reasons we use patents: they provide effective incentives for innovation, ensuring that innovators are rewarded. Simply voiding patents, as some people have argued, is unlikely to be a viable solution either practically or politically. However, the trade off is merely an artefact created by the nature of patents as a funding mechanism.
 
 It is possible to pay for R&D and manufacture separately, thus resolving the conflict. By splitting the single payment of the patent mechanism into two, the price of each individual unit of a medicine can be drastically lowered, while maintaining high incentives for innovation.
 
@@ -88,7 +88,7 @@ There are four main kinds of funding mechanism for medical R&D. They are not mut
 
 In an open world for medicine the state would use a combination of three of these. A suggested initial allocation might be: academic funding 40%, prizes 10%, and remuneration rights 50%. This is based on current funding, which in the US is approximately half and half, private patent-based funding and public funding. Remuneration rights are a natural replacement for current patent-based payments, and current public funding is largely by the academic model.
 
-The other three models play small parts. [Complementary goods](/funding/models/complementary-goods): surgeons developing new methods often share them eagerly, knowing that this will bring them professional credit and more patients. [Mandating](/funding/models/mandating): compulsory licensing and the registration of clinical trials. [Commons-based peer production](/funding/models/commons-based-peer-production) cannot carry the cost of clinical trials.
+The other three models play small parts. [Complementary goods](/funding/models/complementary-goods): surgeons developing new methods often share them eagerly, knowing that this will bring them professional credit and more patients. [Mandating](/funding/models/mandating): compulsory licensing. [Commons-based peer production](/funding/models/commons-based-peer-production) cannot carry the cost of clinical trials.
 
 ## Patents and remuneration rights compared
 
