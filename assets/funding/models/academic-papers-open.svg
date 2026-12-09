@@ -37,8 +37,8 @@
 <text x="119" y="268" class="elabel money" text-anchor="end" dominant-baseline="central">per paper</text>
 <text x="119" y="288" class="elabel money" text-anchor="end" dominant-baseline="central">hosted</text>
 <path d="M290,226 L414,330" class="edge money" marker-end="url(#arrow-money)"/>
-<text x="336" y="268" class="elabel money" text-anchor="end" dominant-baseline="central">by subscribers</text>
-<text x="336" y="288" class="elabel money" text-anchor="end" dominant-baseline="central">and use</text>
+<text x="326" y="268" class="elabel money" text-anchor="end" dominant-baseline="central">by subscribers</text>
+<text x="326" y="288" class="elabel money" text-anchor="end" dominant-baseline="central">and use</text>
 <path d="M116,394 L116,490" class="edge good" marker-end="url(#arrow-good)"/>
 <path d="M364,394 L364,490" class="edge good" marker-end="url(#arrow-good)"/>
 <path d="M116,554 L230,650" class="edge good" marker-end="url(#arrow-good)"/>

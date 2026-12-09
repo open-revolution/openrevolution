@@ -60,7 +60,7 @@
       "to": "holder",
       "kind": "money",
       "fromShift": 0,
-      "toShift": -15,
+      "toShift": 10,
       "label": "direct\ncontribution",
       "labelAnchor": "end",
       "labelDx": -26

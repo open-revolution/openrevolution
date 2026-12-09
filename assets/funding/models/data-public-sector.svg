@@ -32,9 +32,9 @@
 </style>
 <defs><marker id="arrow-money" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--money)"/></marker><marker id="arrow-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--good)"/></marker><marker id="arrow-rule" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
 <rect class="bg" width="480" height="660"/>
-<path d="M116,100 L225,200" class="edge money" marker-end="url(#arrow-money)"/>
-<text x="144" y="140" class="elabel money" text-anchor="end" dominant-baseline="central">direct</text>
-<text x="144" y="160" class="elabel money" text-anchor="end" dominant-baseline="central">contribution</text>
+<path d="M116,100 L250,200" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="157" y="140" class="elabel money" text-anchor="end" dominant-baseline="central">direct</text>
+<text x="157" y="160" class="elabel money" text-anchor="end" dominant-baseline="central">contribution</text>
 <path d="M364,100 L315,200" class="edge money" marker-end="url(#arrow-money)"/>
 <text x="362" y="140" class="elabel money" text-anchor="start" dominant-baseline="central">fees for</text>
 <text x="362" y="160" class="elabel money" text-anchor="start" dominant-baseline="central">updates</text>
