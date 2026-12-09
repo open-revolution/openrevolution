@@ -6,7 +6,7 @@ created: '2026-12-08'
 
 # Flowershow Cloud migration — cutover note
 
-**Live since 2026-12-09.** `openrevolution.net` is served by the Flowershow Cloud site `openrevolution` (Premium), which syncs from GitHub `main`. Tasks: `openrev-ly4.1` (port), `openrev-ly4.16` (cutover). The test site https://openrevolution-preview-rufuspollock.flowershow.me (published with the `fl` CLI, Free plan) can be deleted.
+**Live since 2026-12-09.** `openrevolution.net` is served by the Flowershow Cloud site `openrevolution` (Premium), which syncs from GitHub `main`. Tasks: `openrev-ly4.1` (port), `openrev-ly4.16` (cutover). The test site `openrevolution-preview` was deleted on 2026-12-09; for a new one, run `fl --name openrevolution-preview .` from the repository root.
 
 ## Hosting now
 
@@ -14,7 +14,7 @@ created: '2026-12-08'
 - **DNS:** the `openrevolution.net` zone moved on 2026-12-09 to the Life Itself Cloudflare account (nameservers `etta` and `lewis.ns.cloudflare.com`). `@` is a CNAME to `384ef6fb3ff3c95f.vercel-dns-016.com` (flattened at the root, "DNS only"), as Flowershow's custom-domain panel gives. The certificate is from Let's Encrypt.
 - **`www`:** its A and AAAA records stay proxied, and a page rule `www.openrevolution.net/*` sends a 301 to `https://openrevolution.net/$1`.
 - **Mail and other records** are unchanged: Google MX, the Sendinblue SPF and DKIM, the Google and Sendinblue verification TXT records, and `mail.openrevolution.net`.
-- **Old host:** the Cloudflare Pages project `openrevolution` is still in the old Cloudflare account and still builds `main` on every push. Those builds fail, which adds a failed "Cloudflare Pages" check to each commit on GitHub. Disconnect or delete the project there when convenient.
+- **Old host:** the Cloudflare Pages project `openrevolution` was disconnected and deleted on 2026-12-09.
 
 ## The new setup
 
