@@ -12,13 +12,55 @@ Why did we create this guide? Because digital goods are needed and we're not goo
 
 Costless copying means that once the first copy exists, every other copy is nearly free. Access is limited under monopoly capitalism, whilst innovation is limited in hippiedom. So what can we do? Are we limited to simply finding the best trade-off: a bit more access for a bit more innovation or vice versa? **Or is there a way to get the best of both worlds?** How can we pay for the first copy _and_ have open access?
 
-## Start with Diginomics 101: bits are fundamentally different from atoms and that matters for every aspect of business model design
+## What is in this guide
+
+The guide has four parts, and a concrete example runs through it: designing the business model for a database of emissions data. Why emissions data? It is not important in itself; we just want a concrete example.
+
+1. [Why and what](#1-why-and-what): digital goods are different, and the difference matters.
+2. [How](#2-how): the building blocks, the rules for assembling them, and the [seven models](/funding/models) that result, each with its own page and a diagram of who pays whom for what.
+3. [Evaluation](#3-evaluation): how to assess a model by its features.
+4. [How to choose](#4-how-to-choose): from your situation to a shortlist, with [decision trees](/funding/choosing).
+
+Then the same question [area by area](#by-area): [medicines](/funding/areas/medicines), [software](/funding/areas/software), [academic papers](/funding/areas/academic-papers), [data](/funding/areas/data) and [content](/funding/areas/content). The words used are defined in the [terminology](/funding/terminology).
+
+## 1. Why and what
+
+Production and supply of emissions data (digital goods in general) requires a different set of guiding principles and a richer set of approaches, because digital goods are fundamentally different from "normal" goods in being costlessly copyable and having active disincentives for production and supply.
+
+### Data is "data"!
+
+Emissions data is data. Whatever is special about the subject, the database is a digital good like any other: expensive to make well, nearly free to copy. So everything in this guide applies to it, and what we learn from it applies to software, content and medicines too.
+
+### Data is different
+
+This stuff is somehow different from e.g. a bakery or making steel. Digital goods present specific issues (not found in our old school economy) around production and funding. These include:
+
+* **Costless copying**: marginal cost is not a good guide to pricing. Open access is possible, as shown by many open source software projects.
+* **Hyper complex value chains.** Aggregation is often central: data is usually valuable aggregated and there can be thousands or even millions of "suppliers" (think of OpenStreetMap or carbon emissions in consumer goods).
+* **Potentially significant fixed costs of production**: even if creation of an individual item can be close to zero, "quality production" is expensive (aggregated, consolidated, unified data). Think of a working software product, for example.
+* **A gap between private and social (or even sectoral) cost-benefit equations around data production and sharing**: incentives aren't "baked in" like they are for saleable physical goods (excuse the pun) -- Adam Smith's butcher and baker parable breaks down. All this results in a disinclination to invest.
+
+*For the emissions database:* the figures sit with thousands of firms along supply chains. Each bears a cost to measure and report, and may fear what the figures show. The value comes when the figures are brought together and everyone can use them.
+
+### The difference matters. Check your "mental worldview" at the door
+
+These features of digital goods make it (uniquely) hard to "do" economics properly in this area, and especially to design business and economic models which work. You don't need a special session on how to run a bakery versus another type of business. There is a reason the European Commission is not involved in funding bakeries, but they are involved in databases: the former are far more amenable to "standard" models of private sector provision that (at least mostly) work for both producers and consumers.
+
+Producers of digital goods can face many struggles. For example, databases that struggle to earn enough revenue and so disappear, or have repeated sustainability crises, or key data sources that become monopolized and thus very expensive. People tend to focus on tech versus the economics; people often spend more time designing the structure of their data than they do thinking about the funding of their data (and its distribution).
+
+#### Start with Diginomics 101: bits are fundamentally different from atoms and that matters for every aspect of business model design
 
 We need to start with diginomics 101 because digital goods have different rules to "normal" (physical) goods. If you have not done so yet, take the seven short lessons of [Diginomics 101](/diginomics) first. The last lesson, on the [core tension between access and innovation](/diginomics/7-access-vs-innovation), leads straight into this guide.
 
-## Building blocks, constraints and model types
+## 2. How
+
+There are seven basic archetypes for the production and supply of emissions data (digital goods), and there are criteria for assessing which are usable in which combination. (Our 2023 outline said six; the list has since settled at seven.)
+
+### Building blocks, constraints and model types
 
 Business models are composed of **building blocks** which can be assembled under **constraints** to make a **limited number of business model types**. Learning these types–and the list of blocks and the rules for assembly–allow you to rapidly design business models that are successful for chosen outcomes.
+
+The terms are set out on one page, with diagrams: [terminology](/funding/terminology).
 
 Before outlining options for business model types, we must define and outline terminology. 
 
@@ -49,8 +91,7 @@ Different model types will have different **features**. These are specific chara
 
 Different model types can vary across these dimensions. Choosing a model type will in part depend on how these features are weighted against each other.
 
-
-## Outlining Building Blocks
+### Outlining Building Blocks
 
 The diagram below shows the different options available for each building block. We will describe these below. Note that these options are categories and each one can be varied and tweaked in a variety of ways. Our aim here is to give a broad outline and distinguish the main categories from which one begins to assemble a business model. Think of it like a car: you choose the make and model and the broad features and then at the end you choose details like the specific color or trim or whether it has a sunroof or not.
 
@@ -59,7 +100,7 @@ The diagram below shows the different options available for each building block.
 
 
 
-### Revenue model
+#### Revenue model
 
 This building block determines how the business model earns the revenue to support it. There are four broad options here, while they can be mixed together:
 
@@ -73,7 +114,7 @@ This building block determines how the business model earns the revenue to suppo
 * **No revenue**: this is rarely seen, but some Open Source projects will have no revenue model at all.
 
 
-### Legal structure
+#### Legal structure
 
 The legal structure is the incorporated form of the entity. There are three broad options here:
 
@@ -86,7 +127,7 @@ The legal structure is the incorporated form of the entity. There are three broa
 _Note that the cooperative structure can be either a for-profit or non-profit, however we felt it was distinctive enough to include as its own separate category._
 
 
-### Supplier remuneration mechanism 
+#### Supplier remuneration mechanism 
 
 The supplier remuneration mechanism dictates how contributors are compensated for their work. This is required to incentivise data providers and other actors who carry out activities necessary for the entity or project to function. There are two initial categories with a number of subcategories under each. Again, mixes of many of these are possible.
 
@@ -103,8 +144,7 @@ The supplier remuneration mechanism dictates how contributors are compensated fo
     * **_Ethics/reputation_**: suppliers contribute due to their value commitments, or because they obtain reputational benefits from doing so freely.
     * **_Complementary goods/services_**: suppliers contribute for free in order to then sell other goods/services which are complementary to the one they contribute to.
 
-
-## Constraints
+### Constraints
 
 There are a number of constraints on how you combine model building blocks. We will explore these in detail in later work, but for now the two most obvious ones are as follows:
 
@@ -113,8 +153,31 @@ There are a number of constraints on how you combine model building blocks. We w
 * You cannot have a paid supplier remuneration model without some form of revenue model. This model also needs to generate sufficient revenue to pay enough suppliers at the requisite level. 
 * You cannot have a fully Open access business model and have user fees of any kind.
 
+### The resulting typology: seven models
 
-## Outcomes
+Types are generalized combinations of building blocks. There are seven, and each has a page with a diagram of who pays whom for what, where it works, where it fails and real examples.
+
+[![The tree of funding models: paid or free provision, then who decides who gets how much, down to seven models.](/assets/funding/classification/tree-of-models.svg)](/funding/choosing#all-the-models-on-one-diagram)
+
+| Model | Who pays | Who is paid, for what | Open? |
+|---|---|---|---|
+| [Monopoly rights](/funding/models/monopoly-rights) | Users, at a price the rights holder sets | The rights holder, for access | No |
+| [Remuneration rights](/funding/models/remuneration-rights) | The state and other funders, into a fund | Creators, in proportion to use and value | Yes |
+| [Grants](/funding/models/grants) | A public body or philanthropist | Creators, up front, for effort | Yes, where the funder requires it |
+| [Prizes](/funding/models/prizes) | A public body or philanthropist | The first to reach a set result, once | Yes, where the prize requires it |
+| [Complementary goods and services](/funding/models/complementary-goods) | Buyers of something sold alongside | The creator, for the complement | Yes |
+| [Mandating and regulation](/funding/models/mandating) | No one: those who hold the information bear the cost | No one | Yes, or shared with those the rule names |
+| [Commons-based peer production](/funding/models/commons-based-peer-production) | No one pays for the work; donors may cover running costs | No one | Yes |
+
+The first four pay suppliers money; the last three rely on free provision. Mixed models are combinations of the seven, not extra models. The same model goes by many names; see [one model, many names](/funding/terminology#one-model-many-names).
+
+*For the emissions database:* each model is a different answer to "why would a firm supply its figures?" It is paid a fee by users (monopoly rights); it earns a share of a fund according to how much its data is used (remuneration rights); a public body covers its costs (grants) or rewards a result (prizes); sharing lets it sell something else (complementary goods); the law or its customers require it (mandating); or it gives the data freely to a commons.
+
+## 3. Evaluation
+
+How do you assess a model? By its features: access, quality, profitability and so on. Decide which outcome you are after, and the features follow.
+
+### Outcomes
 
 Business models will be designed to optimize for different outcomes. Broadly the are two types of outcome that a business model can target:
 
@@ -131,9 +194,11 @@ Now of course many projects or entities will seek both to some degree, however t
 * **Quality**: optimizing for social welfare will mean setting the level of data quality at the most useful level affordable, all things being equal. By contrast, a business model seeking to make the most money possible will produce the digital goods at whatever quality maximizes profit. Often, this will be the lowest quality possible without detrimentally impacting demand. This said, most business models that generate little revenue will obviously struggle to maintain quality. By and large quality costs money, usually in the form of paying professional suppliers and staff.
 * **Profitability**: different models will be differently profitable. Crucially, profitability can often seem to come into conflict with access. Optimizing for money making via profit may mean the use of fees and other mechanisms which reduce access and thus social welfare. On the flip side, the most obvious route to high access and thus social welfare–free universal public provision–is innately unprofitable by definition. This can create a revenue model which is unsustainable, and provision which is vulnerable to shifts in the priorities and budgets of public bodies.
 
-## Comparing the models
+### Comparing the models
 
 Another way of thinking about this is via decisions. Deciding on what you do or don’t want with respect to a certain feature will inevitably lead you towards certain models over others. We outlined the archetypal models in a [summary of our past work](/notes/summary-past-work) and made [a starting point for comparing them](/notes/comparing-models), with a comparison table and a decision tree around financing and payment.
+
+All seven models are on one tree, with three decision trees for choosing between them: [how to choose a funding model](/funding/choosing).
 
 Payment isn't the only thing we care about. There are other important considerations such as:
 
@@ -144,42 +209,44 @@ Payment isn't the only thing we care about. There are other important considerat
 
 Specific contexts will likely also carry their own important factors beyond these. Model selection is about weighing these against one another, and making a decision based on prioritisation.
 
-## The full guide (in progress)
+Two questions sit under every paid model, and each has a range of answers.
 
-*This is the outline of the guide we are writing, as it stood in our working plan of 2023. It is published here as it is, unfinished, and will be filled in section by section.*
+**Raising revenue.** Who puts the money in? At one end, direct user payment, e.g. subscription. In the middle, user group levies, e.g. product passport fees. At the other end, "pure" public funding (including by non-users), e.g. grants.
 
-Our worked example is a guide to designing the business model for a database of emissions data. Why emissions data? It is not important in itself; we just want a concrete example.
+**Allocating revenue.** How is the money shared out? By "pure demand", e.g. markets: remuneration follows demand, and rewards "popular" data. By a "hybrid" allocation: remuneration is a function of demand and custom variables, e.g. quality metrics. Or by "pure judgement", e.g. grants: remuneration is based on independent value judgement, and rewards data judged to be needed, e.g. that's underprovided by markets or deemed highly important.
 
-1. **Why and what.** Production and supply of emissions data (digital goods in general) requires a different set of guiding principles and a richer set of approaches, because digital goods are fundamentally different from "normal" goods in being costlessly copyable and having active disincentives for production and supply.
-   * Data is "data"! (Emissions data is data.)
-   * Data is different (digital is different).
-   * The difference matters. Check your "mental worldview" at the door.
-2. **How.** There are six basic archetypes for the production and supply of emissions data (digital goods), and there are criteria for assessing which are usable in which combination.
-   * Introduction to business models and terminology.
-   * How to assemble a model from building blocks.
-   * The resulting typology: a list of models, with a page for each model and a tree of models as a visual overview.
-3. **Evaluation.** How do you assess a model? Its "features": access, social value and so on, with diagrams that rank models by feature or show how to choose a model by the features you want (you want open? then you have this).
-4. **How to choose for you:** "the discerning model buyer's guide to the best models".
-   * What key factors about your situation to consider.
-   * What features do you care about.
-   * Here is the shortlist, ranked.
+## 4. How to choose
+
+"The discerning model buyer's guide to the best models." The full version, with three decision trees, is on its own page: [how to choose a funding model](/funding/choosing#how-to-choose). In outline:
+
+* **What key factors about your situation to consider.** How much access matters. Who has money and a reason to pay: users, a public body, an industry that depends on the resource. How many suppliers there are, and how far you can know in advance what you need from them. What it costs to keep the good up to date and to check its quality.
+* **What features do you care about.** If you want the good fully open, there can be no user fees of any kind: that rules out monopoly rights and leaves six. If you want suppliers paid in proportion to the value of what they supply, without a committee choosing, that points to remuneration rights. If suppliers are few and the need is clear, grants or fixed fees are simpler.
+* **Here is the shortlist, ranked.** Most real models are mixes: one main model, with others added. A mix of streams is safer than reliance on one.
+
+*For the emissions database:* access matters, because the point is that everyone uses the same figures: open. Some of the data already sits with firms, and a regulator can require it: mandating. For the rest, public bodies and the sector that needs the data can pay: grants and fixed fees at the start, when there are few suppliers and little use to measure, and remuneration rights later, when there are many datasets from many suppliers and downloads to count. Services built around the data can add a complementary stream. This walk through the trees is set out on the [choosing page](/funding/choosing#two-walks-through-the-trees).
 
 ## By area
 
-The same question has to be answered area by area. These are the ones we have worked on most; each will get its own pages here.
+The same question has to be answered area by area. These are the ones we have worked on most. Each page covers how the area is funded today, what goes wrong, the open alternative and how it would be paid for, and which models apply.
 
-* **Medicines:** see [Openness: The Best Medicine](/book/the-best-medicine) in the book and [Remuneration Rights](/remuneration-rights).
-* **Music:** see [Music to our Ears](/book/music-to-our-ears).
-* **Software and platforms:** see [Platformnomics](/platformnomics) and the note [Open source does not work](/notes/open-source-does-not-work).
-* **Research and academic papers:** see the note on [government funding of open](/notes/gov-funding-of-open).
-* **Data:** the emissions-data example above.
+* **[Medicines](/funding/areas/medicines):** pay for research and for manufacture separately, with remuneration rights in place of patents.
+* **[Software and platforms](/funding/areas/software):** why selling complements is not enough, and how open platforms could be paid for.
+* **[Academic papers](/funding/areas/academic-papers):** a funding pool, from today's library budgets, that pays hosting platforms and filtering services.
+* **[Data](/funding/areas/data):** public data paid for by government and updaters and free to users; incentives for data shared between many parties.
+* **[Content: music, film and news](/funding/areas/content):** a small levy shared out among creators by use.
+
+All five are on one page at [funding open, area by area](/funding/areas).
 
 ## Further reading
 
 * [Remuneration Rights](/remuneration-rights): the full paper on paying creators in proportion to use, in place of monopoly rights.
 * [Making an Open World](/book/making-an-open-world): the book's chapter on how remuneration rights would work.
 * [Mechanism design and baking bread](/notes/mechanisms-bread) and its [background](/notes/background-bread).
+* [All our previous analyses of model types](/notes/summary-past-work) and [a starting point for comparing them](/notes/comparing-models).
 * [Could we fund information goods via open business models? Probably not](/notes/could-we-fund-information-goods-via-open-business-models-probably-not).
 * [Is funding only by open business models feasible?](/notes/is-funding-only-by-open-business-models-feasible)
-* [Conditional revenue](/notes/conditional-revenue) and [upfront public funding](/notes/upfront-public-funded).
 * [Our report on mechanism design for environmental data sharing](https://labs.lifeitself.org/writing/incentives).
+
+---
+
+*This guide follows the outline in our working plan of 2023. The sections on building blocks, constraints, outcomes and comparing the models are as written then; part 1 is stitched from [Why diginomics](/notes/why-diginomics); the emissions-data notes, the list of what is in the guide and the outline of how to choose were added in 2026.*

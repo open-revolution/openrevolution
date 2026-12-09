@@ -122,6 +122,31 @@
       "from": "/open-revolution",
       "to": "/book",
       "permanent": true
+    },
+    {
+      "from": "/notes/private-monopoly",
+      "to": "/funding/models/monopoly-rights",
+      "permanent": true
+    },
+    {
+      "from": "/notes/conditional-revenue",
+      "to": "/funding/models/remuneration-rights",
+      "permanent": true
+    },
+    {
+      "from": "/notes/upfront-public-funded",
+      "to": "/funding/models/grants",
+      "permanent": true
+    },
+    {
+      "from": "/notes/complementary-goods",
+      "to": "/funding/models/complementary-goods",
+      "permanent": true
+    },
+    {
+      "from": "/notes/commons-peer-production",
+      "to": "/funding/models/commons-based-peer-production",
+      "permanent": true
     }
   ]
 }
