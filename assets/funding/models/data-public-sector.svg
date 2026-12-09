@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 660" width="480" height="660" role="img" aria-labelledby="t d">
+<title id="t">Public sector information: paid for by government and updaters, free to users</title>
+<desc id="d">The holder of a public dataset, such as a company register or a map, is paid from two sources: the government, out of general revenues, and updaters, who pay a fee when they register or change a record. Users pay nothing: the data is open for anyone to use and reuse.</desc>
+<style>
+  :root { --ink:#1f2933; --muted:#5f6b7a; --paper:#ffffff; --money:#b4541a; --good:#1d6fa5; --open:#e6f3ea; --openline:#2f7d4f; --closed:#eceef1; --fund:#fbf1e6; }
+  text { font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill:var(--ink); }
+  .bg { fill:var(--paper); }
+  .actor { fill:var(--paper); stroke:var(--ink); stroke-width:1.5; }
+  .faint { stroke-dasharray:4 4; stroke:var(--muted); }
+  .fund { fill:var(--fund); stroke:var(--money); stroke-width:1.5; }
+  .good { stroke-width:1.5; }
+  .good.open { fill:var(--open); stroke:var(--openline); }
+  .good.closed { fill:var(--closed); stroke:var(--ink); }
+  .fold { fill:none; stroke-width:1.5; }
+  .fold.open { stroke:var(--openline); }
+  .fold.closed { stroke:var(--ink); }
+  .label { font-size:17px; font-weight:600; }
+  .sub { font-size:14.5px; fill:var(--muted); }
+  .band { font-size:12.5px; font-weight:600; letter-spacing:.08em; fill:var(--muted); }
+  .edge { fill:none; stroke-width:2.25; }
+  .edge.money { stroke:var(--money); }
+  .edge.good { stroke:var(--good); stroke-dasharray:7 5; }
+  .edge.rule { stroke:var(--muted); stroke-dasharray:2 5; stroke-linecap:round; }
+  .edge.bar { stroke:var(--ink); stroke-width:3; stroke-linecap:round; }
+  .elabel { font-size:14.5px; }
+  .elabel.money { fill:var(--money); }
+  .elabel.good { fill:var(--good); }
+  .elabel.rule { fill:var(--muted); }
+  .labelbg { fill:var(--paper); }
+  .legend { font-size:14px; fill:var(--muted); }
+  .rulerline { stroke:var(--closed); stroke-width:1; }
+</style>
+<defs><marker id="arrow-money" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--money)"/></marker><marker id="arrow-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--good)"/></marker><marker id="arrow-rule" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect class="bg" width="480" height="660"/>
+<path d="M116,100 L225,200" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="144" y="140" class="elabel money" text-anchor="end" dominant-baseline="central">direct</text>
+<text x="144" y="160" class="elabel money" text-anchor="end" dominant-baseline="central">contribution</text>
+<path d="M364,100 L315,200" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="362" y="140" class="elabel money" text-anchor="start" dominant-baseline="central">fees for</text>
+<text x="362" y="160" class="elabel money" text-anchor="start" dominant-baseline="central">updates</text>
+<path d="M240,264 L240,360" class="edge good" marker-end="url(#arrow-good)"/>
+<path d="M240,424 L240,510" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="252" y="467" class="elabel good" text-anchor="start" dominant-baseline="central">free</text>
+<rect x="16" y="36" width="200" height="64" rx="8" class="actor"/>
+<rect x="14" y="16" width="77" height="15" class="labelbg"/>
+<text x="18" y="28" class="band">WHO PAYS</text>
+<text x="116" y="58" class="label" text-anchor="middle" dominant-baseline="central">Government</text>
+<text x="116" y="78" class="sub" text-anchor="middle" dominant-baseline="central">general revenues</text>
+<rect x="264" y="36" width="200" height="64" rx="8" class="actor"/>
+<rect x="262" y="16" width="77" height="15" class="labelbg"/>
+<text x="266" y="28" class="band">WHO PAYS</text>
+<text x="364" y="58" class="label" text-anchor="middle" dominant-baseline="central">Updaters</text>
+<text x="364" y="78" class="sub" text-anchor="middle" dominant-baseline="central">those who file changes</text>
+<rect x="110" y="200" width="260" height="64" rx="8" class="actor"/>
+<rect x="108" y="180" width="103" height="15" class="labelbg"/>
+<text x="112" y="192" class="band">WHO IS PAID</text>
+<text x="240" y="222" class="label" text-anchor="middle" dominant-baseline="central">The data holder</text>
+<text x="240" y="242" class="sub" text-anchor="middle" dominant-baseline="central">collects and maintains</text>
+<path d="M140,360 h186 l14,14 v50 h-200 z" class="good open"/>
+<path d="M326,360 v14 h14" class="fold open"/>
+<text x="240" y="382" class="label" text-anchor="middle" dominant-baseline="central">The dataset</text>
+<text x="240" y="402" class="sub" text-anchor="middle" dominant-baseline="central">open to all</text>
+<rect x="110" y="510" width="260" height="64" rx="8" class="actor"/>
+<rect x="108" y="490" width="103" height="15" class="labelbg"/>
+<text x="112" y="502" class="band">WHO USES IT</text>
+<text x="240" y="532" class="label" text-anchor="middle" dominant-baseline="central">Users and reusers</text>
+<text x="240" y="552" class="sub" text-anchor="middle" dominant-baseline="central">anyone, for any purpose</text>
+<line x1="16" y1="622" x2="464" y2="622" class="rulerline"/>
+<path d="M16,640 L50,640" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="60" y="640" class="legend" dominant-baseline="central">money</text>
+<path d="M119.0,640 L153.0,640" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="163.0" y="640" class="legend" dominant-baseline="central">the good</text>
+</svg>

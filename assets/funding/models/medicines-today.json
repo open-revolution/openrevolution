@@ -1,0 +1,93 @@
+{
+  "title": "Medicines today: one payment for research and manufacture",
+  "desc": "Taxpayers and the insured pay governments and insurers, who buy medicines from the patent holder at a single high price that covers both research and manufacture. With a fixed budget only some patients can be treated.",
+  "height": 660,
+  "nodes": [
+    {
+      "id": "tax",
+      "x": 110,
+      "y": 36,
+      "w": 260,
+      "h": 64,
+      "role": "Who pays",
+      "label": "Taxpayers and the insured",
+      "sub": "taxes and premiums"
+    },
+    {
+      "id": "gov",
+      "x": 110,
+      "y": 180,
+      "w": 260,
+      "h": 64,
+      "label": "Governments and insurers",
+      "sub": "a fixed medicines budget"
+    },
+    {
+      "id": "firm",
+      "x": 110,
+      "y": 350,
+      "w": 260,
+      "h": 64,
+      "role": "Who is paid",
+      "label": "Patent holder",
+      "sub": "the only one allowed to sell"
+    },
+    {
+      "id": "users",
+      "x": 16,
+      "y": 500,
+      "w": 200,
+      "h": 64,
+      "role": "Who uses it",
+      "label": "Patients treated",
+      "sub": "as many as the budget buys"
+    },
+    {
+      "id": "rest",
+      "x": 264,
+      "y": 500,
+      "w": 200,
+      "h": 64,
+      "kind": "faint",
+      "role": "Shut out",
+      "label": "Patients untreated",
+      "sub": "the price is too high"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tax",
+      "to": "gov",
+      "kind": "money",
+      "fromShift": 30,
+      "toShift": 30
+    },
+    {
+      "from": "gov",
+      "to": "firm",
+      "kind": "money",
+      "fromShift": 30,
+      "toShift": 30,
+      "label": "one price per treatment:\nresearch and manufacture"
+    },
+    {
+      "from": "firm",
+      "to": "users",
+      "kind": "good",
+      "fromShift": -60,
+      "toShift": 54,
+      "label": "medicines",
+      "labelAnchor": "end",
+      "labelDx": -12
+    },
+    {
+      "from": "firm",
+      "to": "rest",
+      "kind": "blocked",
+      "fromShift": 60,
+      "toShift": 20,
+      "label": "none",
+      "labelDx": 14
+    }
+  ]
+}

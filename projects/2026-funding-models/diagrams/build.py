@@ -189,7 +189,7 @@ def build(spec):
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
     root = os.path.abspath(os.path.join(here, "..", "..", ".."))
-    files = sorted(glob.glob(os.path.join(root, "assets", "funding", "*", "*.json")))
+    files = sorted(glob.glob(os.path.join(root, "assets", "funding", "models", "*.json")))
     only = sys.argv[1:]
     for f in files:
         if only and not any(o in f for o in only):

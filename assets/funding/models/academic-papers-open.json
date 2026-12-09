@@ -1,0 +1,132 @@
+{
+  "title": "Open scholarly publishing: a funding pool pays for hosting and for filtering",
+  "desc": "Libraries and governments pay into a funding pool, as they pay publishers today. The pool pays hosting platforms according to the number of papers they host, and pays NotAJournals and filtering services according to subscribers and use. Scholars upload their papers to the platforms. Readers get the papers, and the reading lists, free and open.",
+  "height": 800,
+  "nodes": [
+    {
+      "id": "lib",
+      "x": 110,
+      "y": 36,
+      "w": 260,
+      "h": 64,
+      "role": "Who pays",
+      "label": "Libraries and governments",
+      "sub": "today's journal budgets"
+    },
+    {
+      "id": "pool",
+      "x": 140,
+      "y": 170,
+      "w": 200,
+      "h": 56,
+      "kind": "fund",
+      "label": "Funding pool"
+    },
+    {
+      "id": "host",
+      "x": 16,
+      "y": 330,
+      "w": 200,
+      "h": 64,
+      "role": "Who hosts",
+      "label": "Hosting platforms",
+      "sub": "several, competing"
+    },
+    {
+      "id": "filt",
+      "x": 264,
+      "y": 330,
+      "w": 200,
+      "h": 64,
+      "role": "Who selects",
+      "label": "NotAJournals",
+      "sub": "and filtering services"
+    },
+    {
+      "id": "papers",
+      "x": 16,
+      "y": 490,
+      "w": 200,
+      "h": 64,
+      "kind": "open",
+      "label": "Papers",
+      "sub": "open to all"
+    },
+    {
+      "id": "lists",
+      "x": 264,
+      "y": 490,
+      "w": 200,
+      "h": 64,
+      "kind": "open",
+      "label": "Reading lists",
+      "sub": "open to all"
+    },
+    {
+      "id": "users",
+      "x": 110,
+      "y": 650,
+      "w": 260,
+      "h": 64,
+      "role": "Who uses it",
+      "label": "Scholars and readers",
+      "sub": "scholars write; anyone reads"
+    }
+  ],
+  "edges": [
+    {
+      "from": "lib",
+      "to": "pool",
+      "kind": "money"
+    },
+    {
+      "from": "pool",
+      "to": "host",
+      "kind": "money",
+      "fromShift": -50,
+      "toShift": 0,
+      "label": "per paper\nhosted",
+      "labelAnchor": "end",
+      "labelDx": -34
+    },
+    {
+      "from": "pool",
+      "to": "filt",
+      "kind": "money",
+      "fromShift": 50,
+      "toShift": 50,
+      "label": "by subscribers\nand use",
+      "labelDx": -16,
+      "labelAnchor": "end"
+    },
+    {
+      "from": "host",
+      "to": "papers",
+      "kind": "good"
+    },
+    {
+      "from": "filt",
+      "to": "lists",
+      "kind": "good"
+    },
+    {
+      "from": "papers",
+      "to": "users",
+      "kind": "good",
+      "fromShift": 0,
+      "toShift": -10,
+      "label": "free",
+      "labelAnchor": "end",
+      "labelDx": -14
+    },
+    {
+      "from": "lists",
+      "to": "users",
+      "kind": "good",
+      "fromShift": 0,
+      "toShift": 90,
+      "label": "free",
+      "labelDx": 14
+    }
+  ]
+}

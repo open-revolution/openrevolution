@@ -1,0 +1,135 @@
+{
+  "title": "Medicines with remuneration rights: two separate payments",
+  "desc": "Taxpayers and the insured pay as today. Governments and insurers split the medicines budget in two. Most goes into a remuneration rights fund, which pays innovators according to the health impact of their medicines. Innovators share the formula openly, so competing manufacturers make the medicine and sell it close to cost, paid for from the small remaining part of the budget. Many more patients are treated.",
+  "height": 790,
+  "nodes": [
+    {
+      "id": "tax",
+      "x": 110,
+      "y": 36,
+      "w": 260,
+      "h": 64,
+      "role": "Who pays",
+      "label": "Taxpayers and the insured",
+      "sub": "taxes and premiums, as today"
+    },
+    {
+      "id": "gov",
+      "x": 110,
+      "y": 170,
+      "w": 260,
+      "h": 64,
+      "label": "Governments and insurers",
+      "sub": "split the medicines budget in two"
+    },
+    {
+      "id": "fund",
+      "x": 16,
+      "y": 320,
+      "w": 230,
+      "h": 56,
+      "kind": "fund",
+      "label": "Remuneration rights fund"
+    },
+    {
+      "id": "inn",
+      "x": 16,
+      "y": 470,
+      "w": 200,
+      "h": 64,
+      "role": "Who invents it",
+      "label": "Innovators",
+      "sub": "hold remuneration rights"
+    },
+    {
+      "id": "man",
+      "x": 274,
+      "y": 470,
+      "w": 190,
+      "h": 64,
+      "role": "Who makes it",
+      "label": "Manufacturers",
+      "sub": "many, competing"
+    },
+    {
+      "id": "users",
+      "x": 254,
+      "y": 630,
+      "w": 210,
+      "h": 64,
+      "role": "Who uses it",
+      "label": "Patients",
+      "sub": "everyone who needs it"
+    }
+  ],
+  "edges": [
+    {
+      "from": "tax",
+      "to": "gov",
+      "kind": "money",
+      "fromShift": 30,
+      "toShift": 30
+    },
+    {
+      "from": "gov",
+      "to": "fund",
+      "kind": "money",
+      "fromShift": -70,
+      "toShift": 44,
+      "label": "1. most of it:\npays for research",
+      "labelAnchor": "end",
+      "labelDx": -12
+    },
+    {
+      "from": "fund",
+      "to": "inn",
+      "kind": "money",
+      "fromShift": 30,
+      "toShift": 45,
+      "label": "by health impact,\neach year",
+      "labelDx": 12
+    },
+    {
+      "from": "gov",
+      "to": "man",
+      "kind": "money",
+      "fromShift": 80,
+      "toShift": 51,
+      "via": [
+        [
+          420,
+          300
+        ]
+      ],
+      "label": "2. a small part:\nbuys medicines\nclose to cost",
+      "labelAt": [
+        420,
+        380
+      ],
+      "labelAnchor": "end",
+      "labelDx": -10
+    },
+    {
+      "from": "inn",
+      "to": "man",
+      "kind": "good",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "formula,\nopen",
+      "labelAnchor": "middle",
+      "labelDx": 0,
+      "labelAt": [
+        245,
+        560
+      ]
+    },
+    {
+      "from": "man",
+      "to": "users",
+      "kind": "good",
+      "fromShift": 20,
+      "toShift": 30,
+      "label": "medicines"
+    }
+  ]
+}

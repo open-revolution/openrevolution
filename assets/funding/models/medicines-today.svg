@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 660" width="480" height="660" role="img" aria-labelledby="t d">
+<title id="t">Medicines today: one payment for research and manufacture</title>
+<desc id="d">Taxpayers and the insured pay governments and insurers, who buy medicines from the patent holder at a single high price that covers both research and manufacture. With a fixed budget only some patients can be treated.</desc>
+<style>
+  :root { --ink:#1f2933; --muted:#5f6b7a; --paper:#ffffff; --money:#b4541a; --good:#1d6fa5; --open:#e6f3ea; --openline:#2f7d4f; --closed:#eceef1; --fund:#fbf1e6; }
+  text { font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill:var(--ink); }
+  .bg { fill:var(--paper); }
+  .actor { fill:var(--paper); stroke:var(--ink); stroke-width:1.5; }
+  .faint { stroke-dasharray:4 4; stroke:var(--muted); }
+  .fund { fill:var(--fund); stroke:var(--money); stroke-width:1.5; }
+  .good { stroke-width:1.5; }
+  .good.open { fill:var(--open); stroke:var(--openline); }
+  .good.closed { fill:var(--closed); stroke:var(--ink); }
+  .fold { fill:none; stroke-width:1.5; }
+  .fold.open { stroke:var(--openline); }
+  .fold.closed { stroke:var(--ink); }
+  .label { font-size:17px; font-weight:600; }
+  .sub { font-size:14.5px; fill:var(--muted); }
+  .band { font-size:12.5px; font-weight:600; letter-spacing:.08em; fill:var(--muted); }
+  .edge { fill:none; stroke-width:2.25; }
+  .edge.money { stroke:var(--money); }
+  .edge.good { stroke:var(--good); stroke-dasharray:7 5; }
+  .edge.rule { stroke:var(--muted); stroke-dasharray:2 5; stroke-linecap:round; }
+  .edge.bar { stroke:var(--ink); stroke-width:3; stroke-linecap:round; }
+  .elabel { font-size:14.5px; }
+  .elabel.money { fill:var(--money); }
+  .elabel.good { fill:var(--good); }
+  .elabel.rule { fill:var(--muted); }
+  .labelbg { fill:var(--paper); }
+  .legend { font-size:14px; fill:var(--muted); }
+  .rulerline { stroke:var(--closed); stroke-width:1; }
+</style>
+<defs><marker id="arrow-money" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--money)"/></marker><marker id="arrow-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--good)"/></marker><marker id="arrow-rule" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect class="bg" width="480" height="660"/>
+<path d="M270,100 L270,180" class="edge money" marker-end="url(#arrow-money)"/>
+<path d="M270,244 L270,350" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="278" y="287" class="elabel money" text-anchor="start" dominant-baseline="central">one price per treatment:</text>
+<text x="278" y="307" class="elabel money" text-anchor="start" dominant-baseline="central">research and manufacture</text>
+<path d="M180,414 L170,500" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="163" y="457" class="elabel good" text-anchor="end" dominant-baseline="central">medicines</text>
+<path d="M300,414 L377,493" class="edge rule"/>
+<path d="M371,499 L383,487" class="edge bar"/>
+<text x="356" y="457" class="elabel rule" text-anchor="start" dominant-baseline="central">none</text>
+<rect x="110" y="36" width="260" height="64" rx="8" class="actor"/>
+<rect x="108" y="16" width="77" height="15" class="labelbg"/>
+<text x="112" y="28" class="band">WHO PAYS</text>
+<text x="240" y="58" class="label" text-anchor="middle" dominant-baseline="central">Taxpayers and the insured</text>
+<text x="240" y="78" class="sub" text-anchor="middle" dominant-baseline="central">taxes and premiums</text>
+<rect x="110" y="180" width="260" height="64" rx="8" class="actor"/>
+<text x="240" y="202" class="label" text-anchor="middle" dominant-baseline="central">Governments and insurers</text>
+<text x="240" y="222" class="sub" text-anchor="middle" dominant-baseline="central">a fixed medicines budget</text>
+<rect x="110" y="350" width="260" height="64" rx="8" class="actor"/>
+<rect x="108" y="330" width="103" height="15" class="labelbg"/>
+<text x="112" y="342" class="band">WHO IS PAID</text>
+<text x="240" y="372" class="label" text-anchor="middle" dominant-baseline="central">Patent holder</text>
+<text x="240" y="392" class="sub" text-anchor="middle" dominant-baseline="central">the only one allowed to sell</text>
+<rect x="16" y="500" width="200" height="64" rx="8" class="actor"/>
+<rect x="14" y="480" width="103" height="15" class="labelbg"/>
+<text x="18" y="492" class="band">WHO USES IT</text>
+<text x="116" y="522" class="label" text-anchor="middle" dominant-baseline="central">Patients treated</text>
+<text x="116" y="542" class="sub" text-anchor="middle" dominant-baseline="central">as many as the budget buys</text>
+<rect x="264" y="500" width="200" height="64" rx="8" class="actor faint"/>
+<rect x="262" y="480" width="77" height="15" class="labelbg"/>
+<text x="266" y="492" class="band">SHUT OUT</text>
+<text x="364" y="522" class="label" text-anchor="middle" dominant-baseline="central">Patients untreated</text>
+<text x="364" y="542" class="sub" text-anchor="middle" dominant-baseline="central">the price is too high</text>
+<line x1="16" y1="622" x2="464" y2="622" class="rulerline"/>
+<path d="M16,640 L50,640" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="60" y="640" class="legend" dominant-baseline="central">money</text>
+<path d="M119.0,640 L153.0,640" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="163.0" y="640" class="legend" dominant-baseline="central">the good</text>
+<path d="M245.4,640 L279.4,640" class="edge rule" marker-end="url(#arrow-rule)"/>
+<text x="289.4" y="640" class="legend" dominant-baseline="central">a rule or information</text>
+</svg>

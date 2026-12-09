@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 790" width="480" height="790" role="img" aria-labelledby="t d">
+<title id="t">Medicines with remuneration rights: two separate payments</title>
+<desc id="d">Taxpayers and the insured pay as today. Governments and insurers split the medicines budget in two. Most goes into a remuneration rights fund, which pays innovators according to the health impact of their medicines. Innovators share the formula openly, so competing manufacturers make the medicine and sell it close to cost, paid for from the small remaining part of the budget. Many more patients are treated.</desc>
+<style>
+  :root { --ink:#1f2933; --muted:#5f6b7a; --paper:#ffffff; --money:#b4541a; --good:#1d6fa5; --open:#e6f3ea; --openline:#2f7d4f; --closed:#eceef1; --fund:#fbf1e6; }
+  text { font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill:var(--ink); }
+  .bg { fill:var(--paper); }
+  .actor { fill:var(--paper); stroke:var(--ink); stroke-width:1.5; }
+  .faint { stroke-dasharray:4 4; stroke:var(--muted); }
+  .fund { fill:var(--fund); stroke:var(--money); stroke-width:1.5; }
+  .good { stroke-width:1.5; }
+  .good.open { fill:var(--open); stroke:var(--openline); }
+  .good.closed { fill:var(--closed); stroke:var(--ink); }
+  .fold { fill:none; stroke-width:1.5; }
+  .fold.open { stroke:var(--openline); }
+  .fold.closed { stroke:var(--ink); }
+  .label { font-size:17px; font-weight:600; }
+  .sub { font-size:14.5px; fill:var(--muted); }
+  .band { font-size:12.5px; font-weight:600; letter-spacing:.08em; fill:var(--muted); }
+  .edge { fill:none; stroke-width:2.25; }
+  .edge.money { stroke:var(--money); }
+  .edge.good { stroke:var(--good); stroke-dasharray:7 5; }
+  .edge.rule { stroke:var(--muted); stroke-dasharray:2 5; stroke-linecap:round; }
+  .edge.bar { stroke:var(--ink); stroke-width:3; stroke-linecap:round; }
+  .elabel { font-size:14.5px; }
+  .elabel.money { fill:var(--money); }
+  .elabel.good { fill:var(--good); }
+  .elabel.rule { fill:var(--muted); }
+  .labelbg { fill:var(--paper); }
+  .legend { font-size:14px; fill:var(--muted); }
+  .rulerline { stroke:var(--closed); stroke-width:1; }
+</style>
+<defs><marker id="arrow-money" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--money)"/></marker><marker id="arrow-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--good)"/></marker><marker id="arrow-rule" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect class="bg" width="480" height="790"/>
+<path d="M270,100 L270,170" class="edge money" marker-end="url(#arrow-money)"/>
+<path d="M170,234 L175,320" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="160" y="267" class="elabel money" text-anchor="end" dominant-baseline="central">1. most of it:</text>
+<text x="160" y="287" class="elabel money" text-anchor="end" dominant-baseline="central">pays for research</text>
+<path d="M161,376 L161,470" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="173" y="413" class="elabel money" text-anchor="start" dominant-baseline="central">by health impact,</text>
+<text x="173" y="433" class="elabel money" text-anchor="start" dominant-baseline="central">each year</text>
+<path d="M320,234 L420,300 L420,470" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="410" y="360" class="elabel money" text-anchor="end" dominant-baseline="central">2. a small part:</text>
+<text x="410" y="380" class="elabel money" text-anchor="end" dominant-baseline="central">buys medicines</text>
+<text x="410" y="400" class="elabel money" text-anchor="end" dominant-baseline="central">close to cost</text>
+<path d="M216,502 L274,502" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="245" y="550" class="elabel good" text-anchor="middle" dominant-baseline="central">formula,</text>
+<text x="245" y="570" class="elabel good" text-anchor="middle" dominant-baseline="central">open</text>
+<path d="M389,534 L389,630" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="397" y="582" class="elabel good" text-anchor="start" dominant-baseline="central">medicines</text>
+<rect x="110" y="36" width="260" height="64" rx="8" class="actor"/>
+<rect x="108" y="16" width="77" height="15" class="labelbg"/>
+<text x="112" y="28" class="band">WHO PAYS</text>
+<text x="240" y="58" class="label" text-anchor="middle" dominant-baseline="central">Taxpayers and the insured</text>
+<text x="240" y="78" class="sub" text-anchor="middle" dominant-baseline="central">taxes and premiums, as today</text>
+<rect x="110" y="170" width="260" height="64" rx="8" class="actor"/>
+<text x="240" y="192" class="label" text-anchor="middle" dominant-baseline="central">Governments and insurers</text>
+<text x="240" y="212" class="sub" text-anchor="middle" dominant-baseline="central">split the medicines budget in two</text>
+<rect x="16" y="320" width="230" height="56" rx="28" class="fund"/>
+<text x="131" y="348" class="label" text-anchor="middle" dominant-baseline="central">Remuneration rights fund</text>
+<rect x="16" y="470" width="200" height="64" rx="8" class="actor"/>
+<rect x="14" y="450" width="128" height="15" class="labelbg"/>
+<text x="18" y="462" class="band">WHO INVENTS IT</text>
+<text x="116" y="492" class="label" text-anchor="middle" dominant-baseline="central">Innovators</text>
+<text x="116" y="512" class="sub" text-anchor="middle" dominant-baseline="central">hold remuneration rights</text>
+<rect x="274" y="470" width="190" height="64" rx="8" class="actor"/>
+<rect x="272" y="450" width="111" height="15" class="labelbg"/>
+<text x="276" y="462" class="band">WHO MAKES IT</text>
+<text x="369" y="492" class="label" text-anchor="middle" dominant-baseline="central">Manufacturers</text>
+<text x="369" y="512" class="sub" text-anchor="middle" dominant-baseline="central">many, competing</text>
+<rect x="254" y="630" width="210" height="64" rx="8" class="actor"/>
+<rect x="252" y="610" width="103" height="15" class="labelbg"/>
+<text x="256" y="622" class="band">WHO USES IT</text>
+<text x="359" y="652" class="label" text-anchor="middle" dominant-baseline="central">Patients</text>
+<text x="359" y="672" class="sub" text-anchor="middle" dominant-baseline="central">everyone who needs it</text>
+<line x1="16" y1="752" x2="464" y2="752" class="rulerline"/>
+<path d="M16,770 L50,770" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="60" y="770" class="legend" dominant-baseline="central">money</text>
+<path d="M119.0,770 L153.0,770" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="163.0" y="770" class="legend" dominant-baseline="central">the good</text>
+</svg>
