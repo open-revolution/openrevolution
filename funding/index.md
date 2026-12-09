@@ -1,5 +1,5 @@
 ---
-title: "Funding the Commons: paying for the first copy"
+title: "How to fund open: paying for the first copy"
 description: "How do we sustainably pay for public interest digital goods like software, databases and content? The building blocks, the models and how to choose between them."
 authors: [rufus-pollock, theo-cox]
 ---
