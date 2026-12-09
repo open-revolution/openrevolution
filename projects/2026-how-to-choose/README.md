@@ -1,6 +1,6 @@
 # Classifying the models and choosing between them
 
-Planning: brief (draft 2026-12-09, written from Rufus's instruction "getting up the topological classification work") > next: build
+Planning: brief (draft 2026-12-09, written from Rufus's instruction "getting up the topological classification work") > built and published 2026-12-09 > next: Rufus and Theo review the three new decision trees
 
 Done when:
 
