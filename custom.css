@@ -344,3 +344,6 @@ a.or-row:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; 
 #mdxpage .or-quote footer img { width: 3.5rem; height: 3.5rem; filter: none; }
 .site-navbar-site-title img { height: 2.5rem; width: auto; }
 .or-foot-name img { height: 2.5rem; width: auto; }
+/* The theme serves the logo at 32px; swap in the full-size file */
+.site-navbar-site-title img { content: url("/img/dandelion-mark.png"); height: 2.75rem; width: 2.75rem; object-fit: contain; }
+.or-foot-name img { height: 2.75rem; }
