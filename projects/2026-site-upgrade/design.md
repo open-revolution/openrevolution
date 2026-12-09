@@ -1,0 +1,74 @@
+---
+title: Design — brief, feel, directions and diagram style
+type: note
+created: '2026-12-09'
+status: directions shown, awaiting Rufus's pick
+---
+
+# Design — brief, feel, directions and diagram style
+
+Tasks: `openrev-ly4.3` (design), `openrev-ly4.10` (apply). Site brief: [brief.md](brief.md), section "What the design session needs".
+
+## Brief
+
+- **Goal:** make a site of long-form ideas feel clear, confident and current, and make three levels obvious at a glance: finished pieces, course lessons and working notes.
+- **For:** curious general readers first; then policy people, funders and researchers; then people building or funding open things.
+- **Kinds of page and what each needs:**
+  - Home: the argument in a minute and four ways on (vision, course, funding guide, book).
+  - Long read (book chapter, lesson, vision, essay): a text column of 60–70 characters at 18–20px, a clear title block, previous/next, footnotes that are pleasant to reach, good on a phone.
+  - Section index (book contents, course, funding guide, library): a list that shows order, type and year, and reads as a contents page, not a card grid.
+  - Working note: the same reading page with a visible "working note" marker.
+  - Navigation and footer, one sign-up form (plain HTML form post), one diagram style.
+- **Fixed:** Flowershow Cloud (Markdown, raw HTML, Tailwind, `custom.css`; no scripts in Markdown). The words on the pages are Rufus's and do not change. `funding/**` and `notes/**` are styled through CSS only.
+- **Done when:** the chosen direction is live on every page type, checked at desktop width and at 375px, and Rufus has seen it.
+
+## Feel
+
+**An open book.** Every choice is judged against this phrase.
+
+- **Set like a book.** Ink on paper, a real text face, a proper measure. The reading page is the product.
+- **Open.** Nothing sits behind a form; contents and where-you-are are always in view; the structure of the argument shows.
+- **Hopeful.** One warm colour, taken from the cover's yellow: seeds leaving the dandelion.
+
+Not: a start-up landing page; a think-tank news portal; "tech" imagery (circuits, gradients, glowing nodes); a protest poster.
+
+Status: proposed, awaiting Rufus's yes.
+
+## Diagram style (shared; for the funding-model diagrams)
+
+Stated early so the sessions drawing diagrams can start. It holds whichever direction is picked, because diagrams take their colours from CSS variables that the theme sets; the fallbacks below are what they look like until then.
+
+- **Format:** inline SVG in the page (not `<img>`), so it inherits the page's font and variables. `viewBox` set, `width="100%"`, no fixed pixel width; wrap in `<figure class="or-diagram">`. Design at 720 units wide; nothing smaller than 14 units of text, so it stays legible at 375px.
+- **Line:** `stroke: var(--or-ink, #1c1b19)`, `stroke-width: 1.5`, round caps and joins, no shadows, no gradients, no 3D. Boxes have square corners or a 3-unit radius, never pills. Arrows are a plain line with a small open head (two strokes), not a filled triangle.
+- **Fill:** shapes are unfilled (paper shows through) by default. At most one emphasis fill per diagram: `fill: var(--or-accent, #f8d858)` (the cover yellow) for the thing the diagram is about. A second, sparing colour for "closed / the problem / cost": `var(--or-accent-2, #b3311f)` as a stroke or text colour, not a fill. Muted lines and secondary labels: `var(--or-muted, #77736a)`. Dashed line (`stroke-dasharray: 4 4`) means optional or indirect.
+- **Type:** `font-family: inherit`. Labels in sentence case, 15–16 units; one bold weight for the name of a thing, regular for the rest. No all-caps labels.
+- **Layout:** money and rights flow left to right; who pays on the left, creators on the right, the public or users below. The same entity keeps the same position across the set of funding-model diagrams so the set reads as a series.
+- **Words:** each diagram has one sentence under it (`<figcaption>`) only where the picture needs it.
+
+Minimal example:
+
+```html
+<figure class="or-diagram">
+<svg viewBox="0 0 720 200" width="100%" role="img" aria-label="The state pays creators; the work is open to everyone" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="font-family: inherit">
+  <rect x="20" y="60" width="180" height="80" rx="3"/>
+  <rect x="270" y="60" width="180" height="80" rx="3" fill="var(--or-accent, #f8d858)"/>
+  <rect x="520" y="60" width="180" height="80" rx="3"/>
+  <path d="M200 100H268M260 94l8 6-8 6M450 100h68M510 94l8 6-8 6"/>
+  <g fill="var(--or-ink, #1c1b19)" stroke="none" font-size="16" text-anchor="middle">
+    <text x="110" y="105">Funders</text><text x="360" y="105" font-weight="700">Fund</text><text x="610" y="105">Creators</text>
+  </g>
+</svg>
+</figure>
+```
+
+## References looked at
+
+Kept for the first board: Works in Progress (home and an article), Asterisk (article), Stripe Press (The Dream Machine), Long Now (the "long now" diagram), Practical Typography (contents), Our World in Data (home). Anti-references: Vercel (start-up landing page), Brookings (think-tank portal). Held: Ink & Switch "Local-first software" (contents list and margin notes), Tufte CSS, Noema, Life Itself (family resemblance). Dropped: Pelican Books (site would not load), Public Domain Review (page gone).
+
+## Directions
+
+Three readings of "an open book", shown side by side on the design page. Filled in once Rufus picks.
+
+## Decisions
+
+None yet.
