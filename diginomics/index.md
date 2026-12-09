@@ -42,17 +42,17 @@ We are going to show you how you can become a digital economics expert, a digino
 
 💥 **[7. Core tension: access vs innovation](/diginomics/7-access-vs-innovation):** In the final lesson of this course we look at the core tension at play within the information economy, that of access vs innovation. A tension that shows up in conflicts over access to essential medicines during the AIDS epidemic to tensions over funding the software we use everyday. Finally, we ask if there is a way out of this tension?
 
-## Stay in touch
+## Prefer email?
 
-Get new writing on the digital economy and the open information society by email.
+Get the same course as one lesson a day in your inbox.
 
-<form method="post" action="https://mailer.lifeitself.org/newsletter/v1" class="or-signup flex flex-col items-start gap-y-3 max-w-sm">
-  <label for="or-email-d" class="sr-only">Email address</label>
-  <input id="or-email-d" name="email" type="email" autocomplete="email" required class="w-full min-w-0 flex-auto rounded-md border bg-white px-3.5 py-2 text-gray-700 shadow-sm ring-1 ring-inset ring-gray-700 sm:text-sm sm:leading-6" placeholder="Enter your email">
-  <input type="hidden" name="target" value="open-revolution">
-  <input type="hidden" name="redirect" value="https://openrevolution.net/thanks">
-  <button type="submit" class="w-full max-w-xs rounded-md border border-transparent bg-gray-700 px-6 py-2 text-base font-medium text-white shadow-sm hover:bg-gray-900">Subscribe</button>
-  <p class="text-sm text-gray-500">Send me the Open Revolution newsletter. Unsubscribe at any time. <a href="https://lifeitself.org/privacy-policy">Privacy policy</a></p>
+<form method="post" action="https://mailer.lifeitself.org/subscribe" class="or-signup flex flex-col items-start gap-y-3 max-w-sm">
+  <label for="or-email-c" class="sr-only">Email address</label>
+  <input id="or-email-c" name="email" type="email" autocomplete="email" required class="w-full min-w-0 flex-auto rounded-md border bg-white px-3.5 py-2 text-gray-700 shadow-sm ring-1 ring-inset ring-gray-700 sm:text-sm sm:leading-6" placeholder="Enter your email">
+  <input type="hidden" name="subscription" value="diginomics-101">
+  <input type="hidden" name="redirect" value="https://openrevolution.net/diginomics/thanks">
+  <button type="submit" class="w-full max-w-xs rounded-md border border-transparent bg-gray-700 px-6 py-2 text-base font-medium text-white shadow-sm hover:bg-gray-900">Send me Lesson #1</button>
+  <p class="text-sm text-gray-500">One lesson a day for a week, from Rufus Pollock. Unsubscribe at any time. <a href="https://lifeitself.org/privacy-policy">Privacy policy</a></p>
 </form>
 
 ## Going deeper
