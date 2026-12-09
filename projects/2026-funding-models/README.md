@@ -1,6 +1,6 @@
 # Funding models: a page per model, with diagrams
 
-Planning: brief (draft 2026-12-09, from Rufus's instruction "doing all the funding models with good diagrams") > next: build
+Planning: built and live 2026-12-09 (models, areas, guide, redirects). Sources and new text: [provenance](provenance.md). Still open, in Beads: Rufus's review; redirect of the old iMed domain; restyle of the diagrams once the site design is picked.
 
 Done when:
 
