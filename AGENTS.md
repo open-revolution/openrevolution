@@ -16,7 +16,7 @@ Tasks live only in Beads (`bd ready`, `bd show <id>`), never in Markdown lists. 
 
 ## Pushing
 
-Pushing to `main` may deploy the live site. Ask Rufus first until the move to Flowershow Cloud is finished.
+Pushing to `main` publishes the live site: Flowershow Cloud syncs from GitHub `main` within a minute or two.
 
 ## Changelog
 
