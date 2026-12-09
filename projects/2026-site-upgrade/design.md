@@ -2,7 +2,7 @@
 title: Design — brief, feel, directions and diagram style
 type: note
 created: '2026-12-09'
-status: directions shown, awaiting Rufus's pick
+status: direction A (Paperback) chosen and built
 ---
 
 # Design — brief, feel, directions and diagram style
@@ -32,7 +32,7 @@ Tasks: `openrev-ly4.3` (design), `openrev-ly4.10` (apply). Site brief: [brief.md
 
 Not: a start-up landing page; a think-tank news portal; "tech" imagery (circuits, gradients, glowing nodes); a protest poster.
 
-Status: proposed, awaiting Rufus's yes.
+Status: agreed by Rufus, 2026-12-09.
 
 ## Diagram style (shared; for the funding-model diagrams)
 
@@ -79,9 +79,24 @@ Shared by all three: the level markers (full disc = finished piece, half = lesso
 
 ## Decisions
 
-Awaiting Rufus: the feel, the direction, whether the yellow carries over (recommended: as a field only), the mark.
+Rufus, 2026-12-09: direction **A, Paperback** ("yes A"); the feel and the seed mark approved; pushing straight to `main` is fine.
+
+- Yellow is a field on the home page and the one emphasis fill in diagrams. It is never a text colour and is not a band on chapter pages.
+- Red (`--or-accent-2`) appears at most once a page: the chapter numeral, or the subtitle on the book's landing page.
+- Level markers: full disc for a finished piece, half disc for a lesson, open ring for a working note. They show on chapters and lessons (beside the label above the title) and on the Library lists.
+- The mark is a single dandelion seed (`img/seed.svg`, `img/favicon.svg`).
+- One sign-up form: `form.or-signup`, a plain form post. It is in the footer of every page.
 
 ## Build notes
 
-- Hooks found on the live site: `.site-navbar*`, `.page-header-title`, `.page-header-description` (chapters and lessons carry "chapter N of 13" / "lesson N of 7" there), `.post-layout` / `.post-page` (news and notes), `.list-component*` (the `/news` and `/notes` lists), `.rendered-mdx`, `.site-footer-custom`. Theme variables: `--font-heading`, `--font-body`, `--color-l-*`, `--post-*`, `--list-*`.
-- Local check without publishing: a Playwright script loads the live site with the local `custom.css` swapped in.
+- Everything is in `custom.css`, with variables at the top (`--or-ink`, `--or-paper`, `--or-accent`, `--or-accent-2`, `--or-muted`, `--or-rule`, and the three font stacks). Fonts load from Google Fonts by `@import` on the first line.
+- Rules for running text are written against `#mdxpage`, because the theme's own prose rules out-rank a plain `.rendered-mdx` selector.
+- Chapter and lesson pages are recognised by the line at their foot (`hr` then a paragraph linking to `/book` or `/diginomics`). The chapter numeral is keyed on that line's last link, so renaming a chapter file means updating one rule.
+- Home (`index.md`) and the book's landing page (`book/index.md`) are `layout: plain` pages built from `or-` classes (`or-hero`, `or-band`, `or-wrap`, `or-cols`, `or-rows`, `or-quote`, `or-toc`, `or-get`). The words were carried over unchanged.
+- Local check without publishing: a Playwright script loads the live site with the local `custom.css`, footer and page body swapped in.
+
+## Open after this build
+
+- **Working-note marker on note pages.** News posts and notes share one template, so CSS cannot tell them apart. The Library list marks notes with the open ring; the note pages themselves need a class or a front-matter-driven hook from whoever owns `notes/**`.
+- **Funding-model and area diagrams** are image files with their own palette (white ground, orange and blue lines, small tracked capitals). They sit on the paper through `mix-blend-mode: multiply`, but should be regenerated in the shared diagram style above: ink `#1a1814`, yellow `#f8d858` for the one emphasis fill, red `#b3311f` for closed or cost, Jost for labels, sentence case.
+- **Home card title** still reads "Funding the Commons" though the section is now "How to fund open". Wording, so left for Rufus.

@@ -1,8 +1,8 @@
 {
   "siteName": "Open Revolution",
   "description": "An open world: a world in which information is openly and freely available to us all, and its creators are paid.",
-  "favicon": "💐",
-  "showLogo": false,
+  "favicon": "/img/favicon.svg",
+  "showLogo": true,
   "analytics": "G-SZTB5WW5H4",
   "theme": {
     "defaultMode": "light",
@@ -151,5 +151,6 @@
       "to": "/funding/models/commons-based-peer-production",
       "permanent": true
     }
-  ]
+  ],
+  "logo": "img/seed.svg"
 }
