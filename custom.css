@@ -342,3 +342,5 @@ a.or-row:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; 
 .or-hero-art { max-width: 38rem; align-self: end; margin-bottom: -4.5rem; }
 @media (max-width: 800px) { .or-hero .or-wrap { grid-template-columns: minmax(0, 1fr); } .or-hero-art { order: 2; max-width: 100%; margin: 1.5rem 0 -3rem; align-self: auto; } }
 #mdxpage .or-quote footer img { width: 3.5rem; height: 3.5rem; filter: none; }
+.site-navbar-site-title img { height: 2.5rem; width: auto; }
+.or-foot-name img { height: 2.5rem; width: auto; }
