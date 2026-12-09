@@ -5,8 +5,6 @@ authors:
   - rufus-pollock
 ---
 
-<p class="book-nav">The Open Revolution · 5 of 13</p>
-
 Although the platform monopolies Google, Facebook and Microsoft each consist of a single firm, this need not be so. It is possible for a platform to be neutral, either not owned by anyone or owned by all of those who use it. For its computing and communication needs, the world has converged on a single network and single set of protocols, yet the internet is not owned or controlled by any one firm. As long as you adhere to the technicalities of the internet protocols and certain legal rules excluding anti-social content, you can connect to the internet and to other users. The internet is a platform that mediates between all of its users impartially.
 
 Contrast this with Facebook and you can see how different things could be: Facebook provides media sharing, communication, identification and spam-management services, but its protocols and platform are largely proprietary and controlled by the company, which ultimately determines who uses them and for what. The difference between these two kinds of platform was made starkly clear in spring 2018 by the Cambridge Analytica scandal. Facebook took a large share of the blame for misuse of personal information; no one blamed the internet itself.

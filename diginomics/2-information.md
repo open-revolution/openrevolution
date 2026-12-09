@@ -4,8 +4,6 @@ description: "Diginomics 101, lesson 2 of 7"
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav">Diginomics 101 · Lesson 2 of 7</p>
-
 Do you know why most people get frustrated with the digital economy and over complicate it in their heads? Today, we’re going to tell you and it is all related to one simple fact, that once we tell you it will seem so obvious.
 
 But first, let’s have some fun. Take a look at the image below, and answer this question: 

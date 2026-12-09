@@ -4,8 +4,6 @@ description: "Everything you need to understand the key principles of the digita
 authors: [rufus-pollock, theo-cox]
 ---
 
-**Everything you need to understand the key principles of the digital economy, and what this means for you and your society.**
-
 Seven short lessons, over 9000 words, 5 key principles, and simple frameworks you can start using to build sustainable digital businesses and ecosystems, today. Written by Rufus Pollock and Theo Cox, creators of the Open Revolution and advisers on digital strategy to leading governments, IGOs and companies for over two decades.
 
 <p><a href="/diginomics/1-new-digital-economy" class="or-button">Start with lesson 1 →</a></p>

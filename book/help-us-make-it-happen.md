@@ -5,8 +5,6 @@ authors:
   - rufus-pollock
 ---
 
-<p class="book-nav">The Open Revolution · 12 of 13</p>
-
 Concerted action is required if we are to create an Open world. Some people assume that because digital technology makes it so easy to share freely, nothing can hold back the free flow of information. But optimism about the inevitability of Openness is naive about the interplay of technology and power. For power, whether that of special interest groups or us collectively through the state, does much to shape and control the impact of technology, especially in this area of information. Even if digital technology did create a world in which information could not be prevented from flowing freely, there would still be the question of who pays to create it in the first place. In the absence of a new financial structure such as proposed here, free information might well *hinder* innovation and creativity, by robbing innovators of their income, so impoverishing us all.
 
 Another mistaken assumption is that if we leave the free market to work, the Open business model will prevail on its own. Alas, whilst Open business models in a Closed world (or community efforts such as Wikipedia) are impressive, they can only pay for a very small portion of the information we want and need. Many important information goods -- such as new medicines or new films -- have no obvious Open business model in a Closed world without remuneration rights.

@@ -4,8 +4,6 @@ description: "Diginomics 101, lesson 1 of 7"
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav">Diginomics 101 · Lesson 1 of 7</p>
-
 Today is an exciting day. Do you know why? 
 
 Today is the day you get to embark on a new adventure into the digital world. Here you will gain profound insights into the new digital world we are now living in. 

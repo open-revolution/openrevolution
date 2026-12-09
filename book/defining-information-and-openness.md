@@ -5,8 +5,6 @@ authors:
   - rufus-pollock
 ---
 
-<p class="book-nav">The Open Revolution · 3 of 13</p>
-
 On the edge of the Gobi desert in north-west China is the town of Dunhuang. For hundreds of years it was a major stopping place for travellers on the silk road from Europe to China. Carved into a cliff outside the city is a hidden cave, part of ancient holy site called the Caves of a Thousand Buddhas. The cave was sealed up around 1000 AD when Dunhuang was threatened by the Hsi-Hsia kingdom to the north. Forgotten, it lay undisturbed for the best part of a millennium. Then one day in 1900, a young monk exploring the cliffs accidentally discovered the sealed entrance.
 
 Inside was a treasure trove: more than forty thousand silk and paper scrolls and manuscripts, all perfectly preserved over the centuries by the dry desert air. One of the most precious of these is a paper scroll nearly five metres long, made of seven strips of yellowing paper. On the scroll is a copy of the Diamond Sutra, one of the most important texts of the Buddhist faith. Having been obtained in 1907 by the explorer Sir Marc Aurel Stein on his expedition across the Gobi desert, it lives today in the British Library, and can be viewed online.

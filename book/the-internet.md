@@ -5,8 +5,6 @@ authors:
   - rufus-pollock
 ---
 
-<p class="book-nav">The Open Revolution · 6 of 13</p>
-
 The internet is *the* infrastructure of the information age. It is the road and rail of the modern era -- an information superhighway. It is also the greatest example of an Open system that we have, created to an Open design to provide freedom and possibilities to all. The freedom it gives has allowed the global community to create new uses unimagined by its original architects. It was on the internet that Google and Amazon were launched; it was on the internet that a billion websites bloomed; it was on the internet that the digital economy took off.
 
 Openness was central to this prolific activity, but it was by no means inevitable -- in fact, it is an anomaly. Other telecommunications networks have almost all been Closed, having both a restricted series of connections and specific, limited forms of data. Permission to connect was closely guarded by network owners -- think of national telephone monopolies -- and the uses to which they were put were predetermined.

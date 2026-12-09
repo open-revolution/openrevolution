@@ -5,8 +5,6 @@ authors:
   - rufus-pollock
 ---
 
-<p class="book-nav">The Open Revolution · 4 of 13</p>
-
 Of the two major kinds of monopoly rights over information, patents are regarded as the broader, covering more of the idea or approach of an invention, whereas copyright focuses on exact, or close to exact, duplication. Originally concerned with the copying of printed books, the scope of copyright has grown to include almost all material that has a precise linguistic or symbolic form and can therefore be copied. This now includes not only cultural works such as music and films but commercial information such as software. And the distinction from patents has become somewhat blurred as copyright has been extended to cover, say, fictional characters and the design of software interfaces. Whereas patents and copyright were originally distinct, they are now classified as branches of the same tree of information-related monopoly rights, “intellectual property”.
 
 Nevertheless, distinctions remain. For example, patents are relatively short: even if extended, they rarely run for more than 20 years. Copyright, by contrast, is now very long: often amounting to a monopoly for seventy years or more beyond the life of the author, so that it is common for the works of authors long dead to remain under the control of descendants or trustees, or of corporations which have bought the rights.

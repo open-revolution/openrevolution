@@ -5,8 +5,6 @@ authors:
   - rufus-pollock
 ---
 
-<p class="book-nav">The Open Revolution · 1 of 13</p>
-
 In March 2018, when the scandal broke around the political consulting firm Cambridge Analytica and Facebook, the *Guardian* in London quoted a former director of the consultancy:
 
 > Corporations like Google, Facebook, Amazon, all of these large companies, are making tens or hundreds of billions of dollars [from] monetising people's data ... I've been telling companies and governments for years that data is probably your most valuable asset. Individuals should be able to monetise their own data -- that's their own human value, not to be exploited.

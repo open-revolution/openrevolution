@@ -4,8 +4,6 @@ description: "Diginomics 101, lesson 4 of 7"
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav">Diginomics 101 · Lesson 4 of 7</p>
-
 Maybe when you hear the word economics you switch off? Or maybe you think economics is all about making money? Well today we’re here to tell you that you can get everything you need to know about diginomics (and legacy economics) with a simple good old fairy tale. Are you ready? Well strap in!
 
 ![](/assets/diginomics/apple_trees.jpeg)

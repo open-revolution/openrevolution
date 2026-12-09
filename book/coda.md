@@ -5,8 +5,6 @@ authors:
   - rufus-pollock
 ---
 
-<p class="book-nav">The Open Revolution · 13 of 13</p>
-
 Fifteen hundred years ago, in 6th-century Ireland, a dispute over the copying of a book led to a pitched battle. At its heart was a priest named Colmcille, better known to us as St Columba. After ordination at 25, he began travelling around Ireland and founded three dozen monasteries in 15 years. With shortages of books restricting religious scholarship, he copied manuscripts whenever he could, and encouraged his monks to do the same, to spread the Church's teachings.
 
 The Vulgate was St Jerome's great 5th-century translation of the Bible into Latin. The first copy to reach Ireland was brought from Rome by Finnian of Molville. Although so protective of his book that he would not allow others access to it, Finnian had been one of Colmcille's teachers and he made an exception for his pupil, allowing him to read the translation so long as he did not copy it. Colmcille acquiesced, but ignored the restriction, no doubt feeling that this knowledge was too precious to be locked away.
@@ -27,4 +25,4 @@ Colmcille's understanding that the text of the Vulgate could not be property in 
 
 ---
 
-← [Help us Make it Happen](/book/help-us-make-it-happen) · [Contents](/book)
+← [Help us Make it Happen](/book/help-us-make-it-happen) · [Contents](/book) · [Acknowledgements](/book/acknowledgements) →

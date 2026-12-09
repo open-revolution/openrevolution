@@ -4,8 +4,6 @@ description: "Diginomics 101, lesson 6 of 7"
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav">Diginomics 101 · Lesson 6 of 7</p>
-
 Most people want to have their cake and eat it, a bit like this hungry child below. I mean of course they do, the cake is delicious! When we devour it in one bite, (OK maybe two if we’re realistic), without really thinking, it doesn’t always sit well, or maybe it wasn’t even ours to eat in the first place! Well this is kind of what happens with costless copying and the rules of the legacy economy, they don’t sit well together, and some of us are left hungry because of it.
 
 So let’s dive into today’s lesson like a fork into a slice of cake! 

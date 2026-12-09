@@ -5,8 +5,6 @@ authors:
   - rufus-pollock
 ---
 
-<p class="book-nav">The Open Revolution · 8 of 13</p>
-
 26 June 2000. In Washington and London Bill Clinton and Tony Blair announce the release of the first complete draft of the human genome -- our shared genetic code. The achievement is compared to the moon landings or even the invention of the wheel. Missing from the announcement, and much of the coverage, was one key fact. That the genome -- nature's ultimate database -- would be "open", publicly and freely available for anyone to look at and use, be they researcher, startup company or school-child.
 
 Nor did the coverage make clear how close a call it had been, how very near we had come to having a "closed" genome, controlled and owned by a single private company who would have limited access to those who paid -- and would agree to keep the information closed so as to preserve the monopoly.

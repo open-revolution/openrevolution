@@ -5,8 +5,6 @@ authors:
   - rufus-pollock
 ---
 
-<p class="book-nav">The Open Revolution · 11 of 13</p>
-
 The principal advantages of the Open model are simple:
 
 - Universal access to information

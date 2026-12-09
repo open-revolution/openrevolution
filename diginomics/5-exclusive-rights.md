@@ -4,8 +4,6 @@ description: "Diginomics 101, lesson 5 of 7"
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav">Diginomics 101 · Lesson 5 of 7</p>
-
 Let’s return to our fairy-tale from yesterday and add a twist. No-one likes to lose money, least of all Mr Gates. That’s why the legacy economy, this world of atoms, has generally worked so well, so it kind of makes sense to keep working with these rules, no? Well let’s find out!
 
 ![](/assets/diginomics/private_property.jpeg)

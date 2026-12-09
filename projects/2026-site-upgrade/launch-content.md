@@ -13,7 +13,8 @@ The launch pages in the brief are built on branch `claude/content-plan-72ff86`, 
 - **Chapters:** split by script from the book's Markdown (`data-revolution/v2/open-revolution.md`). No word of the text was changed. Each chapter carries its own footnotes (17 in all) and a previous/contents/next line.
 - **`/book`:** the old home page's "Get the Book", "What People are Saying" and "About the Author" sections, moved as they were. Changed: "Audry Tang" corrected to "Audrey Tang"; the donation sentence and "Make a Donation" links removed (the Donorbox page is retired); "Read a free sample" now reads "Read it online" and goes to the prologue.
 - **Added:** the contents list, and one sentence above it: "The whole text is here to read, chapter by chapter." (The sentence before it is from the old page.)
-- Not included: the book's acknowledgements, opening quotations and "Why this matters to everyone" (separate files in the book source). Easy to add as pages.
+- **Acknowledgements:** added as `/book/acknowledgements`, unchanged, linked from the contents and the coda.
+- Not included: the opening quotations and "Why this matters to everyone" (separate files in the book source that were not in the published build).
 
 ## Diginomics (`/diginomics` and 7 lessons)
 
@@ -39,7 +40,7 @@ The launch pages in the brief are built on branch `claude/content-plan-72ff86`, 
 - **Comparing the models:** sentences from the "comparing models" note, with links to it and to the summary of past work.
 - **The full guide (in progress):** the 2023 outline from GitHub issue 70, tidied into a numbered list. Added: the italic line saying it is unfinished. "Why emissions data? not important, we just want a concrete example" is lightly recast.
 - **By area and Further reading:** new link lists; the only prose added is one-line labels.
-- **Not done:** the overview diagram. The Excalidraw sketches have not been exported.
+- **Not done, on purpose:** the overview diagram. The main Excalidraw link opens a live shared working canvas ("Diginomics landing page"), a sprawl of planning notes rather than a diagram for readers, and opening it means joining the scene as an editor. A clean diagram should be redrawn when the full guide is written.
 - Nothing is taken from the held-back business-models report.
 
 ## About (`/about`)
@@ -71,6 +72,7 @@ New index page: lists of existing pages under Essays, Talks, Cases, Notes and Re
 ## Not done here
 
 - No visual design: the pages use the port's existing styles.
-- Not rendered on Flowershow yet: the preview site has not been republished from this branch, so layout is unchecked.
+- Rendered check, 2026-12-09: the branch is published to the preview at https://openrevolution-preview-rufuspollock.flowershow.me. Home, `/book`, a chapter with footnotes, the course page, two lessons, `/funding`, `/vision`, `/about` and `/library` load; all ten redirects answer 308 to the right page; footnotes link both ways; lesson images load; home and lesson 6 do not scroll sideways at 375px. `/projects` and `/full-summary` return 404.
+- The preview is on the Free plan, so it shows Flowershow's default footer ("All rights reserved") in place of the custom one. Premium fixes that.
 - `/newsletter` still has the dead Sendinblue form; the book download step with optional email is not built. Both wait on Brevo.
 - The FAQ is unchanged and not reviewed against the new framing.

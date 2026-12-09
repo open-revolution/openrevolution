@@ -4,8 +4,6 @@ description: "Diginomics 101, lesson 7 of 7"
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav">Diginomics 101 · Lesson 7 of 7</p>
-
 We can’t believe it’s your final lesson! With all your new found knowledge related to the digital economy, we are sure you can see the benefits and the problems related to how we are currently navigating things. It might feel like a bit of a tightrope walk, precariously balancing two extremes and you’d be right. 
 
 Yesterday we spoke about how applying the old rules to the new economy, aside from creating mass inequality, are also bringing into our awareness a core tension between access and innovation that arises from costless copying. So if you’re ready, let’s go walk this tightrope together!

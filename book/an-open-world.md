@@ -5,8 +5,6 @@ authors:
   - rufus-pollock
 ---
 
-<p class="book-nav">The Open Revolution · 2 of 13</p>
-
 Today, in a digital age, who owns information owns the future. In this digital world, we face a fundamental choice between Open and Closed. In an Open world information is shared by all -- freely available to everyone. In a Closed world information is exclusively "owned" and controlled.
 
 Today, we live in a Closed world. A world of extraordinary and growing concentrations in power and wealth. A world where innovation is held back and distorted by the dead hand of monopoly; where essential medicines are affordable only to the rich; where freedom is threatened by manipulation, exclusion and exploitation; and each click you make, every step you take, they'll be watching you.

@@ -4,8 +4,6 @@ description: "Diginomics 101, lesson 3 of 7"
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav">Diginomics 101 · Lesson 3 of 7</p>
-
 We know you’re still waiting for the answer to yesterday’s question - what is the difference between digital stuff and atom stuff. We’ll get to it soon. But, first, take a moment to think about sharing, do you like to share? How does it make you feel? Sharing is at the heart of today’s lesson.
 
 So without further ado, let us share the lesson with you.

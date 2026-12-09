@@ -41,6 +41,7 @@ layout: plain
         <li><a href="/book/help-us-make-it-happen">Help us Make it Happen</a></li>
         <li><a href="/book/coda">Coda: The Original Copyfight</a></li>
   </ol>
+  <p><a href="/book/acknowledgements">Acknowledgements</a></p>
 </section>
 <section id="get-book">
   <div class="bg-gray-100">

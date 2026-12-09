@@ -5,8 +5,6 @@ authors:
   - rufus-pollock
 ---
 
-<p class="book-nav">The Open Revolution · 10 of 13</p>
-
 Patents and copyrights do, of course, exist for a reason, so let's look at one crucial instance. Patents support the research and development of new medicines. Formulating and testing new drugs is extremely expensive. Without monopoly protection, the argument goes, competition (copying of drugs by other manufacturers) would drive drug prices down so far that pioneers would see little or no return on their substantial investment. Without the anticipation of high return companies and their investors might never risk the expense of research, and rather than high-priced drugs we'd simply have no drugs at all.
 
 This logic is not wrong, so much as misplaced. There are Open-compatible ways to fund the development of new medicines that are more effective than patents at rewarding innovators and stimulating innovation. We can make medicines available to everyone at the cost of manufacture *and* fund medical innovation at, or even above, the level we do today.
