@@ -16,7 +16,7 @@ Here is the summary of models we outlined in two of our major projects in the ar
 
 ### iMed Horizon Scan: Grants, Monopoly Rights, Prizes and Remuneration Rights
 
-The [iMed Horizon Scan](https://imedproject.org/horizon-scan/) report outlined 4 models for funding medical R&D:
+The [iMed Horizon Scan](/imed/horizon-scan/index.html) report outlined 4 models for funding medical R&D:
 
 * **Grants**: unconditional, upfront funding for research.
 * **Monopoly rights**: where an innovator may obtain a temporary monopoly (a patent) for a new discovery (such as a drug), and which allows them to set prices at the profit maximizing point rather than health impact maximizing point or linked to cost of research and manufacture.

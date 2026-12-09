@@ -112,7 +112,7 @@ Proposals of this kind have been made before: the Health Impact Fund of Aidan Ho
 
 * [Openness: The Best Medicine](/book/the-best-medicine), the book's chapter on medicines, and [Meet Jamie Love](/book/meet-jamie-love).
 * [Remuneration Rights](/remuneration-rights): the full paper, with the section on medical and pharmaceutical research and development.
-* The iMed project's white paper, *Remuneration Rights: An innovative two-part payment system for funding medicines*, and its horizon scan of funding proposals, at [imedproject.org](https://imedproject.org).
+* The iMed project's site, kept as it was: [iMed](/imed/index.html), with its [white paper](/imed/white-paper/index.html), *Remuneration Rights: An innovative two-part payment system for funding medicines*, its [horizon scan](/imed/horizon-scan/index.html) of funding proposals, the [proposals database](/imed/proposals-database/index.html) and the [FAQ](/imed/faq/index.html).
 * Notes: [drug spending](/notes/drug-spending), [the cost of medical research and development](/notes/medical-research-and-development-cost), [hepatitis C](/notes/hepatitis-c) and the [medical innovation convention](/notes/medical-innovation-convention).
 
 ---
