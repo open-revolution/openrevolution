@@ -1,6 +1,6 @@
 {
   "siteName": "Open Revolution",
-  "description": "Forget everything you know about the digital age. It’s not about privacy, surveillance, AI or blockchain—it’s about ownership. Because, in a digital age, who owns information owns the future.",
+  "description": "An open world: a world in which information is openly and freely available to us all, and its creators are paid.",
   "favicon": "💐",
   "showLogo": false,
   "analytics": "G-SZTB5WW5H4",
@@ -12,36 +12,28 @@
     "title": "Open Revolution",
     "links": [
       {
-        "href": "/news",
-        "name": "News"
-      },
-      {
-        "href": "/events",
-        "name": "Events"
-      },
-      {
-        "href": "/faq",
-        "name": "FAQ"
-      },
-      {
-        "href": "/preview",
-        "name": "Preview"
+        "href": "/vision",
+        "name": "Vision"
       },
       {
         "href": "/diginomics",
         "name": "Diginomics"
       },
       {
-        "href": "/platformnomics",
-        "name": "Platformnomics"
+        "href": "/funding",
+        "name": "Funding"
       },
       {
-        "href": "/make-it-happen",
-        "name": "Get Involved"
+        "href": "/book",
+        "name": "Book"
       },
       {
-        "href": "/contact",
-        "name": "Contact"
+        "href": "/library",
+        "name": "Library"
+      },
+      {
+        "href": "/about",
+        "name": "About"
       }
     ]
   },
@@ -79,6 +71,56 @@
     {
       "from": "/faqs",
       "to": "/faq"
+    },
+    {
+      "from": "/preview",
+      "to": "/vision",
+      "permanent": true
+    },
+    {
+      "from": "/design-digital-business-models",
+      "to": "/funding",
+      "permanent": true
+    },
+    {
+      "from": "/guide",
+      "to": "/funding",
+      "permanent": true
+    },
+    {
+      "from": "/first-copy",
+      "to": "/funding",
+      "permanent": true
+    },
+    {
+      "from": "/inequality",
+      "to": "/news/tedx-tech-hidden-cause-of-inequality-rufus-pollock-2018",
+      "permanent": true
+    },
+    {
+      "from": "/make-it-happen",
+      "to": "/about",
+      "permanent": true
+    },
+    {
+      "from": "/contact",
+      "to": "/about",
+      "permanent": true
+    },
+    {
+      "from": "/events",
+      "to": "/library",
+      "permanent": true
+    },
+    {
+      "from": "/pay-what-feels-right",
+      "to": "/book",
+      "permanent": true
+    },
+    {
+      "from": "/open-revolution",
+      "to": "/book",
+      "permanent": true
     }
   ]
 }

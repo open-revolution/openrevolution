@@ -43,3 +43,8 @@ iframe { max-width: 100%; }
 /* Sign-up form on the Designing Digital Business Models page */
 iframe.or-signup { height: 350px; }
 @media (min-width: 640px) { iframe.or-signup { height: 300px; } }
+
+/* Book chapters and course lessons */
+.book-nav { color: #6b7280; font-size: 0.875rem; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 2rem; }
+.or-button { display: inline-block; background: #fde047; color: #1f2937; font-weight: 600; padding: 0.75rem 2rem; border-radius: 0.375rem; text-decoration: none; }
+.or-button:hover { background: #facc15; }

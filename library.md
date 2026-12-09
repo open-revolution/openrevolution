@@ -2,15 +2,65 @@
 title: Library
 ---
 
-We are maintaining a library of articles, papers, books and other materials related to this area.
+Essays, talks, cases and working notes on the open information society and the economics of the digital age.
 
-## Browse the Library
+## Essays
 
-Explore our library online here:
+* [Platformnomics: Platforms, Platform Monopolies & How to Fix Them](/platformnomics)
+* [Remuneration Rights](/remuneration-rights)
+* [Kronos Effect](/kronos-effect)
+* [The Problem with Facebook and Google is Monopoly not Privacy](/news/2018-07-31-facebook-and-google-need-fewer-controls-not-more) (2018)
+* [The Open Revolution: the vital struggle of open vs closed, free vs unfree](/news/2018-06-12-the-open-revolution-vital-struggle-of-open-vs-closed) (2018)
+* [The Monopolists are Happy](/news/2018-07-04-the-monopolists-are-happy) (2018)
+* [Intellectual property as theft](/news/2018-06-21-intellectual-property-as-theft) (2018)
+* [Information and Platform Coops: Collective Funding of Information Goods from Software to Platforms to Medicines](/news/information-coops) (2017)
+* [Matrix and Element: a case study of funding an open protocol for real time chat](/news/matrix-new-vector-real-time-chat-open-decentralized) (2021)
+* [From Open Revolution to Diginomics: a major evolution of the project is underway](/news/open-revolution-to-diginomics) (2023)
+
+All posts, newest first: [news](/news).
+
+## Talks, interviews and reviews
+
+* [Digital Tech + Exclusive Ownership: the Hidden Source of Inequality and Instability](/news/tedx-tech-hidden-cause-of-inequality-rufus-pollock-2018) (2018)
+* [Talk at The Open Research Week 2021: The Open Revolution - Making a radically fairer and free future](/news/talk-open-research-week-2021-open-revolution) (2021)
+* [Interview in The Economist's Babbage podcast](/news/2018-08-01-interview-in-the-economists-babbage-podcast) (2018)
+* [Interview with Rufus Pollock](/news/2018-06-18-interview-with-rufus-pollock) (2018)
+* [Diane Coyle's Enlightened Economist Review of the Open Revolution](/news/diane-coyle-review-of-open-revolution) (2018)
+* [Open Data Conference in Zurich](/news/2018-07-10-open-data-conference-in-zurich) (2018)
+
+## Cases
+
+* [Triumph over Closed Minds: The Internet](/book/the-internet)
+* [Music to our Ears](/book/music-to-our-ears)
+* [How the Secret of Life Almost Stayed Secret](/book/the-secret-of-life) (the human genome)
+* [Openness: The Best Medicine](/book/the-best-medicine)
+* [Hepatitis C](/notes/hepatitis-c) (note)
+* [Matrix and Element: a case study of funding an open protocol for real time chat](/news/matrix-new-vector-real-time-chat-open-decentralized)
+
+## Notes
+
+The notes section is our more informal wiki and notebook: working notes, not finished pieces. A selection:
+
+* [Open World: a Vision and How to Get There](/notes/open-world)
+* [The open world manifesto: a blueprint for an open information society](/notes/open-world-manifesto) (2016)
+* [Why study diginomics?](/notes/why-diginomics) (2023)
+* [notes/digital-goods-are-different.md](/notes/digital-goods-are-different)
+* [notes/concepts.md](/notes/concepts)
+* [All our previous analyses of model types for incentivizing the production and distribution of data and information](/notes/summary-past-work) (2023)
+* [A starting point for comparing incentive models](/notes/comparing-models) (2023)
+* [The Unlikely Convergence of Baking and Mechanism Design](/notes/mechanisms-bread) (2023)
+* [Three Economic Ages: Agriculture, Industrial, Information](/notes/three-ages-agriculture-industrial-information) (2015)
+* [Economist Article: Time to Fix Patents](/notes/economist-2015-time-to-fix-patents)
+
+All notes: [notes](/notes). Everything on the site, A to Z: [index](/_all).
+
+## Reading list
+
+We are maintaining a library of articles, papers, books and other materials related to this area. Explore it online here:
 
 https://www.zotero.org/groups/1488082/diginomics/library
 
-## Contribute to the Library
+### Contribute to the reading list
 
 Guidance on how you can contribute to the library if you have been asked to contribute.
 

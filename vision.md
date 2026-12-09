@@ -1,29 +1,22 @@
 ---
-title: Book Preview
+title: "An Open World: the vision"
+description: "An open world, a world in which information is openly and freely available to us all, and its creators are paid. The argument of the Open Revolution in one essay."
+authors: [rufus-pollock]
 ---
 
-# Table of Contents
+*An open world, a world in which information is openly and freely available to us all.*
 
-- [Monopolising your attention](#monopolising-your-attention)
-  - [Openness and restoration of freedom and opportunity: free enterprise, free markets, free choice](#openness-and-restoration-of-freedom-and-opportunity-free-enterprise-free-markets-free-choice)
-- [Open Medicines](#open-medicines)
-  - [We have patents for a reason](#we-have-patents-for-a-reason)
-  - [But we have better open-compatible options for funding innovation](#but-we-have-better-open-compatible-options-for-funding-innovation)
-  - [This means more for everyone](#this-means-more-for-everyone)
-- [Robots and the Future of Work](#robots-and-the-future-of-work)
-  - [Robots should be wonderful - no more boring jobs!](#robots-should-be-wonderful---no-more-boring-jobs)
-  - [But who owns the robots?](#but-who-owns-the-robots)
-  - [Robots are owned by the few](#robots-are-owned-by-the-few)
-  - [Robots are made of information – not steel](#robots-are-made-of-information--not-steel)
-  - [Opening up information would democratise the robot revolution](#opening-up-information-would-democratise-the-robot-revolution)
-- [An Open World](#an-open-world)
-  - [The fundamental choice between open and closed](#the-fundamental-choice-between-open-and-closed)
-  - [Open means abundance for everyone](#open-means-abundance-for-everyone)
-  - [Is this too good to be true? (Something for nothing?)](#is-this-too-good-to-be-true-something-for-nothing)
-  - [Information is different because it is costlessly copyable](#information-is-different-because-it-is-costlessly-copyable)
-  - [We need to pay for the first copy – and we can open-compatibly](#we-need-to-pay-for-the-first-copy--and-we-can-open-compatibly)
-  - [It's about the rules not the technology](#its-about-the-rules-not-the-technology)
-  - [Choose open not closed](#choose-open-not-closed)
+Will the digital revolution give us digital dictatorships or digital democracies? Forget everything you think you know about the digital age. It’s not about privacy, surveillance, AI or blockchain—it's about ownership. Because, in a digital age, who owns information controls the future.
+
+Today, information is everywhere. From your DNA to the latest blockbusters, from lifesaving drugs to the app on your phone, from big data to algorithms. Our entire global economy is built on it and the rules around information affect us all every day.
+
+As information continues to move into the digital domain, it can be copied and distributed with ease, making access and control even more important. But the rules we have made for it, derived from how we manage physical property, are hopelessly maladapted to the digital world.
+
+We must make a choice between making information Open, shared by all, or making it Closed, exclusively owned and controlled. Today’s Closed digital economy is the source of problems ranging from growing inequality, to unaffordable medicines, to the power of a handful of tech monopolies to control how we think and vote.
+
+Choosing Open is the path to a more equitable, innovative and profitable future for all.
+
+*This essay began as the overview of the book [The Open Revolution](/book). It takes three cases in turn (attention, medicines, robots) and then sets out the alternative.*
 
 # Monopolising your attention
 
@@ -149,5 +142,13 @@ You can use a hammer to build a house or kill a man. Likewise digital technology
 
 And the most important of all those rules is the choice of open versus closed. That choice determines the economic and social structure of our information age. From openness comes freedom, equality, innovation, and even a different, better culture built on sharing, collaboration and generosity. From closed comes monopoly and exclusion, exploitation and inequality.
 
-This then is not a book about technology or for the digerati. It is a book about power and freedom and it is for anyone who cares about inequality or growth, culture or liberty in the years to come. Most of all it is a book about hope. An open world, a world in which information is openly and freely available to us all, is not only desirable and necessary -- it is possible too. 
+This then is not a book about technology or for the digerati. It is a book about power and freedom and it is for anyone who cares about inequality or growth, culture or liberty in the years to come. Most of all it is a book about hope. An open world, a world in which information is openly and freely available to us all, is not only desirable and necessary -- it is possible too.
 
+---
+
+## Where next
+
+* **Objections?** See the [frequently asked questions](/faq).
+* **Understand it:** [Diginomics 101](/diginomics), seven short lessons on how the digital economy works.
+* **Fund it:** [Funding the commons](/funding), how we pay for the first copy.
+* **Read the book:** [The Open Revolution](/book), free online.
