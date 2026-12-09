@@ -15,7 +15,7 @@ layout: plain
         <a href="/book" class="or-button or-button--quiet">Get the Book</a>
       </div>
     </div>
-    <div class="or-hero-art"><img src="/img/dandelion.png" width="1300" height="1003" alt="A dandelion letting go of its seeds, among ones and zeros"></div>
+    <div class="or-hero-art"><img src="/img/dandelion-tall.png" width="1300" height="1903" alt="A dandelion letting go of its seeds, among ones and zeros"></div>
   </div>
 </section>
 

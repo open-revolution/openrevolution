@@ -347,3 +347,7 @@ a.or-row:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; 
 /* The theme serves the logo at 32px; swap in the full-size file */
 .site-navbar-site-title img { content: url("/img/dandelion-mark.png"); height: 2.75rem; width: 2.75rem; object-fit: contain; }
 .or-foot-name img { height: 2.75rem; }
+/* Hero art: top level with the title, stem runs off the bottom of the band */
+.or-hero-art { position: relative; align-self: stretch; margin-bottom: 0; max-width: 40rem; }
+.or-hero-art img { position: absolute; top: 2.25rem; left: 0; width: 100%; height: auto; max-width: none; }
+@media (max-width: 800px) { .or-hero-art { margin: 1.5rem 0 -3rem; max-width: 100%; } .or-hero-art img { position: static; aspect-ratio: 1300 / 1003; object-fit: cover; object-position: left top; } }
