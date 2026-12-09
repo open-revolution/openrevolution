@@ -34,6 +34,10 @@
       {
         "href": "/about",
         "name": "About"
+      },
+      {
+        "href": "/changelog",
+        "name": "Changelog"
       }
     ]
   },
@@ -45,7 +49,6 @@
   "showBuiltWithButton": false,
   "contentExclude": [
     "/projects",
-    "/changelog",
     "/brevo-assets",
     "/content",
     "/AGENTS.md",
