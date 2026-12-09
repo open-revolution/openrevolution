@@ -1,5 +1,84 @@
 {
+  "siteName": "Open Revolution",
+  "description": "Forget everything you know about the digital age. It’s not about privacy, surveillance, AI or blockchain—it’s about ownership. Because, in a digital age, who owns information owns the future.",
+  "favicon": "💐",
+  "showLogo": false,
+  "analytics": "G-SZTB5WW5H4",
+  "theme": {
+    "defaultMode": "light",
+    "showModeSwitch": false
+  },
+  "nav": {
+    "title": "Open Revolution",
+    "links": [
+      {
+        "href": "/news",
+        "name": "News"
+      },
+      {
+        "href": "/events",
+        "name": "Events"
+      },
+      {
+        "href": "/faq",
+        "name": "FAQ"
+      },
+      {
+        "href": "/preview",
+        "name": "Preview"
+      },
+      {
+        "href": "/diginomics",
+        "name": "Diginomics"
+      },
+      {
+        "href": "/platformnomics",
+        "name": "Platformnomics"
+      },
+      {
+        "href": "/make-it-happen",
+        "name": "Get Involved"
+      },
+      {
+        "href": "/contact",
+        "name": "Contact"
+      }
+    ]
+  },
+  "showSidebar": false,
+  "showToc": false,
+  "showBacklinks": false,
+  "showBreadcrumbs": false,
+  "showTags": false,
   "contentExclude": [
-    "/projects"
+    "/projects",
+    "/changelog",
+    "/brevo-assets",
+    "/content",
+    "/AGENTS.md",
+    "/CLAUDE.md",
+    "/README.md",
+    "/SCRATCH.md",
+    "/full-summary.md",
+    "/.git",
+    "/.beads",
+    "/.claude",
+    "/.obsidian"
+  ],
+  "redirects": [
+    {
+      "from": "/news/index",
+      "to": "/news",
+      "permanent": true
+    },
+    {
+      "from": "/notes/index",
+      "to": "/notes",
+      "permanent": true
+    },
+    {
+      "from": "/faqs",
+      "to": "/faq"
+    }
   ]
 }

@@ -1,0 +1,45 @@
+/* Likeness of the previous openrevolution.net theme (Tailwind gray on white, system fonts). */
+:root {
+  --font-heading: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-body: var(--font-heading);
+  --color-l-foreground: #374151;
+  --color-l-accent: #a16207;
+  --post-max-width: 65ch;
+  --navbar-height: 4.5rem;
+}
+
+.site-navbar-site-name { font-weight: 800; }
+.site-navbar-link { color: #64748b; font-weight: 500; }
+
+/* Pages: one centred reading column, plain title */
+.layout-inner-center { max-width: calc(65ch + 3rem); margin-left: auto; margin-right: auto; }
+.page-header { border-bottom: 0; padding-bottom: 0; margin-bottom: 1.5rem; }
+.page-header-title { color: #111827; font-size: 2.25rem; font-weight: 800; line-height: 1.11; }
+
+/* Footer */
+.site-footer--custom, .site-footer--custom .site-footer-inner { border-top: 0; }
+.site-footer-custom { padding: 2.5rem 0 5rem; text-align: center; font-size: 1rem; }
+.site-footer-custom a { color: #111827; font-weight: 500; text-decoration: none; }
+.site-footer-custom p { margin: 1.25rem 0; }
+
+/* Running text inside `layout: plain` pages */
+.or-prose { color: #374151; line-height: 1.75; max-width: 65ch; padding-left: 1rem; padding-right: 1rem; }
+.or-prose p { margin: 1.25em 0; }
+.or-prose h1 { color: #111827; font-weight: 800; line-height: 1.11; margin: 0 0 0.9em; }
+.or-prose h2 { color: #111827; font-size: 1.5em; font-weight: 700; line-height: 1.33; margin: 2em 0 1em; }
+.or-prose h3 { color: #111827; font-size: 1.25em; font-weight: 600; line-height: 1.6; margin: 1.6em 0 0.6em; }
+.or-prose a { color: #111827; font-weight: 500; text-decoration: underline; }
+.or-prose strong { color: #111827; font-weight: 600; }
+iframe { max-width: 100%; }
+
+/* Wide tables, code and diagrams scroll inside the column instead of widening the page on phones */
+.layout-inner-center { width: 100%; min-width: 0; }
+@media (max-width: 640px) { .rendered-mdx table { display: block; overflow-x: auto; } }
+
+/* A-Z index: no dates, so no date column */
+.list-component--compact, .list-component--compact .list-component-item { display: block; }
+.list-component--compact .list-component-item { margin: 0.5rem 0; }
+
+/* Sign-up form on the Designing Digital Business Models page */
+iframe.or-signup { height: 350px; }
+@media (min-width: 640px) { iframe.or-signup { height: 300px; } }
