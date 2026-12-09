@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 392" width="100%" role="img" aria-label="Decision tree 3: no funder. Can the good be supplied free?" font-size="15" style="font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif; max-width: 480px; height: auto">
+<defs><marker id="arrow-choose-free" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<text x="14" y="35" fill="var(--or-ink, #1c1b19)" font-weight="700">Do suppliers have something to sell that sells</text>
+<text x="14" y="55" fill="var(--or-ink, #1c1b19)" font-weight="700">better when the good is free?</text>
+<text x="38" y="82" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Yes</text>
+<a href="/funding/models/complementary-goods" target="_top"><rect x="38" y="89" width="310" height="32" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/><text x="49" y="110" fill="var(--or-ink, #1c1b19)" font-weight="700" text-decoration="underline">Complementary goods and services</text></a>
+<text x="38" y="139" fill="var(--or-muted, #77736a)" font-size="14">Direct: services, hosting. Indirect: advertising.</text>
+<text x="38" y="157" fill="var(--or-muted, #77736a)" font-size="14">Check it earns enough to pay for the good itself.</text>
+<path d="M20,78 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="183" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">No</text>
+<text x="38" y="202" fill="var(--or-ink, #1c1b19)" font-weight="700">Will enough people do the work unpaid, and</text>
+<text x="38" y="222" fill="var(--or-ink, #1c1b19)" font-weight="700">keep doing it?</text>
+<text x="62" y="249" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Yes</text>
+<a href="/funding/models/commons-based-peer-production" target="_top"><rect x="62" y="256" width="283" height="32" rx="3" fill="none" stroke="var(--or-muted, #77736a)" stroke-width="1.5" stroke-dasharray="4 4"/><text x="73" y="277" fill="var(--or-muted, #77736a)" font-weight="700" text-decoration="underline">Commons-based peer production</text></a>
+<text x="62" y="306" fill="var(--or-muted, #77736a)" font-size="14">Works for small goods; hard to keep up at quality.</text>
+<path d="M44,245 H57" fill="none" stroke="var(--or-muted, #77736a)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="62" y="332" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">No</text>
+<text x="62" y="351" fill="var(--or-ink, #1c1b19)">Free provision will not work. Go back to tree 1</text>
+<text x="62" y="371" fill="var(--or-ink, #1c1b19)">and find a funder, or charge.</text>
+<path d="M44,328 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44,231 V328" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,179 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,64 V179" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

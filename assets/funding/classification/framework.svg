@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 596" width="100%" role="img" aria-label="How the pieces fit together" font-size="15" style="font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif; max-width: 480px; height: auto">
+<defs><marker id="arrow-framework" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="150" y="14" width="180" height="44" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
+<text x="240.0" y="41.0" fill="var(--or-ink, #1c1b19)" font-weight="700" text-anchor="middle">Business model</text>
+<path d="M240,58 V100" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-framework)"/>
+<text x="250" y="84" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">decompose into</text>
+<rect x="150" y="102" width="180" height="44" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
+<text x="240.0" y="129.0" fill="var(--or-ink, #1c1b19)" font-weight="700" text-anchor="middle">Building blocks</text>
+<rect x="8" y="156" width="152" height="34" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
+<text x="84.0" y="178.0" fill="var(--or-muted, #77736a)" font-size="14" text-anchor="middle">Revenue model</text>
+<rect x="164" y="156" width="152" height="34" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
+<text x="240.0" y="178.0" fill="var(--or-muted, #77736a)" font-size="14" text-anchor="middle">Legal structure</text>
+<rect x="320" y="156" width="152" height="34" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
+<text x="396.0" y="178.0" fill="var(--or-muted, #77736a)" font-size="14" text-anchor="middle">Supplier remuneration</text>
+<path d="M240,190 V250" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-framework)"/>
+<text x="250" y="216" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">assemble according to</text>
+<text x="250" y="234" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">constraints</text>
+<rect x="150" y="252" width="180" height="44" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
+<text x="240.0" y="279.0" fill="var(--or-ink, #1c1b19)" font-weight="700" text-anchor="middle">Types</text>
+<path d="M240,296 V338" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-framework)"/>
+<text x="250" y="322" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">fill in the details</text>
+<rect x="150" y="340" width="180" height="44" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-dasharray='4 4'/>
+<text x="240.0" y="367.0" fill="var(--or-ink, #1c1b19)" font-weight="700" text-anchor="middle">Detailed model</text>
+<path d="M330,274 H372 V426 H332" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-framework)"/>
+<text x="382" y="352" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">evaluate</text>
+<text x="382" y="370" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">against</text>
+<rect x="150" y="404" width="180" height="44" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
+<text x="240.0" y="431.0" fill="var(--or-ink, #1c1b19)" font-weight="700" text-anchor="middle">Features</text>
+<rect x="8" y="458" width="152" height="34" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
+<text x="84.0" y="480.0" fill="var(--or-muted, #77736a)" font-size="14" text-anchor="middle">Access</text>
+<rect x="164" y="458" width="152" height="34" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
+<text x="240.0" y="480.0" fill="var(--or-muted, #77736a)" font-size="14" text-anchor="middle">Profitability</text>
+<rect x="320" y="458" width="152" height="34" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
+<text x="396.0" y="480.0" fill="var(--or-muted, #77736a)" font-size="14" text-anchor="middle">Quality</text>
+<path d="M240,492 V536" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-framework)"/>
+<text x="250" y="520" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">sum up to</text>
+<rect x="110" y="538" width="260" height="44" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
+<text x="240.0" y="565.0" fill="var(--or-ink, #1c1b19)" font-weight="700" text-anchor="middle">Outcomes: social welfare, profit</text>
+</svg>

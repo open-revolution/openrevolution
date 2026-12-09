@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 592" width="100%" role="img" aria-label="Decision tree 2: a funder pays. Grants, prizes or remuneration rights?" font-size="15" style="font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif; max-width: 480px; height: auto">
+<defs><marker id="arrow-choose-funder" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<text x="14" y="35" fill="var(--or-ink, #1c1b19)" font-weight="700">Are you funding one defined result, or a</text>
+<text x="14" y="55" fill="var(--or-ink, #1c1b19)" font-weight="700">continuing stream of many works by many makers?</text>
+<text x="38" y="82" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">One defined result</text>
+<text x="38" y="101" fill="var(--or-ink, #1c1b19)" font-weight="700">Do you know who is best placed to deliver it?</text>
+<text x="62" y="128" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Yes</text>
+<a href="/funding/models/grants" target="_top"><rect x="62" y="135" width="76" height="32" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/><text x="73" y="156" fill="var(--or-ink, #1c1b19)" font-weight="700" text-decoration="underline">Grants</text></a>
+<text x="62" y="185" fill="var(--or-muted, #77736a)" font-size="14">Commission it: a fixed fee for the output.</text>
+<path d="M44,124 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="211" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">No</text>
+<a href="/funding/models/prizes" target="_top"><rect x="62" y="218" width="76" height="32" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/><text x="73" y="239" fill="var(--or-ink, #1c1b19)" font-weight="700" text-decoration="underline">Prizes</text></a>
+<text x="62" y="268" fill="var(--or-muted, #77736a)" font-size="14">An end prize if makers can fund the work</text>
+<text x="62" y="286" fill="var(--or-muted, #77736a)" font-size="14">themselves; milestone prizes, or grants to several</text>
+<text x="62" y="304" fill="var(--or-muted, #77736a)" font-size="14">teams, if not.</text>
+<path d="M44,207 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44,110 V207" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,78 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="330" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">A stream of works</text>
+<text x="38" y="349" fill="var(--or-ink, #1c1b19)" font-weight="700">Is there a measure of use or impact that</text>
+<text x="38" y="369" fill="var(--or-ink, #1c1b19)" font-weight="700">people accept as fair?</text>
+<text x="62" y="396" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Yes</text>
+<a href="/funding/models/remuneration-rights" target="_top"><rect x="62" y="403" width="193" height="32" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/><text x="73" y="424" fill="var(--or-ink, #1c1b19)" font-weight="700" text-decoration="underline">Remuneration rights</text></a>
+<text x="62" y="453" fill="var(--or-muted, #77736a)" font-size="14">Fix the fund and let use or impact divide it.</text>
+<text x="62" y="471" fill="var(--or-muted, #77736a)" font-size="14">Needs a funder committed to a standing fund: rare</text>
+<text x="62" y="489" fill="var(--or-muted, #77736a)" font-size="14">today.</text>
+<path d="M44,392 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="515" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">No</text>
+<a href="/funding/models/grants" target="_top"><rect x="62" y="522" width="76" height="32" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/><text x="73" y="543" fill="var(--or-ink, #1c1b19)" font-weight="700" text-decoration="underline">Grants</text></a>
+<text x="62" y="572" fill="var(--or-muted, #77736a)" font-size="14">Unconditional funding, as for basic research.</text>
+<path d="M44,511 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44,378 V511" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,326 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,64 V326" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
