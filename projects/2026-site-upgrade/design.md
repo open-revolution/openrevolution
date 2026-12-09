@@ -63,12 +63,25 @@ Minimal example:
 
 ## References looked at
 
-Kept for the first board: Works in Progress (home and an article), Asterisk (article), Stripe Press (The Dream Machine), Long Now (the "long now" diagram), Practical Typography (contents), Our World in Data (home). Anti-references: Vercel (start-up landing page), Brookings (think-tank portal). Held: Ink & Switch "Local-first software" (contents list and margin notes), Tufte CSS, Noema, Life Itself (family resemblance). Dropped: Pelican Books (site would not load), Public Domain Review (page gone).
+On the board: Works in Progress (home and an article), Asterisk (article), Long Now (the "long now" diagram), our own cover. Anti-references: Vercel (start-up landing page), Brookings (think-tank portal). Held as structure, not pictures: Our World in Data, Practical Typography, Stripe Press, Ink & Switch "Local-first software", Tufte CSS, Life Itself (family resemblance). Dropped: Pelican Books (site would not load), Public Domain Review (page gone).
 
 ## Directions
 
-Three readings of "an open book", shown side by side on the design page. Filled in once Rufus picks.
+Three readings of "an open book", shown side by side on the design brief page (a private Claude artifact titled "Open Revolution design brief"; Rufus has the link). A fresh art-director critique was applied before showing.
+
+| | Says | Type | Colour | Risk |
+|---|---|---|---|---|
+| **A. Paperback** (recommended) | The book has become a place; a Pelican paperback for the information age | Baskervville titles, Source Serif 4 text, Jost labels | Yellow `#f8d858` as a field on the home page only, paper `#fffdf7`, ink `#1a1814`, red `#b3311f` once a page (the chapter numeral) | Leans on the 2018 cover |
+| **B. Notebook** | A researcher's open notebook; knowledge base first | Newsreader throughout, IBM Plex Mono for facts | White, ink `#14161a`, blue `#2440c8` | Cool, familiar academic look |
+| **C. Field guide** | The argument, drawn; line drawings lead | Bricolage Grotesque titles, Literata text | White, ink `#1b1a17`, yellow discs | Needs about ten good drawings |
+
+Shared by all three: the level markers (full disc = finished piece, half = lesson, open ring = working note); the diagram style above; a single dandelion seed as the mark.
 
 ## Decisions
 
-None yet.
+Awaiting Rufus: the feel, the direction, whether the yellow carries over (recommended: as a field only), the mark.
+
+## Build notes
+
+- Hooks found on the live site: `.site-navbar*`, `.page-header-title`, `.page-header-description` (chapters and lessons carry "chapter N of 13" / "lesson N of 7" there), `.post-layout` / `.post-page` (news and notes), `.list-component*` (the `/news` and `/notes` lists), `.rendered-mdx`, `.site-footer-custom`. Theme variables: `--font-heading`, `--font-body`, `--color-l-*`, `--post-*`, `--list-*`.
+- Local check without publishing: a Playwright script loads the live site with the local `custom.css` swapped in.
