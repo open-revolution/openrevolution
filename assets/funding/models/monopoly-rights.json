@@ -1,0 +1,19 @@
+{
+  "title": "Monopoly rights: who pays whom for what",
+  "desc": "The state grants a patent or copyright to a rights holder, who owns and controls the good. Users who pay the price get access, and their payments fund the rights holder. Everyone else gets no access.",
+  "height": 620,
+  "nodes": [
+    {"id": "state", "x": 150, "y": 36, "w": 180, "h": 56, "kind": "faint", "role": "Who sets the rule", "label": "The state"},
+    {"id": "firm", "x": 130, "y": 176, "w": 220, "h": 64, "role": "Who owns it", "label": "Rights holder", "sub": "usually a firm"},
+    {"id": "good", "x": 160, "y": 316, "w": 160, "h": 62, "kind": "closed", "label": "The good", "sub": "closed: no copying"},
+    {"id": "users", "x": 20, "y": 462, "w": 200, "h": 64, "role": "Who pays", "label": "Users who pay", "sub": "and so who use it"},
+    {"id": "rest", "x": 270, "y": 462, "w": 190, "h": 64, "kind": "faint", "role": "Shut out", "label": "Everyone else", "sub": "cannot or will not pay"}
+  ],
+  "edges": [
+    {"from": "state", "to": "firm", "kind": "rule", "label": "grants a patent\nor copyright"},
+    {"from": "users", "to": "firm", "kind": "money", "fromSide": "top", "fromShift": -50, "toSide": "left", "via": [[70, 208]], "label": "a price per copy\nor a subscription", "labelAt": [70, 330], "labelAnchor": "middle", "labelDx": 8, "labelBg": true},
+    {"from": "firm", "to": "good", "kind": "rule", "label": "owns and controls"},
+    {"from": "good", "to": "users", "kind": "good", "fromShift": -40, "toShift": 80, "label": "access", "labelAnchor": "end", "labelDx": -6},
+    {"from": "good", "to": "rest", "kind": "blocked", "fromShift": 40, "toShift": 30, "label": "no access", "labelDx": 16}
+  ]
+}

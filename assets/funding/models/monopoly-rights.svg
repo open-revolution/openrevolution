@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 620" width="480" height="620" role="img" aria-labelledby="t d">
+<title id="t">Monopoly rights: who pays whom for what</title>
+<desc id="d">The state grants a patent or copyright to a rights holder, who owns and controls the good. Users who pay the price get access, and their payments fund the rights holder. Everyone else gets no access.</desc>
+<style>
+  :root { --ink:#1f2933; --muted:#5f6b7a; --paper:#ffffff; --money:#b4541a; --good:#1d6fa5; --open:#e6f3ea; --openline:#2f7d4f; --closed:#eceef1; --fund:#fbf1e6; }
+  text { font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill:var(--ink); }
+  .bg { fill:var(--paper); }
+  .actor { fill:var(--paper); stroke:var(--ink); stroke-width:1.5; }
+  .faint { stroke-dasharray:4 4; stroke:var(--muted); }
+  .fund { fill:var(--fund); stroke:var(--money); stroke-width:1.5; }
+  .good { stroke-width:1.5; }
+  .good.open { fill:var(--open); stroke:var(--openline); }
+  .good.closed { fill:var(--closed); stroke:var(--ink); }
+  .fold { fill:none; stroke-width:1.5; }
+  .fold.open { stroke:var(--openline); }
+  .fold.closed { stroke:var(--ink); }
+  .label { font-size:17px; font-weight:600; }
+  .sub { font-size:14.5px; fill:var(--muted); }
+  .band { font-size:12.5px; font-weight:600; letter-spacing:.08em; fill:var(--muted); }
+  .edge { fill:none; stroke-width:2.25; }
+  .edge.money { stroke:var(--money); }
+  .edge.good { stroke:var(--good); stroke-dasharray:7 5; }
+  .edge.rule { stroke:var(--muted); stroke-dasharray:2 5; stroke-linecap:round; }
+  .edge.bar { stroke:var(--ink); stroke-width:3; stroke-linecap:round; }
+  .elabel { font-size:14.5px; }
+  .elabel.money { fill:var(--money); }
+  .elabel.good { fill:var(--good); }
+  .elabel.rule { fill:var(--muted); }
+  .labelbg { fill:var(--paper); }
+  .legend { font-size:14px; fill:var(--muted); }
+  .rulerline { stroke:var(--closed); stroke-width:1; }
+</style>
+<defs><marker id="arrow-money" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--money)"/></marker><marker id="arrow-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--good)"/></marker><marker id="arrow-rule" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect class="bg" width="480" height="620"/>
+<path d="M240,92 L240,176" class="edge rule" marker-end="url(#arrow-rule)"/>
+<text x="248" y="124" class="elabel rule" text-anchor="start" dominant-baseline="central">grants a patent</text>
+<text x="248" y="144" class="elabel rule" text-anchor="start" dominant-baseline="central">or copyright</text>
+<path d="M70,462 L70,208 L130,208" class="edge money" marker-end="url(#arrow-money)"/>
+<rect x="9" y="310" width="139" height="40" class="labelbg"/>
+<text x="78" y="320" class="elabel money" text-anchor="middle" dominant-baseline="central">a price per copy</text>
+<text x="78" y="340" class="elabel money" text-anchor="middle" dominant-baseline="central">or a subscription</text>
+<path d="M240,240 L240,316" class="edge rule" marker-end="url(#arrow-rule)"/>
+<text x="248" y="278" class="elabel rule" text-anchor="start" dominant-baseline="central">owns and controls</text>
+<path d="M200,378 L200,462" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="194" y="420" class="elabel good" text-anchor="end" dominant-baseline="central">access</text>
+<path d="M280,378 L387,456" class="edge rule"/>
+<path d="M382,463 L392,449" class="edge bar"/>
+<text x="354" y="420" class="elabel rule" text-anchor="start" dominant-baseline="central">no access</text>
+<rect x="150" y="36" width="180" height="56" rx="8" class="actor faint"/>
+<rect x="148" y="16" width="154" height="15" class="labelbg"/>
+<text x="152" y="28" class="band">WHO SETS THE RULE</text>
+<text x="240" y="64" class="label" text-anchor="middle" dominant-baseline="central">The state</text>
+<rect x="130" y="176" width="220" height="64" rx="8" class="actor"/>
+<rect x="128" y="156" width="103" height="15" class="labelbg"/>
+<text x="132" y="168" class="band">WHO OWNS IT</text>
+<text x="240" y="198" class="label" text-anchor="middle" dominant-baseline="central">Rights holder</text>
+<text x="240" y="218" class="sub" text-anchor="middle" dominant-baseline="central">usually a firm</text>
+<path d="M160,316 h146 l14,14 v48 h-160 z" class="good closed"/>
+<path d="M306,316 v14 h14" class="fold closed"/>
+<text x="240" y="337" class="label" text-anchor="middle" dominant-baseline="central">The good</text>
+<text x="240" y="357" class="sub" text-anchor="middle" dominant-baseline="central">closed: no copying</text>
+<rect x="20" y="462" width="200" height="64" rx="8" class="actor"/>
+<rect x="18" y="442" width="77" height="15" class="labelbg"/>
+<text x="22" y="454" class="band">WHO PAYS</text>
+<text x="120" y="484" class="label" text-anchor="middle" dominant-baseline="central">Users who pay</text>
+<text x="120" y="504" class="sub" text-anchor="middle" dominant-baseline="central">and so who use it</text>
+<rect x="270" y="462" width="190" height="64" rx="8" class="actor faint"/>
+<rect x="268" y="442" width="77" height="15" class="labelbg"/>
+<text x="272" y="454" class="band">SHUT OUT</text>
+<text x="365" y="484" class="label" text-anchor="middle" dominant-baseline="central">Everyone else</text>
+<text x="365" y="504" class="sub" text-anchor="middle" dominant-baseline="central">cannot or will not pay</text>
+<line x1="16" y1="582" x2="464" y2="582" class="rulerline"/>
+<path d="M16,600 L50,600" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="60" y="600" class="legend" dominant-baseline="central">money</text>
+<path d="M119.0,600 L153.0,600" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="163.0" y="600" class="legend" dominant-baseline="central">the good</text>
+<path d="M245.4,600 L279.4,600" class="edge rule" marker-end="url(#arrow-rule)"/>
+<text x="289.4" y="600" class="legend" dominant-baseline="central">a rule or information</text>
+</svg>

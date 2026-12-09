@@ -1,0 +1,16 @@
+{
+  "title": "Mandating and regulation: who pays whom for what",
+  "desc": "No one is paid. A regulator, a funder or a powerful buyer makes sharing a condition: of the law, of receiving funds or of trading. Those who hold the information bear the cost of sharing it.",
+  "height": 610,
+  "nodes": [
+    {"id": "state", "x": 110, "y": 36, "w": 260, "h": 64, "role": "Who sets the rule", "label": "Regulator, funder or buyer", "sub": "a law, or a condition of a deal"},
+    {"id": "creators", "x": 110, "y": 180, "w": 260, "h": 64, "role": "Who bears the cost", "label": "Holders of the information", "sub": "nobody pays them"},
+    {"id": "good", "x": 157, "y": 322, "w": 166, "h": 62, "kind": "open", "label": "The good", "sub": "shared or open"},
+    {"id": "users", "x": 135, "y": 460, "w": 210, "h": 64, "role": "Who uses it", "label": "Everyone", "sub": "or those the rule names"}
+  ],
+  "edges": [
+    {"from": "state", "to": "creators", "kind": "rule", "fromShift": 30, "toShift": 30, "label": "must share, or face\na penalty or lose the deal"},
+    {"from": "creators", "to": "good", "kind": "good", "label": "share"},
+    {"from": "good", "to": "users", "kind": "good", "fromShift": 20, "toShift": 20, "label": "access"}
+  ]
+}

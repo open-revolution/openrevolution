@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 610" width="480" height="610" role="img" aria-labelledby="t d">
+<title id="t">Mandating and regulation: who pays whom for what</title>
+<desc id="d">No one is paid. A regulator, a funder or a powerful buyer makes sharing a condition: of the law, of receiving funds or of trading. Those who hold the information bear the cost of sharing it.</desc>
+<style>
+  :root { --ink:#1f2933; --muted:#5f6b7a; --paper:#ffffff; --money:#b4541a; --good:#1d6fa5; --open:#e6f3ea; --openline:#2f7d4f; --closed:#eceef1; --fund:#fbf1e6; }
+  text { font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill:var(--ink); }
+  .bg { fill:var(--paper); }
+  .actor { fill:var(--paper); stroke:var(--ink); stroke-width:1.5; }
+  .faint { stroke-dasharray:4 4; stroke:var(--muted); }
+  .fund { fill:var(--fund); stroke:var(--money); stroke-width:1.5; }
+  .good { stroke-width:1.5; }
+  .good.open { fill:var(--open); stroke:var(--openline); }
+  .good.closed { fill:var(--closed); stroke:var(--ink); }
+  .fold { fill:none; stroke-width:1.5; }
+  .fold.open { stroke:var(--openline); }
+  .fold.closed { stroke:var(--ink); }
+  .label { font-size:17px; font-weight:600; }
+  .sub { font-size:14.5px; fill:var(--muted); }
+  .band { font-size:12.5px; font-weight:600; letter-spacing:.08em; fill:var(--muted); }
+  .edge { fill:none; stroke-width:2.25; }
+  .edge.money { stroke:var(--money); }
+  .edge.good { stroke:var(--good); stroke-dasharray:7 5; }
+  .edge.rule { stroke:var(--muted); stroke-dasharray:2 5; stroke-linecap:round; }
+  .edge.bar { stroke:var(--ink); stroke-width:3; stroke-linecap:round; }
+  .elabel { font-size:14.5px; }
+  .elabel.money { fill:var(--money); }
+  .elabel.good { fill:var(--good); }
+  .elabel.rule { fill:var(--muted); }
+  .labelbg { fill:var(--paper); }
+  .legend { font-size:14px; fill:var(--muted); }
+  .rulerline { stroke:var(--closed); stroke-width:1; }
+</style>
+<defs><marker id="arrow-money" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--money)"/></marker><marker id="arrow-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--good)"/></marker><marker id="arrow-rule" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect class="bg" width="480" height="610"/>
+<path d="M270,100 L270,180" class="edge rule" marker-end="url(#arrow-rule)"/>
+<text x="278" y="130" class="elabel rule" text-anchor="start" dominant-baseline="central">must share, or face</text>
+<text x="278" y="150" class="elabel rule" text-anchor="start" dominant-baseline="central">a penalty or lose the deal</text>
+<path d="M240,244 L240,322" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="248" y="283" class="elabel good" text-anchor="start" dominant-baseline="central">share</text>
+<path d="M260,384 L260,460" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="268" y="422" class="elabel good" text-anchor="start" dominant-baseline="central">access</text>
+<rect x="110" y="36" width="260" height="64" rx="8" class="actor"/>
+<rect x="108" y="16" width="154" height="15" class="labelbg"/>
+<text x="112" y="28" class="band">WHO SETS THE RULE</text>
+<text x="240" y="58" class="label" text-anchor="middle" dominant-baseline="central">Regulator, funder or buyer</text>
+<text x="240" y="78" class="sub" text-anchor="middle" dominant-baseline="central">a law, or a condition of a deal</text>
+<rect x="110" y="180" width="260" height="64" rx="8" class="actor"/>
+<rect x="108" y="160" width="163" height="15" class="labelbg"/>
+<text x="112" y="172" class="band">WHO BEARS THE COST</text>
+<text x="240" y="202" class="label" text-anchor="middle" dominant-baseline="central">Holders of the information</text>
+<text x="240" y="222" class="sub" text-anchor="middle" dominant-baseline="central">nobody pays them</text>
+<path d="M157,322 h152 l14,14 v48 h-166 z" class="good open"/>
+<path d="M309,322 v14 h14" class="fold open"/>
+<text x="240" y="343" class="label" text-anchor="middle" dominant-baseline="central">The good</text>
+<text x="240" y="363" class="sub" text-anchor="middle" dominant-baseline="central">shared or open</text>
+<rect x="135" y="460" width="210" height="64" rx="8" class="actor"/>
+<rect x="133" y="440" width="103" height="15" class="labelbg"/>
+<text x="137" y="452" class="band">WHO USES IT</text>
+<text x="240" y="482" class="label" text-anchor="middle" dominant-baseline="central">Everyone</text>
+<text x="240" y="502" class="sub" text-anchor="middle" dominant-baseline="central">or those the rule names</text>
+<line x1="16" y1="572" x2="464" y2="572" class="rulerline"/>
+<path d="M16,590 L50,590" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="60" y="590" class="legend" dominant-baseline="central">the good</text>
+<path d="M142.4,590 L176.4,590" class="edge rule" marker-end="url(#arrow-rule)"/>
+<text x="186.4" y="590" class="legend" dominant-baseline="central">a rule or information</text>
+</svg>

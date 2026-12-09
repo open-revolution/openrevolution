@@ -1,0 +1,17 @@
+{
+  "title": "Commons-based peer production: who pays whom for what",
+  "desc": "Volunteers contribute their time for no payment to a shared project. Donations, where there are any, cover the project's running costs. The good is open and everyone can use it, and some users become contributors.",
+  "height": 610,
+  "nodes": [
+    {"id": "donors", "x": 246, "y": 36, "w": 200, "h": 64, "kind": "faint", "role": "Who pays", "label": "Donors", "sub": "optional, often small"},
+    {"id": "creators", "x": 110, "y": 180, "w": 280, "h": 64, "role": "Who makes it", "label": "The project", "sub": "volunteers give their time unpaid"},
+    {"id": "good", "x": 167, "y": 322, "w": 166, "h": 62, "kind": "open", "label": "The good", "sub": "open: free to copy"},
+    {"id": "users", "x": 150, "y": 460, "w": 200, "h": 64, "role": "Who uses it", "label": "Everyone", "sub": "free"}
+  ],
+  "edges": [
+    {"from": "donors", "to": "creators", "kind": "money", "fromShift": -20, "toShift": 76, "label": "donations, for\nrunning costs only", "labelAnchor": "end", "labelDx": -14},
+    {"from": "creators", "to": "good", "kind": "good", "label": "contribute"},
+    {"from": "good", "to": "users", "kind": "good", "fromShift": 20, "toShift": 20, "label": "open access"},
+    {"from": "users", "to": "creators", "kind": "rule", "fromSide": "left", "toSide": "left", "via": [[50, 492], [50, 212]], "label": "some users\nbecome\ncontributors", "labelAt": [50, 352], "labelAnchor": "start", "labelDx": 8}
+  ]
+}

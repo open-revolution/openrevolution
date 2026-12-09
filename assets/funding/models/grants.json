@@ -1,0 +1,16 @@
+{
+  "title": "Grants: who pays whom for what",
+  "desc": "A public body or philanthropic funder pays creators a grant up front, before the work is done and whatever it produces. In return the good is open and everyone can use it.",
+  "height": 610,
+  "nodes": [
+    {"id": "state", "x": 120, "y": 36, "w": 240, "h": 64, "role": "Who pays", "label": "Public body or funder", "sub": "from taxes or an endowment"},
+    {"id": "creators", "x": 120, "y": 180, "w": 240, "h": 64, "role": "Who makes it", "label": "Creators", "sub": "researchers, agencies, firms"},
+    {"id": "good", "x": 157, "y": 322, "w": 166, "h": 62, "kind": "open", "label": "The good", "sub": "open: free to copy"},
+    {"id": "users", "x": 135, "y": 460, "w": 210, "h": 64, "role": "Who uses it", "label": "Everyone", "sub": "free, or at the cost of a copy"}
+  ],
+  "edges": [
+    {"from": "state", "to": "creators", "kind": "money", "fromShift": 20, "toShift": 20, "label": "a grant or budget, paid\nup front, whatever results"},
+    {"from": "creators", "to": "good", "kind": "good", "label": "release, as a condition\nof the funding"},
+    {"from": "good", "to": "users", "kind": "good", "fromShift": 20, "toShift": 20, "label": "open access"}
+  ]
+}

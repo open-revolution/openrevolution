@@ -1,0 +1,19 @@
+{
+  "title": "Complementary goods and services: who pays whom for what",
+  "desc": "The creator gives the good away openly and earns money by selling something that goes with it: support, hosting, hardware or advertising. Everyone uses the good; only the buyers of the complement pay.",
+  "height": 610,
+  "nodes": [
+    {"id": "customers", "x": 226, "y": 36, "w": 220, "h": 64, "role": "Who pays", "label": "Buyers of the complement", "sub": "some users, or advertisers"},
+    {"id": "creators", "x": 120, "y": 180, "w": 220, "h": 64, "role": "Who makes it", "label": "Creator", "sub": "usually a firm"},
+    {"id": "comp", "x": 256, "y": 322, "w": 190, "h": 62, "kind": "closed", "label": "The complement", "sub": "support, hosting, ads"},
+    {"id": "good", "x": 16, "y": 322, "w": 166, "h": 62, "kind": "open", "label": "The good", "sub": "open: free to copy"},
+    {"id": "users", "x": 16, "y": 460, "w": 200, "h": 64, "role": "Who uses it", "label": "Everyone", "sub": "free"}
+  ],
+  "edges": [
+    {"from": "customers", "to": "creators", "kind": "money", "fromShift": -40, "toShift": 66, "label": "pay for the complement,\nnot for the good", "labelAnchor": "end", "labelDx": -14},
+    {"from": "creators", "to": "good", "kind": "good", "fromShift": -60, "toShift": 30, "label": "gives away", "labelAnchor": "end", "labelDx": -12},
+    {"from": "creators", "to": "comp", "kind": "good", "fromShift": 60, "toShift": -30, "label": "sells", "labelDx": 12},
+    {"from": "comp", "to": "customers", "kind": "good", "fromSide": "right", "toSide": "right", "via": [[464, 353], [464, 68]], "label": "the\ncomplement", "labelAt": [464, 200], "labelAnchor": "end", "labelDx": -8},
+    {"from": "good", "to": "users", "kind": "good", "fromShift": 20, "toShift": 3, "label": "open access"}
+  ]
+}

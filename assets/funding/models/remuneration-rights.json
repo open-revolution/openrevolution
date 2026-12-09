@@ -1,0 +1,19 @@
+{
+  "title": "Remuneration rights: who pays whom for what",
+  "desc": "The state and other funders pay into a fund each year. Creators release their work openly and hold remuneration rights. The fund pays them in proportion to the measured use or impact of their work. Everyone can use the good freely.",
+  "height": 620,
+  "nodes": [
+    {"id": "state", "x": 100, "y": 36, "w": 240, "h": 64, "role": "Who pays", "label": "State and other funders", "sub": "from taxes and levies"},
+    {"id": "fund", "x": 110, "y": 176, "w": 220, "h": 56, "kind": "fund", "label": "Remuneration fund"},
+    {"id": "creators", "x": 16, "y": 320, "w": 200, "h": 64, "role": "Who makes it", "label": "Creators", "sub": "hold remuneration rights"},
+    {"id": "good", "x": 280, "y": 321, "w": 166, "h": 62, "kind": "open", "label": "The good", "sub": "open: free to copy"},
+    {"id": "users", "x": 236, "y": 462, "w": 210, "h": 64, "role": "Who uses it", "label": "Everyone", "sub": "free, or at the cost of a copy"}
+  ],
+  "edges": [
+    {"from": "state", "to": "fund", "kind": "money", "label": "pay in each year"},
+    {"from": "fund", "to": "creators", "kind": "money", "fromShift": -50, "toShift": 54, "label": "paid in proportion\nto use or impact", "labelDx": 12},
+    {"from": "creators", "to": "good", "kind": "good", "fromSide": "right", "toSide": "left", "label": "release", "labelAnchor": "middle", "labelDx": 0, "labelAt": [248, 336]},
+    {"from": "good", "to": "users", "kind": "good", "fromShift": 20, "toShift": 42, "label": "open access", "labelAnchor": "start", "labelDx": -100},
+    {"from": "users", "to": "fund", "kind": "rule", "fromSide": "right", "toSide": "right", "via": [[466, 494], [466, 204]], "label": "use is\nmeasured", "labelAt": [466, 262], "labelAnchor": "end", "labelDx": -8}
+  ]
+}

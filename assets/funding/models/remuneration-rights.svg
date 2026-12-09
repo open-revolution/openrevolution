@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 620" width="480" height="620" role="img" aria-labelledby="t d">
+<title id="t">Remuneration rights: who pays whom for what</title>
+<desc id="d">The state and other funders pay into a fund each year. Creators release their work openly and hold remuneration rights. The fund pays them in proportion to the measured use or impact of their work. Everyone can use the good freely.</desc>
+<style>
+  :root { --ink:#1f2933; --muted:#5f6b7a; --paper:#ffffff; --money:#b4541a; --good:#1d6fa5; --open:#e6f3ea; --openline:#2f7d4f; --closed:#eceef1; --fund:#fbf1e6; }
+  text { font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill:var(--ink); }
+  .bg { fill:var(--paper); }
+  .actor { fill:var(--paper); stroke:var(--ink); stroke-width:1.5; }
+  .faint { stroke-dasharray:4 4; stroke:var(--muted); }
+  .fund { fill:var(--fund); stroke:var(--money); stroke-width:1.5; }
+  .good { stroke-width:1.5; }
+  .good.open { fill:var(--open); stroke:var(--openline); }
+  .good.closed { fill:var(--closed); stroke:var(--ink); }
+  .fold { fill:none; stroke-width:1.5; }
+  .fold.open { stroke:var(--openline); }
+  .fold.closed { stroke:var(--ink); }
+  .label { font-size:17px; font-weight:600; }
+  .sub { font-size:14.5px; fill:var(--muted); }
+  .band { font-size:12.5px; font-weight:600; letter-spacing:.08em; fill:var(--muted); }
+  .edge { fill:none; stroke-width:2.25; }
+  .edge.money { stroke:var(--money); }
+  .edge.good { stroke:var(--good); stroke-dasharray:7 5; }
+  .edge.rule { stroke:var(--muted); stroke-dasharray:2 5; stroke-linecap:round; }
+  .edge.bar { stroke:var(--ink); stroke-width:3; stroke-linecap:round; }
+  .elabel { font-size:14.5px; }
+  .elabel.money { fill:var(--money); }
+  .elabel.good { fill:var(--good); }
+  .elabel.rule { fill:var(--muted); }
+  .labelbg { fill:var(--paper); }
+  .legend { font-size:14px; fill:var(--muted); }
+  .rulerline { stroke:var(--closed); stroke-width:1; }
+</style>
+<defs><marker id="arrow-money" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--money)"/></marker><marker id="arrow-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--good)"/></marker><marker id="arrow-rule" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker></defs>
+<rect class="bg" width="480" height="620"/>
+<path d="M220,100 L220,176" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="228" y="138" class="elabel money" text-anchor="start" dominant-baseline="central">pay in each year</text>
+<path d="M170,232 L170,320" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="182" y="266" class="elabel money" text-anchor="start" dominant-baseline="central">paid in proportion</text>
+<text x="182" y="286" class="elabel money" text-anchor="start" dominant-baseline="central">to use or impact</text>
+<path d="M216,352 L280,352" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="248" y="336" class="elabel good" text-anchor="middle" dominant-baseline="central">release</text>
+<path d="M383,383 L383,462" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="283" y="422" class="elabel good" text-anchor="start" dominant-baseline="central">open access</text>
+<path d="M446,494 L466,494 L466,204 L330,204" class="edge rule" marker-end="url(#arrow-rule)"/>
+<text x="458" y="252" class="elabel rule" text-anchor="end" dominant-baseline="central">use is</text>
+<text x="458" y="272" class="elabel rule" text-anchor="end" dominant-baseline="central">measured</text>
+<rect x="100" y="36" width="240" height="64" rx="8" class="actor"/>
+<rect x="98" y="16" width="77" height="15" class="labelbg"/>
+<text x="102" y="28" class="band">WHO PAYS</text>
+<text x="220" y="58" class="label" text-anchor="middle" dominant-baseline="central">State and other funders</text>
+<text x="220" y="78" class="sub" text-anchor="middle" dominant-baseline="central">from taxes and levies</text>
+<rect x="110" y="176" width="220" height="56" rx="28" class="fund"/>
+<text x="220" y="204" class="label" text-anchor="middle" dominant-baseline="central">Remuneration fund</text>
+<rect x="16" y="320" width="200" height="64" rx="8" class="actor"/>
+<rect x="14" y="300" width="111" height="15" class="labelbg"/>
+<text x="18" y="312" class="band">WHO MAKES IT</text>
+<text x="116" y="342" class="label" text-anchor="middle" dominant-baseline="central">Creators</text>
+<text x="116" y="362" class="sub" text-anchor="middle" dominant-baseline="central">hold remuneration rights</text>
+<path d="M280,321 h152 l14,14 v48 h-166 z" class="good open"/>
+<path d="M432,321 v14 h14" class="fold open"/>
+<text x="363" y="342" class="label" text-anchor="middle" dominant-baseline="central">The good</text>
+<text x="363" y="362" class="sub" text-anchor="middle" dominant-baseline="central">open: free to copy</text>
+<rect x="236" y="462" width="210" height="64" rx="8" class="actor"/>
+<rect x="234" y="442" width="103" height="15" class="labelbg"/>
+<text x="238" y="454" class="band">WHO USES IT</text>
+<text x="341" y="484" class="label" text-anchor="middle" dominant-baseline="central">Everyone</text>
+<text x="341" y="504" class="sub" text-anchor="middle" dominant-baseline="central">free, or at the cost of a copy</text>
+<line x1="16" y1="582" x2="464" y2="582" class="rulerline"/>
+<path d="M16,600 L50,600" class="edge money" marker-end="url(#arrow-money)"/>
+<text x="60" y="600" class="legend" dominant-baseline="central">money</text>
+<path d="M119.0,600 L153.0,600" class="edge good" marker-end="url(#arrow-good)"/>
+<text x="163.0" y="600" class="legend" dominant-baseline="central">the good</text>
+<path d="M245.4,600 L279.4,600" class="edge rule" marker-end="url(#arrow-rule)"/>
+<text x="289.4" y="600" class="legend" dominant-baseline="central">a rule or information</text>
+</svg>

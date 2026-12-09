@@ -1,0 +1,18 @@
+{
+  "title": "Prizes: who pays whom for what",
+  "desc": "A funder announces a prize for a defined result. Creators spend their own money competing. The first to meet the target is paid the prize, and the result is made open for everyone.",
+  "height": 620,
+  "nodes": [
+    {"id": "state", "x": 100, "y": 36, "w": 240, "h": 64, "role": "Who pays", "label": "Public body or funder", "sub": "sets the target and the sum"},
+    {"id": "fund", "x": 130, "y": 176, "w": 180, "h": 56, "kind": "fund", "label": "Prize"},
+    {"id": "creators", "x": 16, "y": 320, "w": 210, "h": 64, "role": "Who makes it", "label": "Competing creators", "sub": "pay for their own attempts"},
+    {"id": "good", "x": 290, "y": 321, "w": 166, "h": 62, "kind": "open", "label": "The good", "sub": "open: free to copy"},
+    {"id": "users", "x": 246, "y": 462, "w": 210, "h": 64, "role": "Who uses it", "label": "Everyone", "sub": "free, or at the cost of a copy"}
+  ],
+  "edges": [
+    {"from": "state", "to": "fund", "kind": "money", "label": "puts up the prize"},
+    {"from": "fund", "to": "creators", "kind": "money", "fromShift": -40, "toShift": 59, "label": "paid once, to the first\nto meet the target", "labelDx": 12},
+    {"from": "creators", "to": "good", "kind": "good", "fromSide": "right", "toSide": "left", "label": "winner\nreleases", "labelAnchor": "middle", "labelDx": 0, "labelAt": [258, 322]},
+    {"from": "good", "to": "users", "kind": "good", "fromShift": 20, "toShift": 42, "label": "open access", "labelAnchor": "start", "labelDx": -100}
+  ]
+}
