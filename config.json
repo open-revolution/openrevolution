@@ -50,6 +50,7 @@
   "showBacklinks": false,
   "showBreadcrumbs": false,
   "showTags": false,
+  "showBuiltWithButton": false,
   "contentExclude": [
     "/projects",
     "/changelog",

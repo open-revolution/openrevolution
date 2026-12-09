@@ -6,13 +6,15 @@ created: '2026-12-08'
 
 # Flowershow Cloud migration — cutover note
 
-The port is on branch `claude/flowershow-cloud-9a0f46`. A preview is at https://openrevolution-preview-rufuspollock.flowershow.me (published from the repository root with the `fl` CLI, Free plan). The live site is untouched. Task: `openrev-ly4.1`.
+**Live since 2026-12-09.** `openrevolution.net` is served by the Flowershow Cloud site `openrevolution` (Premium), which syncs from GitHub `main`. Tasks: `openrev-ly4.1` (port), `openrev-ly4.16` (cutover). The test site https://openrevolution-preview-rufuspollock.flowershow.me (published with the `fl` CLI, Free plan) can be deleted.
 
-## Hosting today
+## Hosting now
 
-- Cloudflare Pages, project `openrevolution`: `openrevolution.pages.dev` serves byte-for-byte the same home page as `openrevolution.net`. It is a static export of the old Next.js app and matches the current `origin/main`.
-- DNS is also on Cloudflare (`jeff` and `jessica.ns.cloudflare.com`). `www` gets a 301 to the bare domain.
-- How Pages deploys (Git integration or direct upload) is not confirmed: it needs a look in the Cloudflare dashboard. If it builds from `main`, the build will fail once this branch is merged because the app is gone; Pages keeps serving the last good deployment, so the live site should stay as it is until DNS changes.
+- **Site:** Flowershow Cloud, site `openrevolution`, also at `openrevolution-rufuspollock.flowershow.me`.
+- **DNS:** the `openrevolution.net` zone moved on 2026-12-09 to the Life Itself Cloudflare account (nameservers `etta` and `lewis.ns.cloudflare.com`). `@` is a CNAME to `384ef6fb3ff3c95f.vercel-dns-016.com` (flattened at the root, "DNS only"), as Flowershow's custom-domain panel gives. The certificate is from Let's Encrypt.
+- **`www`:** its A and AAAA records stay proxied, and a page rule `www.openrevolution.net/*` sends a 301 to `https://openrevolution.net/$1`.
+- **Mail and other records** are unchanged: Google MX, the Sendinblue SPF and DKIM, the Google and Sendinblue verification TXT records, and `mail.openrevolution.net`.
+- **Old host:** the Cloudflare Pages project `openrevolution` is still in the old Cloudflare account and still builds `main` on every push. Those builds fail, which adds a failed "Cloudflare Pages" check to each commit on GitHub. Disconnect or delete the project there when convenient.
 
 ## The new setup
 
@@ -20,26 +22,26 @@ The port is on branch `claude/flowershow-cloud-9a0f46`. A preview is at https://
 - Site settings are in `config.json`, styling in `custom.css`, the footer in `_footer.html` (Premium).
 - Not public today, so excluded: `full-summary.md` (committed locally, never deployed) and `SCRATCH.md`. `/content` is excluded too, because an untracked `content/SCRATCH.md` stays behind in the main checkout after the merge. To publish the summary, remove its line from `contentExclude`.
 
-## Cutover
+## Cutover, as done
 
-1. In the Cloudflare dashboard, open Workers & Pages → `openrevolution` and note the last good deployment and whether it builds from Git. Pause automatic deployments if it does.
-2. Merge the branch into `main` and push.
-3. In Flowershow, create a site from `open-revolution/openrevolution`, branch `main`, with the root directory left empty, and put it on Premium. Check it on its `flowershow.me` address.
-4. In the site's Settings → Access → Custom Domain, add `openrevolution.net`. Add the TXT record if Flowershow asks for one.
-5. In Cloudflare, remove `openrevolution.net` from the Pages project's custom domains, then set the `@` record to the A record Flowershow shows. Write down the old record first. Use "DNS only" until the certificate is issued. Leave the MX and TXT records alone, and keep the `www` redirect (its own record stays proxied).
-6. Run the URL check below against `https://openrevolution.net`.
+1. Merged the port into `main` and pushed (`b29212e`). The Pages build failed, as expected, and the old site stayed up.
+2. Created the Flowershow site from `open-revolution/openrevolution`, branch `main`, root directory empty; Rufus put it on Premium.
+3. Added `openrevolution.net` as the custom domain in Flowershow.
+4. Rufus moved the zone to the Life Itself Cloudflare account. The move dropped the link to the Pages project, so the site returned 403 until the DNS change.
+5. Set `@` to the CNAME above, removed the two old AAAA records for `@`, and added the `www` page rule (the old `www` redirect was lost in the move). Records before the change: `@` and `www` were each two proxied A records and two proxied AAAA records.
+6. Ran the URL check on `https://openrevolution.net` (below).
 
 ## Rollback
 
-Delete the new `@` record and add `openrevolution.net` back under the Pages project's custom domains, which restores the old record. Keep the Pages project for at least a month. The old app code is in Git history, last present at `758c869`.
+The old site can't come back simply: its Pages project is in another Cloudflare account and its app code was removed (last present at `758c869`). To roll back, build `758c869` and deploy it to a Pages project in the Life Itself account, then point `@` at it.
 
-## URL check (2026-12-08)
+## URL check (2026-12-08, repeated on 2026-12-09)
 
 Every public URL on the live site was requested: 78 pages and 70 files returned 200, and each has a file at the same path in the repository. Every page was also rendered through Flowershow's own Markdown pipeline (local source, `fd5594db`) and compared with the live HTML: text, links, heading anchors, images and embeds match, apart from the changes listed here. The home, Diginomics, Get Involved and FAQ pages were checked at 1280px and 375px in a local mock using Flowershow's theme CSS.
 
 **On the preview:** 148 of the 152 paths checked return 200, and files match live in size, including the PDF and ePub. The other four are `/search.json` and two `/_flowershow/*` files (old app parts) and `/full-summary` (excluded; 404 on live too). `/faq/` and `/news/` work with the trailing slash. After the move to the repository root, `projects/` pages and their `.md` files, `AGENTS.md`, `README.md`, `.beads/` and `brevo-assets/` were requested and all return 404, so `contentExclude` works (tested with the `fl` CLI; repeat it on the GitHub-connected site). No page in the sitemap scrolls sideways at 375px. News, the A-Z index, author photos, Mermaid diagrams, the mobile menu and the sign-up form embeds were checked by eye.
 
-**Still to check once the site is on Premium:** the custom footer and the favicon, which the Free plan ignores.
+**On `openrevolution.net` (2026-12-09):** the same 148 of 152 paths return 200 with the same sizes, and the same four do not. The sitemap lists the same 81 pages as the preview. `projects/`, `AGENTS.md`, `README.md`, `.beads/` and `brevo-assets/` return 404 on the GitHub-connected site too. `/news/index`, `/notes/index` and `/faqs` redirect. The custom footer and favicon show.
 
 **Broken on the live site too:** the `/newsletter` form (its Sendinblue address returns 404) and, on 2026-12-08, the Donorbox embed on `/pay-what-feels-right` (503, "Offline for maintenance"). Both are ported as they are.
 
