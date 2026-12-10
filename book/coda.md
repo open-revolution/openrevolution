@@ -13,7 +13,7 @@ He proceeded to copy the book at night as fast as he could. Discovered one night
 
 When Diarmid, the High King of Ireland, was asked to adjudicate, Colmcille made his case by saying that it was the duty of the Church to spread its knowledge by copying. He had not diminished Finnian's book by doing so, and in any case, that too was a copy, since it was not St Jerome's original manuscript. Books were different in kind from material goods.
 
-King Diarmaid, however, ruled against Colmcille: wise men had always described the copy of a book as a child-book, he said, which implied that the owner of the parent-book also owns the child-book. “To every cow its calf, to every book its child-book. The child-book belongs to Finnian.”[^c329]
+King Diarmaid, however, ruled against Colmcille: wise men had always described the copy of a book as a child-book, he said, which implied that the owner of the parent-book also owns the child-book. “To every cow its calf, to every book its child-book. The child-book belongs to Finnian.”[^1]
 
 Colmcille is said to have cursed the King and stormed back to his monastery, and soon afterwards events took a bloody turn, when Colmcille granted sanctuary to a hostage who had been taken by King Diarmaid. The King violated the sanctuary of Colmcille's monastery by having the hostage hunted down and killed. A battle ensued in which, legend has it, three thousand of Diarmaid's men and only one of Colmcille's men were lost.
 
@@ -27,4 +27,4 @@ Colmcille's understanding that the text of the Vulgate could not be property in 
 
 ← [Help us Make it Happen](/book/help-us-make-it-happen) · [Contents](/book) · [Acknowledgements](/book/acknowledgements) →
 
-[^c329]: Ray Corrigan, “Colmcille and the Battle of the Book: Technology, Law and Access to Knowledge in 6th Century Ireland”, paper for the GikII 2 workshop, University College London, 2007 (Open University, Open Research Online), 6, https://core.ac.uk/display/1494, following Padraic Colum, *The Legend of Saint Columba* (London: Sheed and Ward, 1936). The judgment is first recorded in Manus O’Donnell’s Life of Colmcille (1532): “le gach boin a boinin … le gach lebhur a leabrán”, in the 1918 translation of A. O’Kelleher and G. Schoepperle “To every cow her young cow, that is, her calf, and to every book its transcript.”
+[^1]: Ray Corrigan, “Colmcille and the Battle of the Book: Technology, Law and Access to Knowledge in 6th Century Ireland”, paper for the GikII 2 workshop, University College London, 2007 (Open University, Open Research Online), 6, https://core.ac.uk/display/1494, following Padraic Colum, *The Legend of Saint Columba* (London: Sheed and Ward, 1936). The judgment is first recorded in Manus O’Donnell’s Life of Colmcille (1532): “le gach boin a boinin … le gach lebhur a leabrán”, in the 1918 translation of A. O’Kelleher and G. Schoepperle “To every cow her young cow, that is, her calf, and to every book its transcript.”
