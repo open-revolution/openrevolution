@@ -93,3 +93,7 @@ A separate agent rechecked 20 footnotes from scratch against the sources: 16 cor
 ## Published (10 Dec 2026)
 
 Rufus said to publish. The footnoted chapters, and the PDF and ePub with notes at `/media/open-revolution.pdf` and `.epub`, are live from `main`. Three things changed in `make-web.py` and `custom.css` on the way: dollar signs are escaped in the web pages (the site sets text between two dollar signs as maths); notes are numbered 1 to n per chapter in the web pages, because the margin-note styles are keyed on numeric footnote ids (the book source keeps its named labels); and each margin note now sits below the one before it when they would otherwise overlap. Still open: Rufus's review of `book-text-review.md`, and pushing the `footnotes` branch of the book repo.
+
+## Rufus's decisions on the review list, chapters 1 to 4 (10 Dec 2026)
+
+Applied to the book source and all three editions: C020 date corrected to 11 May 868; C031 text kept at 7,500, with a new note giving Goodman and Myers's figures (7,796 declared patents, 887 families); C042 Musil's line replaced by Jefferson's taper sentence, with a note; C055 "25%" changed to "nearly a quarter"; C059 the 2012 Facebook experiment now says the results were not published until 2017, with a note. Left as written at his word: the prologue (C006, C007), C028, C035, C057, C058, C064. Open: C050 (whether the sentence means basic research or all medical R&D). The book now has 108 notes.
