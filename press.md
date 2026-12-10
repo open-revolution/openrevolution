@@ -121,9 +121,9 @@ He holds a PhD in Economics and a double first in Mathematics from the Universit
 
 ## Cover
 
-<img src="/img/open-revolution-cover.jpg"  alt="Open Revolution Cover" style="height: 500px" />
+<img src="/img/open-revolution-cover-poster.jpg"  alt="Open Revolution Cover" style="height: 500px" />
 <br />
-<a href="/img/open-revolution-cover.jpg">Click here for full resolution</a>
+<a href="/img/open-revolution-cover-poster.jpg">Click here for full resolution</a>
 
 # Links
 
