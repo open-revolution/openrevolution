@@ -14,6 +14,7 @@ Essays, talks, cases and working notes on the open information society and the e
 * [The Open Revolution: the vital struggle of open vs closed, free vs unfree](/news/2018-06-12-the-open-revolution-vital-struggle-of-open-vs-closed) (2018)
 * [The Monopolists are Happy](/news/2018-07-04-the-monopolists-are-happy) (2018)
 * [Intellectual property as theft](/news/2018-06-21-intellectual-property-as-theft) (2018)
+* [Knowledge is Power: William Tyndale, the printing press and the first information revolution](/news/tyndale-knowledge-is-power) (2015, from the original manuscript)
 * [The Wizard and the Three Dukes: a fairy tale about sharing and magic](/news/the-wizard-and-the-three-dukes) (2016, from the original manuscript)
 * [Information and Platform Coops: Collective Funding of Information Goods from Software to Platforms to Medicines](/news/information-coops) (2017)
 * [Matrix and Element: a case study of funding an open protocol for real time chat](/news/matrix-new-vector-real-time-chat-open-decentralized) (2021)
@@ -36,6 +37,7 @@ All posts, newest first: [news](/news).
 * [Music to our Ears](/book/music-to-our-ears)
 * [How the Secret of Life Almost Stayed Secret](/book/the-secret-of-life) (the human genome)
 * [Openness: The Best Medicine](/book/the-best-medicine)
+* [Western Union and the election of 1876](/news/western-union-and-the-1876-election) (2015, from the original manuscript)
 * [Hepatitis C](/notes/hepatitis-c) (note)
 * [Matrix and Element: a case study of funding an open protocol for real time chat](/news/matrix-new-vector-real-time-chat-open-decentralized)
 
