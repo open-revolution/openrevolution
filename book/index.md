@@ -4,24 +4,34 @@ description: "The Open Revolution: Rewriting the rules of the information age, b
 layout: plain
 ---
 
-<section class="or-hero or-hero--paper">
+<section class="or-hero or-hero--book"><div class="or-wrap"><div>
+<h1><span class="or-hero-name">The Open Revolution, a book by Rufus Pollock</span> <span class="or-hero-line">Rewriting the rules of the information age</span></h1>
+<p class="or-hero-second">Forget everything you know about the digital age. It’s not about privacy, surveillance, AI or blockchain—it’s about ownership. Because, in a digital age, who owns information owns the future.</p>
+<div class="or-actions"><a href="/book/prologue" class="or-button">Read it Online</a><a href="#get-book" class="or-button or-button--quiet">Get the Book</a></div>
+<blockquote class="or-hero-quote"><p>A manifesto for the future, Open Revolution is a powerful call to arms.</p><footer>Beth Noveck, former director of the White House Open Government Initiative</footer></blockquote>
+</div><div class="or-hero-art"><img class="or-cover" src="/img/open-revolution-cover.jpg" alt="The Open Revolution book cover"></div></div></section><section class="or-band">
   <div class="or-wrap">
-    <div>
-      <h1><span class="or-hero-line">The Open Revolution</span> <span class="or-hero-sub">Rewriting the rules of the information age</span></h1>
-      <p>Forget everything you know about the digital age. It’s not about privacy, surveillance, AI or blockchain—it’s about ownership. Because, in a digital age, who owns information owns the future.</p>
-      <div class="or-actions">
-        <a href="/book/prologue" class="or-button">Read it Online</a>
-        <a href="#get-book" class="or-button or-button--quiet">Get the Book</a>
+    <h2 class="or-h2">Will the digital revolution give us digital dictatorships or digital democracies?</h2>
+    <div class="or-cols">
+      <div class="or-col">
+        <h3>Information is everywhere</h3>
+        <p>From your DNA to the latest blockbusters, from lifesaving drugs to the app on your phone, from big data to algorithms. Our entire global economy is built on it and the rules around information affect us all every day.</p>
+      </div>
+      <div class="or-col">
+        <h3>The rules are maladapted</h3>
+        <p>Digital information can be copied and distributed with ease. But the rules we have made for it, derived from how we manage physical property, are hopelessly maladapted to the digital world. The result: growing inequality, unaffordable medicines, and a handful of tech monopolies with the power to control how we think and vote.</p>
+      </div>
+      <div class="or-col">
+        <h3>Choose Open</h3>
+        <p>We must make a choice between making information Open, shared by all, or making it Closed, exclusively owned and controlled. Choosing Open, whilst paying creators more and more equitably, is the path to a more equitable, innovative and profitable future for all.</p>
       </div>
     </div>
-    <div class="or-hero-art"><img class="or-cover" src="/img/open-revolution-cover.jpg" alt="The Open Revolution book cover"></div>
   </div>
-</section>
-<section id="contents" class="or-band">
+</section><section id="contents" class="or-band">
   <div class="or-wrap">
     <h2 class="or-h2">Read the Book Online</h2>
     <p class="or-lede">In keeping with the philosophy of the book, The Open Revolution is available &quot;openly&quot;. The whole text is here to read, chapter by chapter.</p>
-    <ol class="or-toc">
+    <ol class="or-toc or-toc--two">
       <li><a href="/book/prologue">Prologue: Monopolies of Attention</a></li>
       <li><a href="/book/an-open-world">An Open World</a></li>
       <li><a href="/book/defining-information-and-openness">Defining Information and Openness</a></li>
@@ -38,8 +48,7 @@ layout: plain
     </ol>
     <p class="or-more"><a href="/book/acknowledgements">Acknowledgements</a></p>
   </div>
-</section>
-<section id="get-book" class="or-band">
+</section><section id="get-book" class="or-band">
   <div class="or-wrap">
     <h2 class="or-h2">Get the Open Revolution Book</h2>
     <div class="or-get">
@@ -62,8 +71,7 @@ layout: plain
       </div>
     </div>
   </div>
-</section>
-<section class="or-band" id="testimonials">
+</section><section class="or-band" id="testimonials">
   <div class="or-wrap">
     <h1 class="or-h2">What People are Saying</h1>
     <div class="or-quotes-long">
@@ -105,8 +113,7 @@ layout: plain
       </blockquote>
     </div>
   </div>
-</section>
-<section class="or-band">
+</section><section class="or-band">
   <div class="or-wrap">
     <div class="or-center-prose or-prose">
       <h1 class="or-h2">About the Author</h1>
