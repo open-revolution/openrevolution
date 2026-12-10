@@ -97,9 +97,9 @@ def music(open_):
     pid = "ow-music-open" if open_ else "ow-music-today"
     if open_:
         label = ("Music in an open world. Everyone pays a small levy, through taxes, into a remuneration fund, "
-                 "which pays artists and labels by plays. Arts grants from taxpayers carry on as today. The music is open to everyone, via Spotify or any other service.")
+                 "which pays artists and labels by plays. Arts grants from taxpayers carry on as today. The music is open to everyone, through any service.")
     else:
-        label = ("Music today. Listeners pay Spotify and other services a subscription of about ten euros a month; the services pay royalties to the artists and labels who own the copyright. "
+        label = ("Music today. Listeners pay a proprietary platform such as Spotify a subscription of about ten euros a month; the platform pays royalties to the artists and labels who own the copyright. "
                  "Taxpayers also fund arts grants. Subscribers can listen; everyone else is shut out.")
     d = D(pid, label, 586)
     r1, r2, r3, r4 = ROWS
@@ -115,9 +115,9 @@ def music(open_):
     d.box(RX, r1, RW, "Taxpayers", "through the state", "same")
     # row 2
     if open_:
-        d.box(LX, r2, LW, "Remuneration fund", "run for the public", "new")
+        d.box(LX, r2, LW, "Remuneration fund", "an independent fund", "new")
     else:
-        d.box(LX, r2, LW, "Spotify and others", "licensed by the labels")
+        d.box(LX, r2, LW, "Proprietary platform", "e.g. Spotify")
     d.box(RX, r2, RW, "Arts grants", "e.g. the Arts Council", "same")
     # row 3 (wide)
     if open_:
@@ -135,7 +135,7 @@ def music(open_):
     d.arrow([(rc, r2 + H), (rc, r3 - 2)], "money", ["grants,", "up front"], rc + 10, r2 + H + 32)
     # row 4
     if open_:
-        d.box(LX, r4, 460, "Everyone", "listen and share, via Spotify or any service", "new")
+        d.box(LX, r4, 460, "Everyone", "listen and share, through any service", "new")
         d.arrow([(240, r3 + H), (240, r4 - 2)], "access", ["open to all"], 250, r3 + H + 42)
     else:
         d.box(LX, r4, LW, "Subscribers", "can listen")
