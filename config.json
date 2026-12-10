@@ -20,6 +20,10 @@
         "name": "Open world"
       },
       {
+        "href": "/funding",
+        "name": "Funding models"
+      },
+      {
         "href": "/diginomics",
         "name": "Diginomics"
       },
@@ -34,10 +38,6 @@
       {
         "href": "/about",
         "name": "About"
-      },
-      {
-        "href": "/changelog",
-        "name": "Changelog"
       }
     ]
   },

@@ -41,7 +41,7 @@ BOX = f'fill="{FILL}" stroke="{INK}" stroke-width="1.5"'
 BOX_RARE = f'fill="none" stroke="{MUTED}" stroke-width="1.5" stroke-dasharray="4 4"'
 
 
-def svg(name, height, body, title, inline):
+def svg(name, height, body, title, inline, W=W):
     """Standalone file (inline=False) or the copy that goes in a page (inline=True)."""
     font = "inherit" if inline else FONT
     marker = (f'<defs><marker id="arrow-{name}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">'
@@ -345,10 +345,71 @@ def flowchart(name, inline):
     return svg(name, y + 50, "\n".join(b), "Which funding model? One flowchart", inline)
 
 
+def flowchart_wide(name, inline):
+    """The same ladder laid across the page: questions left to right, models below each. For wide screens."""
+    WW, CW, GAPS, Y0, PAD = 1200, 204, [81, 33, 33, 33], 30, 9
+    xs = [0]
+    for g in GAPS:
+        xs.append(xs[-1] + CW + g)
+    b = []
+    arrow = lambda d, style=LINE: b.append(f'<path d="{d}" {style} marker-end="url(#arrow-{name})"/>')
+    b.append(text(0, 15, "Start: one digital good to pay for", "sub"))
+    b.append(text(WW, 15, "Yellow: the good is open", "sub", anchor="end"))
+    wrapped = [wrap(q, CW - 22, FS, bold=True) for q, _, _ in FLOW]
+    QH = 18 + LH * max(len(w) for w in wrapped)
+    qc, bottom = Y0 + QH / 2, 0
+    for i, (question, no_label, leaves) in enumerate(FLOW):
+        x = xs[i]
+        b.append(f'<rect x="{x + 1}" y="{Y0}" width="{CW - 2}" height="{QH}" rx="3" {BOX}/>')
+        for j, line in enumerate(wrapped[i]):
+            b.append(text(x + 12, Y0 + 24 + j * LH, line, "q"))
+        if i + 1 < len(FLOW):
+            arrow(f"M{x + CW},{qc:.0f} H{xs[i + 1] - 2}")
+            mid = x + CW + GAPS[i] / 2
+            if i == 0:
+                b.append(text(mid, qc - 26, "Maximize", "a", anchor="middle"))
+                b.append(text(mid, qc - 9, "access", "a", anchor="middle"))
+            else:
+                b.append(text(mid, qc - 8, "No", "a", anchor="middle"))
+        TX, LX, LW = x + 9, x + 22, CW - 23
+        y = Y0 + QH + 30
+        if i:
+            b.append(text(TX + 8, Y0 + QH + 19, "Yes", "a"))
+        centres = []
+        for caption, key, _, rare in leaves:
+            for line in (wrap(caption, LW, SMALL) if caption else []):
+                b.append(text(LX, y + 12, line, "sub")); y += 18
+            y += 5 if caption else 0
+            label, slug = MODEL.get(key, ("A mix: fees for some, open for the rest", None))
+            lines = wrap(label, LW - 2 * PAD, FS, bold=True)
+            bh = 14 + LH * len(lines)
+            closed = key in ("monopoly", "mix")
+            style = BOX_RARE if rare else BOX if closed else f'fill="{ACCENT}" stroke="{INK}" stroke-width="1.5"'
+            g = f'<rect x="{LX}" y="{y:.0f}" width="{LW}" height="{bh}" rx="3" {style}/>'
+            for j, line in enumerate(lines):
+                g += text(LX + PAD + 2, y + 23 + j * LH, line, "qrare" if rare else "q", underline=True)
+            href = "/funding/choosing#mixing-models" if key == "mix" else f"{MODELS}{slug}"
+            b.append(f'<a href="{href}" target="_top">{g}</a>')
+            centres.append((y + bh / 2, rare))
+            y += bh + 14
+        style = LINE_RARE if all(r for _, r in centres) else LINE
+        b.append(f'<path d="M{TX},{Y0 + QH} V{centres[-1][0]:.0f}" {style}/>')
+        for c, rare in centres:
+            arrow(f"M{TX},{c:.0f} H{LX - 3}", style)
+        bottom = max(bottom, y)
+        if i + 1 == len(FLOW):
+            b.append(text(LX, y + 14, "If no: no model fits yet.", "q"))
+            b.append(text(LX, y + 34, "Go back: find a funder,", "sub"))
+            b.append(text(LX, y + 52, "or charge some users.", "sub"))
+            bottom = max(bottom, y + 60)
+    return svg(name, bottom + 4, "\n".join(b), "Which funding model? One flowchart", inline, W=WW)
+
+
 DIAGRAMS = {name: (lambda inline, n=name, s=spec: render_tree(n, s, inline)) for name, spec in TREES.items()}
 DIAGRAMS["ecosystem"] = lambda inline: ecosystem("ecosystem", inline)
 DIAGRAMS["framework"] = lambda inline: framework("framework", inline)
 DIAGRAMS["choose-flow"] = lambda inline: flowchart("choose-flow", inline)
+DIAGRAMS["choose-flow-wide"] = lambda inline: flowchart_wide("choose-flow-wide", inline)
 
 if __name__ == "__main__":
     pages = {p: p.read_text() for p in PAGES}

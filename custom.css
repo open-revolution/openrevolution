@@ -575,3 +575,11 @@ a.or-row:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; 
 /* Book hero: the cover flat, no spine or page edges */
 .or-hero--book .or-cover { border-radius: 0; box-shadow: 0 0 0 1px rgba(26,24,20,.2), 0 22px 36px -22px rgba(26,24,20,.45); }
 .or-hero--book .or-hero-art::after { content: none; }
+
+/* ---------- Wide diagrams: break out of the text column on wide screens ---------- */
+.or-only-wide { display: none; }
+@media (min-width: 900px) {
+  .or-only-wide { display: block; }
+  .or-only-narrow { display: none; }
+  #mdxpage .or-wide { width: min(94vw, 72rem); margin-left: 50%; transform: translateX(-50%); }
+}
