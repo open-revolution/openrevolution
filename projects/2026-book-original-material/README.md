@@ -2,7 +2,7 @@
 
 **In brief.** The Open Revolution (2018) is a cut-down version of a much longer manuscript, and most of what was cut has never been published: about 38,000 words that would be new to readers of the book and are close to finished, among them three whole case studies. The best short telling of the book's argument, the apple orchard parable from the 2018 TEDx talk, is not in the book either. This project decides what becomes of all that: which pieces are published on openrevolution.net, whether there is a longer or revised edition of the book, and in what order. Nothing is published, edited or moved until a plan is agreed.
 
-Status: brief signed off 2026-12-10 by Rufus. Staged plan agreed the same day (see Decisions).
+Status: brief signed off and staged plan agreed by Rufus on 2026-12-10; stages 1 to 3 done the same day (see Where things stand).
 
 Planning: brief (signed off 2026-12-10) > advice ([advice.md](advice.md), 2026-12-10; staged plan agreed by Rufus) > next actions in Beads under `openrev-ly4.13` > done 2026-12-10
 
@@ -12,6 +12,30 @@ Done when:
 - The pieces chosen for publishing can be read on openrevolution.net, each showing when it was written and when it was first published.
 - There is a decision on a longer edition of the book: yes with an agreed contents list, or no with the reason written down.
 - The 2018 text and the footnotes work on it are not disturbed along the way: the current book stays readable and downloadable as it is until Rufus says otherwise.
+
+## Where things stand (2026-12-10)
+
+To pick this up again: read this section, then [advice.md](advice.md) for the reasoning and [review-log.md](review-log.md) for what was changed in each published piece.
+
+Live on openrevolution.net, all linked from the Library:
+
+| Piece | Address | Advice stage |
+|---|---|---|
+| The Magical Apple Tree | `/magical-apple-tree` | 2 |
+| The Wizard and the Three Dukes (2016) | `/news/the-wizard-and-the-three-dukes` | 1 |
+| Knowledge is Power: William Tyndale (2015) | `/news/tyndale-knowledge-is-power` | 3 |
+| Western Union and the election of 1876 (2015) | `/news/western-union-and-the-1876-election` | 3 |
+| Linux, Android and open software (2017) | `/news/linux-android-and-open-software` | 3 |
+
+Still to do, each with a Beads task:
+
+- Rufus reads the review log when he has time; nothing waits on it.
+- After the new site launches (target: end of January 2027): decide on the clinical trials case, and on a second or slightly extended edition with the apple tree tale as a preface and a section on AI (`openrev-ly4.13.5`). The apple tree tale is not in the book yet.
+- Remaining candidates not yet published: lawyers, doctors and engineers; the cut summary section of the Linux case; the epilogue as a cross-post; the information age; radio (`openrev-ly4.13.6`).
+- Held: open maps, the blueprint, the way forward, the 2018 to 2020 essays, the old preface.
+- Related: find more talks, among them the 2016–17 talks given in China (`openrev-ly4.44`); animations of the ideas, the apple tree first (`openrev-ly4.45`).
+
+How the pieces were made, for whoever does the next ones: take Rufus's text from the book repository, cut working notes and duplicated passages, correct errors of fact after a fact-check against sources, change as few of his words as possible, date the post when it was written with a line saying when it was first published, and list every cut, changed sentence and new sentence in the review log.
 
 ## Decisions (Rufus, 2026-12-10)
 
