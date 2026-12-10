@@ -51,6 +51,6 @@ We need to spell out the dangers of a Closed world built on proprietary informat
 
 ← [Making an Open World](/book/making-an-open-world) · [Contents](/book) · [Coda: The Original Copyfight](/book/coda) →
 
-[^c319]: Heather Piwowar et al., “The state of OA: a large-scale analysis of the prevalence and impact of Open Access articles”, *PeerJ* 6 (2018): e4375, https://doi.org/10.7717/peerj.4375: “More than half of the publications are freely available in biomedical research and mathematics.”
+[^c319]: Heather Piwowar et al., “The state of OA: a large-scale analysis of the prevalence and impact of Open Access articles”, *PeerJ* 6 (2018): e4375, https://doi.org/10.7717/peerj.4375: “More than half of the publications are freely available in biomedical research and mathematics”.
 
 [^wikipedia]: Wikipedia is a hugely impressive voluntary effort, but it was kick-started commercially and it too has benefited from state spending: its content is largely collected from information already published elsewhere, much of it produced in state-supported academia (or in commercial contexts such as journalism). One way or another, a good deal of the Open material available to us today has been supported by governments and business.

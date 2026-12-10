@@ -81,6 +81,6 @@ As an example of a better way, let's have a look at the operation of music strea
 
 [^hush-a-phone]: *Hush-A-Phone Corporation and Harry C. Tuttle v. United States of America and Federal Communications Commission*, 238 F.2d 266, 269 (D.C. Cir. 1956). Online version at http://www.cavebear.com/archive/ialc/hush-a-phone.htm.
 
-[^c087]: Robert W. Taylor, preface to *In Memoriam: J. C. R. Licklider 1915–1990* (Palo Alto: Digital Systems Research Center, 1990): “its annual budget was greater than the total amount of money allocated to computer research by all other government-supported agencies”.
+[^c087]: Robert W. Taylor, preface to *In Memoriam: J. C. R. Licklider 1915–1990* (Palo Alto: Digital Equipment Corporation Systems Research Center, Research Report 61, 7 August 1990): “its annual budget was greater than the total amount of money allocated to computer research by all other government-supported agencies”.
 
 [^c098]: Lawrence G. Roberts, “The Evolution of Packet Switching”, *Proceedings of the IEEE* 66, no. 11 (1978): 1310: “ARPA approached AT&T in the early 1970's to see if AT&T would be interested in taking over part of the ARPANET and offering a public packet switched service, but AT&T declined.” Roberts later recalled that AT&T “said it was incompatible with their network”.

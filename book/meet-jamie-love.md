@@ -53,7 +53,7 @@ So I went to meet MEPs to try to persuade them that this was a mistake. The reco
 
 ← [How the Secret of Life Almost Stayed Secret](/book/the-secret-of-life) · [Contents](/book) · [Openness: The Best Medicine](/book/the-best-medicine) →
 
-[^c244]: Peter Drahos with John Braithwaite, *Information Feudalism: Who Owns the Knowledge Economy?* (London: Earthscan, 2002), chapter 4 and p. 125: the Intellectual Property Committee, co-founded by Pfizer and IBM in 1986, produced the 1988 “Basic Framework” for a GATT agreement on intellectual property. “The Basic Framework was in many ways the seminal document of the TRIPS negotiations. It was a declaration of principles of property wanted by big business for the coming global information economy.”
+[^c244]: Peter Drahos with John Braithwaite, *Information Feudalism: Who Owns the Knowledge Economy?* (London: Earthscan, 2002), chapters 7–8 and p. 125: the Intellectual Property Committee, co-founded by Pfizer and IBM in 1986, produced the 1988 “Basic Framework” for a GATT agreement on intellectual property. “The Basic Framework was in many ways the seminal document of the TRIPS negotiations. It was a declaration of principles of property wanted by big business for the coming global information economy.”
 
 [^c247]: The Dodd-Frank Wall Street Reform and Consumer Protection Act (Public Law 111-203, 2010) runs to 848 pages. On its third anniversary the law firm Davis Polk counted 13,789 pages of final rules made under it, with well under half the required rule-making complete: Davis Polk, “Dodd-Frank Progress Report: Three-Year Anniversary”, July 2013.
 

@@ -85,3 +85,7 @@ Spotted while listing claims, from memory only. Each is a row in the claims log 
 - C314: Free Software Foundation "founded 1986" (usually 1985).
 - C035: Android listed as share-alike.
 - Spellings: Waterson (Waterston), Horowitz (Horwitz), Brobrow (Bobrow), Molville (Moville), Elsivier (Elsevier).
+
+## Independent fact-check (10 Dec 2026)
+
+A separate agent rechecked 20 footnotes from scratch against the sources: 16 correct, 4 with minor errors (a publisher's name, a paraphrase of an IFPI figure, a settlement detail, "statement" for "affidavit"), none wrong; every quotation was word for word. The four are fixed. It also found footnotes whose source is narrower than the sentence it sits on (`c280` NIH funding, `c254` the broadcasting treaty and Jamie Love's part in it, `c319` open access in biomedicine, `c144` YouTube's payments, `c087` ARPA's budget): these are for Rufus to review alongside [book-text-review.md](book-text-review.md).
