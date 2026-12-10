@@ -409,3 +409,139 @@ a.or-row:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; 
 .or-hero:not(.or-hero--book) .or-actions { margin-top: 2.5rem; }
 .or-hero:not(.or-hero--book) .or-hero-art img { top: 1rem; }
 @media (max-width: 800px) { .or-hero:not(.or-hero--book) .or-wrap { min-height: 0; padding-top: 3rem; padding-bottom: 3rem; } .or-hero:not(.or-hero--book) .or-hero-art img { top: 0; } }
+/* ---------- Book chapters: a set page ---------- */
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/an-open-world"]) { --or-ch: 1; }
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/defining-information-and-openness"]) { --or-ch: 2; }
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/patents-and-copyright"]) { --or-ch: 3; }
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/face-to-face-with-power"]) { --or-ch: 4; }
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/the-internet"]) { --or-ch: 5; }
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/music-to-our-ears"]) { --or-ch: 6; }
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/the-secret-of-life"]) { --or-ch: 7; }
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/meet-jamie-love"]) { --or-ch: 8; }
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/the-best-medicine"]) { --or-ch: 9; }
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/making-an-open-world"]) { --or-ch: 10; }
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/help-us-make-it-happen"]) { --or-ch: 11; }
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/coda"]) { --or-ch: 12; }
+.page-main:has(#mdxpage > hr + p > a:last-of-type[href="/book/acknowledgements"]) { --or-ch: 13; }
+/* Where you are in the book: the rule under the label fills as the chapters go by */
+.page-main:has(#mdxpage > hr + p > a[href="/book"]) .page-header-description { border-bottom: 0; background: linear-gradient(to right, var(--or-ink) calc(var(--or-ch, 0) / 13 * 100%), var(--or-rule) 0) left bottom / 100% 2px no-repeat; }
+/* The label already names the author */
+.page-main:has(#mdxpage > hr + p > a[href="/book"]) .page-header-metadata-container { display: none; }
+.page-main:has(#mdxpage > hr + p > a[href="/book"]) .page-header-title { font-size: clamp(2.3rem, 5vw, 3.4rem); line-height: 1.06; text-wrap: balance; }
+.page-main:has(#mdxpage > hr + p > a[href="/book"]) .page-header { margin-bottom: 2.75rem; }
+/* Opening words of the chapter in small capitals */
+.page-main:has(#mdxpage > hr + p > a[href="/book"]) #mdxpage > p:first-of-type::first-line { font-variant-caps: small-caps; letter-spacing: 0.04em; }
+/* Previous, contents, next at the end */
+.page-main:has(#mdxpage > hr + p > a[href="/book"]) #mdxpage > hr:has(+ p > a[href="/book"]) { margin: 4.5rem 0 0; border: 0; border-top: 1px solid var(--or-ink); }
+#mdxpage > hr + p:has(> a[href="/book"]) { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 1.5rem; align-items: start; font-size: 0; margin: 0; padding: 1.25rem 0 0; text-wrap: initial; }
+#mdxpage > hr + p:has(> a[href="/book"]) > a { font-family: var(--or-display); font-size: 1.3rem; line-height: 1.2; color: var(--or-ink); text-decoration: none; }
+#mdxpage > hr + p:has(> a[href="/book"]) > a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--or-accent); text-underline-offset: 0.18em; }
+#mdxpage > hr + p > a[href="/book"] { grid-column: 2; font-family: var(--or-label) !important; font-weight: 500; font-size: 0.9rem !important; padding-top: 0.3rem; }
+#mdxpage > hr + p:has(> a[href="/book"]) > a:first-of-type:not([href="/book"]) { grid-column: 1; }
+#mdxpage > hr + p:has(> a[href="/book"]) > a:last-of-type:not([href="/book"]) { grid-column: 3; text-align: right; }
+#mdxpage > hr + p:has(> a[href="/book"]) > a:not([href="/book"])::before { display: block; font: 500 0.8rem/1.3 var(--or-label); color: var(--or-muted); margin-bottom: 0.3rem; }
+#mdxpage > hr + p:has(> a[href="/book"]) > a:first-of-type:not([href="/book"])::before { content: "Previous chapter"; }
+#mdxpage > hr + p:has(> a[href="/book"]) > a:last-of-type:not([href="/book"])::before { content: "Next chapter"; }
+@media (max-width: 640px) { #mdxpage > hr + p:has(> a[href="/book"]) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } #mdxpage > hr + p > a[href="/book"] { grid-column: 1 / -1; grid-row: 2; } #mdxpage > hr + p:has(> a[href="/book"]) > a:last-of-type:not([href="/book"]) { grid-column: 2; } #mdxpage > hr + p:has(> a[href="/book"]) > a { font-size: 1.1rem; } }
+/* Notes at the foot (phones, and browsers without anchor positioning) */
+#mdxpage sup a[data-footnote-ref] { font-size: 0.72em; }
+#mdxpage .footnotes ol { padding-left: 1.4em; }
+#mdxpage .footnotes li { margin: 0 0 0.7em; }
+#mdxpage .footnotes li p { font-size: 0.9rem; line-height: 1.5; margin: 0; }
+/* ---------- Variant A: notes in the margin, numeral hanging left (wide screens) ---------- */
+@media (min-width: 1240px) {
+  .page-main:has(#mdxpage > hr + p > a[href="/book"]) .page-header { position: relative; }
+  .page-main:has(#mdxpage > hr + p > a[href="/book"]) .page-header::before { position: absolute; right: calc(100% + 2.75rem); top: -0.35rem; margin: 0; font-size: 7.5rem; line-height: 0.8; }
+}
+@supports (anchor-name: --a) { @media (min-width: 1240px) {
+  #mdxpage { position: relative; }
+  .page-main:has(#mdxpage > hr + p > a[href="/book"]) #mdxpage .footnotes { margin: 0; padding: 0; border: 0; }
+  .page-main:has(#mdxpage > hr + p > a[href="/book"]) #mdxpage .footnotes ol { list-style: none; margin: 0; padding: 0; counter-reset: or-fn; }
+  .page-main:has(#mdxpage > hr + p > a[href="/book"]) #mdxpage .footnotes li { counter-increment: or-fn; position: absolute; left: calc(100% + 2.75rem); width: 14.5rem; margin: 0; padding: 0.55rem 0 0; border-top: 1px solid var(--or-ink); }
+  .page-main:has(#mdxpage > hr + p > a[href="/book"]) #mdxpage .footnotes li p { font-family: var(--or-text); font-size: 0.84rem; line-height: 1.45; color: var(--or-ink); }
+  .page-main:has(#mdxpage > hr + p > a[href="/book"]) #mdxpage .footnotes li p:first-child::before { content: counter(or-fn) "  "; font: 600 0.8rem var(--or-label); margin-right: 0.35em; }
+  .page-main:has(#mdxpage > hr + p > a[href="/book"]) #mdxpage .footnotes [data-footnote-backref] { display: none; }
+  #user-content-fnref-1 { anchor-name: --fn1; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-1 { top: anchor(--fn1 top); }
+  #user-content-fnref-2 { anchor-name: --fn2; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-2 { top: anchor(--fn2 top); }
+  #user-content-fnref-3 { anchor-name: --fn3; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-3 { top: anchor(--fn3 top); }
+  #user-content-fnref-4 { anchor-name: --fn4; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-4 { top: anchor(--fn4 top); }
+  #user-content-fnref-5 { anchor-name: --fn5; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-5 { top: anchor(--fn5 top); }
+  #user-content-fnref-6 { anchor-name: --fn6; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-6 { top: anchor(--fn6 top); }
+  #user-content-fnref-7 { anchor-name: --fn7; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-7 { top: anchor(--fn7 top); }
+  #user-content-fnref-8 { anchor-name: --fn8; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-8 { top: anchor(--fn8 top); }
+  #user-content-fnref-9 { anchor-name: --fn9; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-9 { top: anchor(--fn9 top); }
+  #user-content-fnref-10 { anchor-name: --fn10; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-10 { top: anchor(--fn10 top); }
+  #user-content-fnref-11 { anchor-name: --fn11; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-11 { top: anchor(--fn11 top); }
+  #user-content-fnref-12 { anchor-name: --fn12; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-12 { top: anchor(--fn12 top); }
+  #user-content-fnref-13 { anchor-name: --fn13; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-13 { top: anchor(--fn13 top); }
+  #user-content-fnref-14 { anchor-name: --fn14; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-14 { top: anchor(--fn14 top); }
+  #user-content-fnref-15 { anchor-name: --fn15; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-15 { top: anchor(--fn15 top); }
+  #user-content-fnref-16 { anchor-name: --fn16; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-16 { top: anchor(--fn16 top); }
+  #user-content-fnref-17 { anchor-name: --fn17; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-17 { top: anchor(--fn17 top); }
+  #user-content-fnref-18 { anchor-name: --fn18; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-18 { top: anchor(--fn18 top); }
+  #user-content-fnref-19 { anchor-name: --fn19; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-19 { top: anchor(--fn19 top); }
+  #user-content-fnref-20 { anchor-name: --fn20; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-20 { top: anchor(--fn20 top); }
+  #user-content-fnref-21 { anchor-name: --fn21; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-21 { top: anchor(--fn21 top); }
+  #user-content-fnref-22 { anchor-name: --fn22; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-22 { top: anchor(--fn22 top); }
+  #user-content-fnref-23 { anchor-name: --fn23; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-23 { top: anchor(--fn23 top); }
+  #user-content-fnref-24 { anchor-name: --fn24; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-24 { top: anchor(--fn24 top); }
+  #user-content-fnref-25 { anchor-name: --fn25; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-25 { top: anchor(--fn25 top); }
+  #user-content-fnref-26 { anchor-name: --fn26; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-26 { top: anchor(--fn26 top); }
+  #user-content-fnref-27 { anchor-name: --fn27; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-27 { top: anchor(--fn27 top); }
+  #user-content-fnref-28 { anchor-name: --fn28; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-28 { top: anchor(--fn28 top); }
+  #user-content-fnref-29 { anchor-name: --fn29; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-29 { top: anchor(--fn29 top); }
+  #user-content-fnref-30 { anchor-name: --fn30; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-30 { top: anchor(--fn30 top); }
+  #user-content-fnref-31 { anchor-name: --fn31; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-31 { top: anchor(--fn31 top); }
+  #user-content-fnref-32 { anchor-name: --fn32; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-32 { top: anchor(--fn32 top); }
+  #user-content-fnref-33 { anchor-name: --fn33; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-33 { top: anchor(--fn33 top); }
+  #user-content-fnref-34 { anchor-name: --fn34; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-34 { top: anchor(--fn34 top); }
+  #user-content-fnref-35 { anchor-name: --fn35; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-35 { top: anchor(--fn35 top); }
+  #user-content-fnref-36 { anchor-name: --fn36; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-36 { top: anchor(--fn36 top); }
+  #user-content-fnref-37 { anchor-name: --fn37; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-37 { top: anchor(--fn37 top); }
+  #user-content-fnref-38 { anchor-name: --fn38; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-38 { top: anchor(--fn38 top); }
+  #user-content-fnref-39 { anchor-name: --fn39; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-39 { top: anchor(--fn39 top); }
+  #user-content-fnref-40 { anchor-name: --fn40; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-40 { top: anchor(--fn40 top); }
+  #user-content-fnref-41 { anchor-name: --fn41; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-41 { top: anchor(--fn41 top); }
+  #user-content-fnref-42 { anchor-name: --fn42; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-42 { top: anchor(--fn42 top); }
+  #user-content-fnref-43 { anchor-name: --fn43; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-43 { top: anchor(--fn43 top); }
+  #user-content-fnref-44 { anchor-name: --fn44; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-44 { top: anchor(--fn44 top); }
+  #user-content-fnref-45 { anchor-name: --fn45; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-45 { top: anchor(--fn45 top); }
+  #user-content-fnref-46 { anchor-name: --fn46; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-46 { top: anchor(--fn46 top); }
+  #user-content-fnref-47 { anchor-name: --fn47; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-47 { top: anchor(--fn47 top); }
+  #user-content-fnref-48 { anchor-name: --fn48; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-48 { top: anchor(--fn48 top); }
+  #user-content-fnref-49 { anchor-name: --fn49; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-49 { top: anchor(--fn49 top); }
+  #user-content-fnref-50 { anchor-name: --fn50; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-50 { top: anchor(--fn50 top); }
+  #user-content-fnref-51 { anchor-name: --fn51; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-51 { top: anchor(--fn51 top); }
+  #user-content-fnref-52 { anchor-name: --fn52; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-52 { top: anchor(--fn52 top); }
+  #user-content-fnref-53 { anchor-name: --fn53; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-53 { top: anchor(--fn53 top); }
+  #user-content-fnref-54 { anchor-name: --fn54; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-54 { top: anchor(--fn54 top); }
+  #user-content-fnref-55 { anchor-name: --fn55; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-55 { top: anchor(--fn55 top); }
+  #user-content-fnref-56 { anchor-name: --fn56; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-56 { top: anchor(--fn56 top); }
+  #user-content-fnref-57 { anchor-name: --fn57; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-57 { top: anchor(--fn57 top); }
+  #user-content-fnref-58 { anchor-name: --fn58; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-58 { top: anchor(--fn58 top); }
+  #user-content-fnref-59 { anchor-name: --fn59; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-59 { top: anchor(--fn59 top); }
+  #user-content-fnref-60 { anchor-name: --fn60; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-60 { top: anchor(--fn60 top); }
+  #user-content-fnref-61 { anchor-name: --fn61; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-61 { top: anchor(--fn61 top); }
+  #user-content-fnref-62 { anchor-name: --fn62; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-62 { top: anchor(--fn62 top); }
+  #user-content-fnref-63 { anchor-name: --fn63; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-63 { top: anchor(--fn63 top); }
+  #user-content-fnref-64 { anchor-name: --fn64; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-64 { top: anchor(--fn64 top); }
+  #user-content-fnref-65 { anchor-name: --fn65; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-65 { top: anchor(--fn65 top); }
+  #user-content-fnref-66 { anchor-name: --fn66; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-66 { top: anchor(--fn66 top); }
+  #user-content-fnref-67 { anchor-name: --fn67; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-67 { top: anchor(--fn67 top); }
+  #user-content-fnref-68 { anchor-name: --fn68; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-68 { top: anchor(--fn68 top); }
+  #user-content-fnref-69 { anchor-name: --fn69; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-69 { top: anchor(--fn69 top); }
+  #user-content-fnref-70 { anchor-name: --fn70; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-70 { top: anchor(--fn70 top); }
+  #user-content-fnref-71 { anchor-name: --fn71; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-71 { top: anchor(--fn71 top); }
+  #user-content-fnref-72 { anchor-name: --fn72; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-72 { top: anchor(--fn72 top); }
+  #user-content-fnref-73 { anchor-name: --fn73; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-73 { top: anchor(--fn73 top); }
+  #user-content-fnref-74 { anchor-name: --fn74; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-74 { top: anchor(--fn74 top); }
+  #user-content-fnref-75 { anchor-name: --fn75; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-75 { top: anchor(--fn75 top); }
+  #user-content-fnref-76 { anchor-name: --fn76; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-76 { top: anchor(--fn76 top); }
+  #user-content-fnref-77 { anchor-name: --fn77; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-77 { top: anchor(--fn77 top); }
+  #user-content-fnref-78 { anchor-name: --fn78; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-78 { top: anchor(--fn78 top); }
+  #user-content-fnref-79 { anchor-name: --fn79; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-79 { top: anchor(--fn79 top); }
+  #user-content-fnref-80 { anchor-name: --fn80; } .page-main:has(#mdxpage > hr + p > a[href="/book"]) #user-content-fn-80 { top: anchor(--fn80 top); }
+} }
+#mdxpage > hr + p:has(> a[href="/book"]) { gap: 0 1.5rem; }
+#mdxpage > hr + p:has(> a[href="/book"]) > a { grid-row: 1; }
+@media (max-width: 640px) { #mdxpage > hr + p > a[href="/book"] { grid-row: 2; padding-top: 1.25rem; } }
