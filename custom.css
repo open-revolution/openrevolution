@@ -402,3 +402,10 @@ a.or-row:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; 
 #mdxpage .or-hero-quote p { font-family: var(--or-text); font-style: italic; font-size: 1.125rem; line-height: 1.45; margin: 0 0 0.35rem; color: var(--or-ink); }
 .or-hero-quote footer { font: 400 0.875rem/1.35 var(--or-label); }
 @media (max-width: 800px) { .or-hero:not(.or-hero--book) .or-hero-art { margin-bottom: -5rem; } }
+/* Home hero: tall enough to carry a two-line title */
+.or-hero:not(.or-hero--book) .or-wrap { min-height: min(42rem, 78vh); padding-top: 5.5rem; padding-bottom: 6rem; }
+#mdxpage .or-hero h1 .or-hero-line--short { font-size: clamp(3rem, 7.4vw, 6.25rem); line-height: 1; }
+#mdxpage .or-hero:not(.or-hero--book) p.or-hero-stand { font-size: clamp(1.3rem, 2.3vw, 1.75rem); max-width: 33rem; margin-top: 1.75rem; }
+.or-hero:not(.or-hero--book) .or-actions { margin-top: 2.5rem; }
+.or-hero:not(.or-hero--book) .or-hero-art img { top: 1rem; }
+@media (max-width: 800px) { .or-hero:not(.or-hero--book) .or-wrap { min-height: 0; padding-top: 3rem; padding-bottom: 3rem; } .or-hero:not(.or-hero--book) .or-hero-art img { top: 0; } }

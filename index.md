@@ -5,7 +5,7 @@ layout: plain
 ---
 
 <section class="or-hero"><div class="or-wrap"><div>
-<h1><span class="or-hero-line">We dream of an open world</span></h1>
+<h1><span class="or-hero-line or-hero-line--short">We dream of an open world</span></h1>
 <p class="or-hero-stand">A world in which information is openly and freely available to us all, and those who create it are paid.</p>
 <div class="or-actions"><a href="/vision" class="or-button">Read the Vision</a><a href="#join" class="or-button or-button--quiet">Help us make it happen</a></div>
 </div><div class="or-hero-art"><img src="/img/dandelion-tall.png" width="1300" height="1903" alt="A dandelion letting go of its seeds, among ones and zeros"></div></div></section><section class="or-band"><div class="or-wrap">
