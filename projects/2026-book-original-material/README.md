@@ -1,15 +1,17 @@
 # The original manuscript: what to publish, and how
 
-Status: draft (2026-12-10), awaiting Rufus's sign-off. Nothing is published, edited or moved until the brief is signed off and a plan is agreed.
+**In brief.** The Open Revolution (2018) is a cut-down version of a much longer manuscript, and most of what was cut has never been published: about 38,000 words that would be new to readers of the book and are close to finished, among them three whole case studies. The best short telling of the book's argument, the apple orchard parable from the 2018 TEDx talk, is not in the book either. This project decides what becomes of all that: which pieces are published on openrevolution.net, whether there is a longer or revised edition of the book, and in what order. Nothing is published, edited or moved until a plan is agreed.
 
-Planning: brief (draft 2026-12-10)
+Status: brief signed off 2026-12-10 by Rufus ("the done when seems good... good to go on"). Plan: not yet agreed.
+
+Planning: brief (signed off 2026-12-10) > advice and plan (next)
 
 Done when:
 
-- Every piece of the original manuscript and its offcuts has a decision Rufus has reviewed: publish as its own piece, put into a longer edition of the book, hold, or leave. (guess)
-- The pieces chosen for publishing can be read on openrevolution.net, each showing when it was written and when it was first published. (guess)
-- There is a decision on a longer edition of the book: yes with an agreed contents list, or no with the reason written down. (guess)
-- The 2018 text and the footnotes work on it are not disturbed along the way: the current book stays readable and downloadable as it is until Rufus says otherwise. (guess)
+- Every piece of the original manuscript and its offcuts has a decision Rufus has reviewed: publish as its own piece, put into a longer edition of the book, hold, or leave.
+- The pieces chosen for publishing can be read on openrevolution.net, each showing when it was written and when it was first published.
+- There is a decision on a longer edition of the book: yes with an agreed contents list, or no with the reason written down.
+- The 2018 text and the footnotes work on it are not disturbed along the way: the current book stays readable and downloadable as it is until Rufus says otherwise.
 
 ## SCQ
 
@@ -20,6 +22,7 @@ Done when:
 - The original manuscript ("Data Revolution", later "Open This Book", written 2015–17) is about 126,000 words in the root of the book repository. Two more folders hold about 29,000 words of older drafts (`attic/`) and about 21,000 words of essays (`bits-and-pieces/`). Counts are raw file totals and include overlap with the book.
 - It holds whole case studies that are not in the book (Android and Linux, open maps, clinical trials), longer versions of the cases that are (genome, medicines, music, the internet), and argument chapters that were cut or compressed (the information age, why information is different, a blueprint for an open world, the closed-world default, the way forward).
 - The whole 2018 book is now readable on openrevolution.net at `/book`, with PDF and ePub downloads. A separate piece of work is adding sourced footnotes to it and checking the text chapter by chapter.
+- Rufus's view (2026-12-10): the single best explainer of the whole argument is the apple orchard parable in the 2018 TEDx talk. It is on the site as a transcript (a news post of 2018, about 2,000 words) and retold as lesson 4 of Diginomics 101, but it is not in the book and is not featured much. He thinks it should go into a new version of the book, and that it is a better fairy tale than the one in the original manuscript ("The wizard and three dukes").
 - The site upgrade already lists "book offcuts as essays and cases" as a later batch (Beads `openrev-ly4.13`), with nothing decided about which pieces or in what form.
 
 ### Complication
@@ -27,7 +30,7 @@ Done when:
 **The material is sitting unused, and there are two different things it could become: separate pieces on the site, or a longer edition of the book. They pull in different directions and nothing has been chosen.**
 
 - The drafts date from 2015–17 and still carry working notes and TODOs, so none of it can go out as it is. A first read puts about 38,000 words as new to readers of the book and in a finished or nearly finished state; the rest is mostly earlier versions of what the book says (appendix).
-- The material overlaps the book in places, so publishing it beside the book risks saying the same thing twice. (guess)
+- The material overlaps the book in places, so publishing it beside the book risks saying the same thing twice.
 - A longer edition would change the text that the footnotes work is checking right now.
 - An earlier attempt to pull this work together (2023) left many pieces open; the site brief names the risk of a plan that never finishes.
 
@@ -38,7 +41,7 @@ Done when:
 Criteria:
 
 - Rufus's own text is kept; editing is for style and joins, in the book's tone, not a rewrite.
-- By when: unknown. The site launch target is the end of January 2027; this is not on its critical path. (guess)
+- By when: unknown. The site launch target is the end of January 2027; this is not on its critical path.
 - Off the table: unknown, to ask.
 - The site repository is public. Replacing the book downloads and pushing to the live site each need Rufus's yes.
 
@@ -54,6 +57,7 @@ Criteria:
 
 - Publish pieces as blog posts, possibly backdated to when they were written (Rufus).
 - A revised or extended edition of The Open Revolution that includes much of the material (Rufus).
+- Put the apple orchard parable into a new version of the book (Rufus).
 - Weave the additional case studies into the book; some stylistic editing, working from the book's tone (Rufus).
 
 ## Appendix: first inventory
