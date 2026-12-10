@@ -31,7 +31,7 @@ The same question has to be answered area by area: who pays for the first copy?
 * **[An Open World: the vision](/vision).** The argument in one essay.
 * **[The Open Revolution](/book).** The book, free to read online: the internet, music, the human genome and medicines, and how an open world would be paid for.
 * **[Openness: The Best Medicine](/book/the-best-medicine)** and **[Music to our Ears](/book/music-to-our-ears).** Two areas worked through.
-* **[The seven funding models](/funding/models).** The same models a single project chooses among; a state can also create the ones that do not yet exist.
+* **[Funding information goods: the map](/funding).** The same models a single project chooses among; a state can also create the ones that do not yet exist.
 
 ## Background
 

@@ -4,7 +4,7 @@ description: "Funding model: a patent or copyright gives the creator a monopoly,
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav"><a href="/funding">How to fund open</a> · <a href="/funding/models">Funding models</a></p>
+<p class="book-nav"><a href="/funding">Funding information goods</a> · <a href="/funding/models">Funding models</a></p>
 
 **The state grants the creator a monopoly over the good, a patent or copyright, and users pay a price for each copy or a subscription for access. Those who do not pay go without.**
 

@@ -4,7 +4,7 @@ description: "How scholarly publishing is paid for today, why journals have so m
 authors: [rufus-pollock]
 ---
 
-<p class="book-nav"><a href="/funding">How to fund open</a> · <a href="/funding/areas">By area</a></p>
+<p class="book-nav"><a href="/funding">Funding information goods</a> · <a href="/funding/areas">By area</a></p>
 
 **The research is mostly paid for by the public already. What stays closed is the publishing, and the money to open it exists today in library budgets: what is missing is a mechanism for distributing it.**
 

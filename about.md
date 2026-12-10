@@ -9,6 +9,18 @@ It began in 2018 as the site of the book [The Open Revolution](/book). The book 
 
 ## What you will find here
 
+The site has three shelves, on one shared map.
+
+<div style="display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.5rem 0 0.8rem">
+<a href="/handbook" style="border: 1.5px solid var(--or-ink, #1a1814); border-radius: 3px; padding: 0.9rem 1rem; flex: 1 1 13rem; text-decoration: none; color: inherit; display: block; background: var(--or-accent, #f8d858)"><p style="font-weight: 600; font-size: 1.15rem; margin: 0 0 0.2rem">1. Handbook</p><p style="font-family: var(--or-label, sans-serif); font-size: 0.875rem; color: var(--or-muted, #6d675a); margin: 0; color: inherit">Fund one good. The rules of the game are fixed.</p><p style="margin: 0.5rem 0 0; font-size: 1rem; line-height: 1.45">For entrepreneurs and officials. One flowchart, a chooser, the building blocks and how to choose.</p></a>
+<a href="/open-world" style="border: 1.5px solid var(--or-ink, #1a1814); border-radius: 3px; padding: 0.9rem 1rem; flex: 1 1 13rem; text-decoration: none; color: inherit; display: block"><p style="font-weight: 600; font-size: 1.15rem; margin: 0 0 0.2rem">2. Open world</p><p style="font-family: var(--or-label, sans-serif); font-size: 0.875rem; color: var(--or-muted, #6d675a); margin: 0">Fund a whole area. Change the rules.</p><p style="margin: 0.5rem 0 0; font-size: 1rem; line-height: 1.45">For states, rule-setters and citizens. Remuneration rights, area by area, the vision and the book.</p></a>
+<a href="/diginomics" style="border: 1.5px solid var(--or-ink, #1a1814); border-radius: 3px; padding: 0.9rem 1rem; flex: 1 1 13rem; text-decoration: none; color: inherit; display: block"><p style="font-weight: 600; font-size: 1.15rem; margin: 0 0 0.2rem">3. Background</p><p style="font-family: var(--or-label, sans-serif); font-size: 0.875rem; color: var(--or-muted, #6d675a); margin: 0">Why digital is different.</p><p style="margin: 0.5rem 0 0; font-size: 1rem; line-height: 1.45">For everyone, first. Diginomics 101 in seven lessons, Platformnomics and the library.</p></a>
+</div>
+<a href="/funding" style="border: 1.5px solid var(--or-ink, #1a1814); border-radius: 3px; padding: 0.9rem 1rem; flex: 1 1 13rem; text-decoration: none; color: inherit; display: block; margin: 0 0 1.5rem"><p style="font-weight: 600; font-size: 1.15rem; margin: 0 0 0.2rem">The map under shelves 1 and 2: funding information goods</p><p style="font-family: var(--or-label, sans-serif); font-size: 0.875rem; color: var(--or-muted, #6d675a); margin: 0">The seven ways to pay for the first copy, the same for one good and for a whole society.</p></a>
+
+In more detail:
+
+
 1. **[The vision](/vision)** of an open world.
 2. **[Diginomics](/diginomics): guides to the core principles of the digital economy**: why they are so important, how they differ from the old material economy and why that matters.
 3. **[Funding the commons](/funding): toolkits for designing sustainable digital business models and economies.** The core principles lead naturally into a necessary discussion of business models and incentives around creating and sharing digital, information goods like software and databases. In particular, how you can sustainably fund digital goods, especially "public" ones.

@@ -4,7 +4,7 @@ description: "Funding model: volunteers contribute for no payment to a shared, o
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav"><a href="/funding">How to fund open</a> · <a href="/funding/models">Funding models</a></p>
+<p class="book-nav"><a href="/funding">Funding information goods</a> · <a href="/funding/models">Funding models</a></p>
 
 **Nobody is paid. Individuals contribute for no personal gain to a shared, productive enterprise, and the result is open to all.**
 

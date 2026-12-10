@@ -6,7 +6,7 @@ authors: [rufus-pollock, theo-cox]
 
 When it comes to mechanism design, particularly in the context of data, it can be easy to overcomplicate things. This is complex, technical stuff and the solutions should be too, right? Well, not really. As much as shiny new and “innovative” models are alluring, there really aren’t any magic bullets when it comes to incentives. We hope this page can show that there are only so many ways to tackle this problem, and that while they can all be tweaked and varied depending on context any claims to be able to bypass or innovate past these fundamental principles are likely just noise.
 
-This page shows all of those ways on one diagram, and then helps you choose between them. It is part of the guide [How to fund open](/funding); the words used here are defined in the [terminology](/funding/terminology).
+This page shows all of those ways on one diagram, and then helps you choose between them. It is part of the guide [How to fund open](/handbook/guide); the words used here are defined in the [terminology](/funding/terminology).
 
 ## All the models on one diagram
 
@@ -77,42 +77,41 @@ We tried listing the models by their features, as a taxonomy, and decided that i
 ### Tree 1: start here
 
 <figure class="or-diagram" id="diagram-choose-start" style="margin: 1.5rem 0">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 542" width="100%" role="img" aria-label="Decision tree 1: start here" font-size="15" style="font-family: inherit; max-width: 480px; min-width: 0; height: auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 522" width="100%" role="img" aria-label="Decision tree 1: start here" font-size="15" style="font-family: inherit; max-width: 480px; min-width: 0; height: auto">
 <defs><marker id="arrow-choose-start" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<text x="14" y="35" fill="var(--or-ink, #1c1b19)" font-weight="700">Is it acceptable to charge users for access,</text>
-<text x="14" y="55" fill="var(--or-ink, #1c1b19)" font-weight="700">knowing some will go without?</text>
-<text x="38" y="82" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Yes, and you can keep non-payers out</text>
-<a href="/funding/models/monopoly-rights" target="_top"><rect x="38" y="89" width="157" height="32" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/><text x="49" y="110" fill="var(--or-ink, #1c1b19)" font-weight="700" text-decoration="underline">Monopoly rights</text></a>
-<text x="38" y="139" fill="var(--or-muted, #77736a)" font-size="14">Fees pay for the first copy. Access is closed.</text>
-<path d="M20,78 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="38" y="165" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">For some users or uses, not others</text>
-<text x="38" y="184" fill="var(--or-ink, #1c1b19)">A mix: monopoly rights for those who pay, plus one</text>
-<text x="38" y="204" fill="var(--or-ink, #1c1b19)">of the open models below.</text>
-<path d="M20,161 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="38" y="231" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">No: the good must be open</text>
-<text x="38" y="250" fill="var(--or-ink, #1c1b19)" font-weight="700">Where can the money for the first copy come</text>
-<text x="38" y="270" fill="var(--or-ink, #1c1b19)" font-weight="700">from?</text>
-<text x="62" y="297" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">None is needed: the good already exists in others’</text>
-<text x="62" y="315" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">hands and an authority can require that it is</text>
-<text x="62" y="333" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">shared</text>
-<a href="/funding/models/mandating" target="_top"><rect x="62" y="340" width="238" height="32" rx="3" fill="none" stroke="var(--or-muted, #77736a)" stroke-width="1.5" stroke-dasharray="4 4"/><text x="73" y="361" fill="var(--or-muted, #77736a)" font-weight="700" text-decoration="underline">Mandating and regulation</text></a>
-<path d="M44,293 H57" fill="none" stroke="var(--or-muted, #77736a)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
-<text x="62" y="398" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">A funder: government, philanthropy or a club of</text>
-<text x="62" y="416" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">users</text>
-<text x="62" y="435" fill="var(--or-ink, #1c1b19)">Grants, prizes or remuneration rights. Go to</text>
-<text x="62" y="455" fill="var(--or-ink, #1c1b19)">tree 2.</text>
-<path d="M44,394 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="62" y="482" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">No funder</text>
-<text x="62" y="501" fill="var(--or-ink, #1c1b19)">Complementary goods and services, or</text>
-<text x="62" y="521" fill="var(--or-ink, #1c1b19)">commons-based peer production. Go to tree 3.</text>
-<path d="M44,478 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M44,279 V478" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M20,227 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M20,64 V227" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="14" y="35" fill="var(--or-ink, #1c1b19)" font-weight="700">What are you trying to do?</text>
+<text x="38" y="62" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Maximize access: the good open to everyone</text>
+<text x="38" y="81" fill="var(--or-ink, #1c1b19)" font-weight="700">Where can the money for the first copy come</text>
+<text x="38" y="101" fill="var(--or-ink, #1c1b19)" font-weight="700">from?</text>
+<text x="62" y="128" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">None is needed: the good already exists in others’</text>
+<text x="62" y="146" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">hands and an authority can require that it is</text>
+<text x="62" y="164" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">shared</text>
+<a href="/funding/models/mandating" target="_top"><rect x="62" y="171" width="238" height="32" rx="3" fill="none" stroke="var(--or-muted, #77736a)" stroke-width="1.5" stroke-dasharray="4 4"/><text x="73" y="192" fill="var(--or-muted, #77736a)" font-weight="700" text-decoration="underline">Mandating and regulation</text></a>
+<path d="M44,124 H57" fill="none" stroke="var(--or-muted, #77736a)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="62" y="229" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">A funder: government, philanthropy or a club of</text>
+<text x="62" y="247" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">users</text>
+<text x="62" y="266" fill="var(--or-ink, #1c1b19)">Grants, prizes or remuneration rights. Go to</text>
+<text x="62" y="286" fill="var(--or-ink, #1c1b19)">tree 2.</text>
+<path d="M44,225 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="313" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">No funder</text>
+<text x="62" y="332" fill="var(--or-ink, #1c1b19)">Complementary goods and services, or</text>
+<text x="62" y="352" fill="var(--or-ink, #1c1b19)">commons-based peer production. Go to tree 3.</text>
+<path d="M44,309 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44,110 V309" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,58 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="379" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Cover your costs, with the good open to most</text>
+<text x="38" y="398" fill="var(--or-ink, #1c1b19)">A mix: monopoly rights for those who pay, plus one</text>
+<text x="38" y="418" fill="var(--or-ink, #1c1b19)">of the open models.</text>
+<path d="M20,375 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="445" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Make as much money as possible</text>
+<a href="/funding/models/monopoly-rights" target="_top"><rect x="38" y="452" width="157" height="32" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/><text x="49" y="473" fill="var(--or-ink, #1c1b19)" font-weight="700" text-decoration="underline">Monopoly rights</text></a>
+<text x="38" y="502" fill="var(--or-muted, #77736a)" font-size="14">Fees pay for the first copy. Access is closed.</text>
+<path d="M20,441 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,44 V441" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 </figure>
 
-**How much does access matter?** Business models will be designed to optimize for different outcomes. Broadly there are two: increasing social welfare and making money. Optimizing for social welfare will mean selecting a business model which prioritizes high levels of access. Optimizing for money making via profit may mean the use of fees and other mechanisms which reduce access and thus social welfare. This question comes first because of a constraint: you cannot have a fully Open access business model and have user fees of any kind. Once you say the good must be open, user fees are gone and the money has to come from somewhere else. And charging only works if you can keep non-payers out: if you cannot, treat the good as open whatever you would prefer.
+**What are you trying to do?** Business models will be designed to optimize for different outcomes. Broadly there are two: increasing social welfare and making money. Optimizing for social welfare will mean selecting a business model which prioritizes high levels of access. Optimizing for money making via profit may mean the use of fees and other mechanisms which reduce access and thus social welfare. This question comes first because of a constraint: you cannot have a fully Open access business model and have user fees of any kind. Once you say the good must be open, user fees are gone and the money has to come from somewhere else. And charging only works if you can keep non-payers out: if you cannot, treat the good as open whatever you would prefer.
 
 **Where can the money for the first copy come from?** Sometimes none is needed, because the first copy already exists: firms hold the data and suppliers have to contribute due to regulation or other mandates. This works where the data exists or arises from what firms already do; it does little to bring forth costly new work. Otherwise, if not the users directly, look for a funder: usually public bodies or philanthropists, but also possibly other sources such as sector associations, which is to say a club of users paying together. With a funder, go to tree 2. Without one, go to tree 3. Here the second constraint bites: you cannot have a paid supplier remuneration model without some form of revenue model, and that model also needs to generate sufficient revenue to pay enough suppliers at the requisite level.
 
@@ -215,7 +214,7 @@ The options can be mixed together, and most real models are mixes. The trees giv
 
 **Medicines.** Access matters: charging the profit maximizing price means people go without. So the good, the knowledge of how to make the drug, must be open. Who can pay? Governments already do, through what they spend on drugs. Tree 2: for one defined result, for example a new vaccine for HIV or a new drug for Hepatitis C, a prize. For the continuing stream of new medicines, where health impact can be measured, remuneration rights: innovators are paid from a dedicated fund, for example in proportion to the number of lives saved by their innovation relative to all other innovations covered by the fund. Basic research stays with grants. More in [Openness: The Best Medicine](/book/the-best-medicine).
 
-**A database of emissions data**, the worked example of [the guide](/funding). Access matters, because the point is that everyone uses the same figures: open. Some of the data already sits with firms, and a regulator can require it: mandating. For the rest, who can pay? Public bodies, and the sector that needs the data. Tree 2: at the start it is one defined result, a first set of datasets from suppliers the funder knows, so grants and fixed fees. Later it is a stream, with many datasets from many suppliers and downloads to count: remuneration rights. Services built around the data can add a complementary stream.
+**A database of emissions data**, the worked example of [the guide](/handbook/guide). Access matters, because the point is that everyone uses the same figures: open. Some of the data already sits with firms, and a regulator can require it: mandating. For the rest, who can pay? Public bodies, and the sector that needs the data. Tree 2: at the start it is one defined result, a first set of datasets from suppliers the funder knows, so grants and fixed fees. Later it is a stream, with many datasets from many suppliers and downloads to count: remuneration rights. Services built around the data can add a complementary stream.
 
 ## What else to weigh
 

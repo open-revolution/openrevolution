@@ -4,7 +4,7 @@ description: "Funding model: nobody is paid. A law, a funder or a powerful buyer
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav"><a href="/funding">How to fund open</a> · <a href="/funding/models">Funding models</a></p>
+<p class="book-nav"><a href="/funding">Funding information goods</a> · <a href="/funding/models">Funding models</a></p>
 
 **Nobody is paid. Sharing is made a condition of the law, of trading or of receiving public money, so that withholding becomes costly.**
 
@@ -22,7 +22,7 @@ authors: [rufus-pollock, theo-cox]
 
 Mandating/regulation means incentivizing sharing by making withholding costly, either through regulation or making sharing a condition of trade.
 
-In the terms of the [building blocks](/funding#building-blocks-constraints-and-model-types), suppliers are unpaid and their contribution is **compulsory**: suppliers have to contribute due to regulation or other mandates. There is no revenue model: those who hold the information bear the cost of sharing it.
+In the terms of the [building blocks](/handbook/guide#building-blocks-constraints-and-model-types), suppliers are unpaid and their contribution is **compulsory**: suppliers have to contribute due to regulation or other mandates. There is no revenue model: those who hold the information bear the cost of sharing it.
 
 Mandates come in three forms:
 

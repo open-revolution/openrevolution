@@ -4,7 +4,7 @@ description: "How music, film, television and news are paid for today, what goes
 authors: [rufus-pollock]
 ---
 
-<p class="book-nav"><a href="/funding">How to fund open</a> · <a href="/funding/areas">By area</a></p>
+<p class="book-nav"><a href="/funding">Funding information goods</a> · <a href="/funding/areas">By area</a></p>
 
 **You could have an Open music system in the Netherlands and pay artists *more* than they receive now, for less than the cost of a bus ride each month.**
 

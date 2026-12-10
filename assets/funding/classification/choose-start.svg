@@ -1,33 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 542" width="100%" role="img" aria-label="Decision tree 1: start here" font-size="15" style="font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif; max-width: 480px; min-width: 0; height: auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 522" width="100%" role="img" aria-label="Decision tree 1: start here" font-size="15" style="font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif; max-width: 480px; min-width: 0; height: auto">
 <defs><marker id="arrow-choose-start" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<text x="14" y="35" fill="var(--or-ink, #1c1b19)" font-weight="700">Is it acceptable to charge users for access,</text>
-<text x="14" y="55" fill="var(--or-ink, #1c1b19)" font-weight="700">knowing some will go without?</text>
-<text x="38" y="82" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Yes, and you can keep non-payers out</text>
-<a href="/funding/models/monopoly-rights" target="_top"><rect x="38" y="89" width="157" height="32" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/><text x="49" y="110" fill="var(--or-ink, #1c1b19)" font-weight="700" text-decoration="underline">Monopoly rights</text></a>
-<text x="38" y="139" fill="var(--or-muted, #77736a)" font-size="14">Fees pay for the first copy. Access is closed.</text>
-<path d="M20,78 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="38" y="165" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">For some users or uses, not others</text>
-<text x="38" y="184" fill="var(--or-ink, #1c1b19)">A mix: monopoly rights for those who pay, plus one</text>
-<text x="38" y="204" fill="var(--or-ink, #1c1b19)">of the open models below.</text>
-<path d="M20,161 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="38" y="231" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">No: the good must be open</text>
-<text x="38" y="250" fill="var(--or-ink, #1c1b19)" font-weight="700">Where can the money for the first copy come</text>
-<text x="38" y="270" fill="var(--or-ink, #1c1b19)" font-weight="700">from?</text>
-<text x="62" y="297" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">None is needed: the good already exists in others’</text>
-<text x="62" y="315" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">hands and an authority can require that it is</text>
-<text x="62" y="333" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">shared</text>
-<a href="/funding/models/mandating" target="_top"><rect x="62" y="340" width="238" height="32" rx="3" fill="none" stroke="var(--or-muted, #77736a)" stroke-width="1.5" stroke-dasharray="4 4"/><text x="73" y="361" fill="var(--or-muted, #77736a)" font-weight="700" text-decoration="underline">Mandating and regulation</text></a>
-<path d="M44,293 H57" fill="none" stroke="var(--or-muted, #77736a)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
-<text x="62" y="398" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">A funder: government, philanthropy or a club of</text>
-<text x="62" y="416" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">users</text>
-<text x="62" y="435" fill="var(--or-ink, #1c1b19)">Grants, prizes or remuneration rights. Go to</text>
-<text x="62" y="455" fill="var(--or-ink, #1c1b19)">tree 2.</text>
-<path d="M44,394 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="62" y="482" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">No funder</text>
-<text x="62" y="501" fill="var(--or-ink, #1c1b19)">Complementary goods and services, or</text>
-<text x="62" y="521" fill="var(--or-ink, #1c1b19)">commons-based peer production. Go to tree 3.</text>
-<path d="M44,478 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M44,279 V478" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M20,227 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M20,64 V227" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="14" y="35" fill="var(--or-ink, #1c1b19)" font-weight="700">What are you trying to do?</text>
+<text x="38" y="62" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Maximize access: the good open to everyone</text>
+<text x="38" y="81" fill="var(--or-ink, #1c1b19)" font-weight="700">Where can the money for the first copy come</text>
+<text x="38" y="101" fill="var(--or-ink, #1c1b19)" font-weight="700">from?</text>
+<text x="62" y="128" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">None is needed: the good already exists in others’</text>
+<text x="62" y="146" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">hands and an authority can require that it is</text>
+<text x="62" y="164" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">shared</text>
+<a href="/funding/models/mandating" target="_top"><rect x="62" y="171" width="238" height="32" rx="3" fill="none" stroke="var(--or-muted, #77736a)" stroke-width="1.5" stroke-dasharray="4 4"/><text x="73" y="192" fill="var(--or-muted, #77736a)" font-weight="700" text-decoration="underline">Mandating and regulation</text></a>
+<path d="M44,124 H57" fill="none" stroke="var(--or-muted, #77736a)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="62" y="229" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">A funder: government, philanthropy or a club of</text>
+<text x="62" y="247" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">users</text>
+<text x="62" y="266" fill="var(--or-ink, #1c1b19)">Grants, prizes or remuneration rights. Go to</text>
+<text x="62" y="286" fill="var(--or-ink, #1c1b19)">tree 2.</text>
+<path d="M44,225 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="313" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">No funder</text>
+<text x="62" y="332" fill="var(--or-ink, #1c1b19)">Complementary goods and services, or</text>
+<text x="62" y="352" fill="var(--or-ink, #1c1b19)">commons-based peer production. Go to tree 3.</text>
+<path d="M44,309 H57" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44,110 V309" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,58 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="379" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Cover your costs, with the good open to most</text>
+<text x="38" y="398" fill="var(--or-ink, #1c1b19)">A mix: monopoly rights for those who pay, plus one</text>
+<text x="38" y="418" fill="var(--or-ink, #1c1b19)">of the open models.</text>
+<path d="M20,375 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="445" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Make as much money as possible</text>
+<a href="/funding/models/monopoly-rights" target="_top"><rect x="38" y="452" width="157" height="32" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/><text x="49" y="473" fill="var(--or-ink, #1c1b19)" font-weight="700" text-decoration="underline">Monopoly rights</text></a>
+<text x="38" y="502" fill="var(--or-muted, #77736a)" font-size="14">Fees pay for the first copy. Access is closed.</text>
+<path d="M20,441 H33" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,44 V441" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

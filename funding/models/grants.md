@@ -4,7 +4,7 @@ description: "Funding model: a public body or philanthropist pays creators up fr
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav"><a href="/funding">How to fund open</a> · <a href="/funding/models">Funding models</a></p>
+<p class="book-nav"><a href="/funding">Funding information goods</a> · <a href="/funding/models">Funding models</a></p>
 
 **A public body or philanthropist pays creators up front, before the work is done and whatever it produces. In return the result is open.**
 

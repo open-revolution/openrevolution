@@ -4,7 +4,7 @@ description: "How software is paid for today, closed and open, what goes wrong w
 authors: [rufus-pollock]
 ---
 
-<p class="book-nav"><a href="/funding">How to fund open</a> · <a href="/funding/areas">By area</a></p>
+<p class="book-nav"><a href="/funding">Funding information goods</a> · <a href="/funding/areas">By area</a></p>
 
 **More and more of the world's software is open, and this has happened without systematic funding. But the usual way of paying for it, selling something else alongside, does not raise enough, and closed software increasingly means platform monopoly.**
 

@@ -69,12 +69,12 @@ const QUESTIONS = {
     options: Object.entries(KINDS).map(([k, v]) => ({ label: v.label, sub: v.sub, set: { kind: k }, next: "access" })),
   },
   access: {
-    title: "Is it acceptable to charge users for access, knowing some will go without?",
-    hint: "You cannot have a fully open good and user fees of any kind.",
+    title: "What are you trying to do?",
+    hint: "Broadly there are two aims: increasing social welfare and making money. You cannot have a fully open good and user fees of any kind.",
     options: [
-      { label: "No: it must be open", sub: "Free for anyone to use and build on.", next: "money" },
-      { label: "For some users or uses, not others", sub: "For example free for non-commercial use, a fee for commercial use.", set: { mix: true }, next: "money" },
-      { label: "Yes, and I can keep non-payers out", sub: "Making money comes first, or access matters little here.", next: "=monopoly-rights" },
+      { label: "Maximize access", sub: "The good open to everyone, free to use and build on; the makers still paid.", next: "money" },
+      { label: "Cover costs, open to most", sub: "Fees for some users or uses, for example commercial use; free for the rest.", set: { mix: true }, next: "money" },
+      { label: "Make as much money as possible", sub: "Charge for access and keep non-payers out.", next: "=monopoly-rights" },
     ],
   },
   money: {

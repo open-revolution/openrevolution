@@ -4,7 +4,7 @@ description: "Funding model: a funder names a result and a sum, and pays the fir
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav"><a href="/funding">How to fund open</a> · <a href="/funding/models">Funding models</a></p>
+<p class="book-nav"><a href="/funding">Funding information goods</a> · <a href="/funding/models">Funding models</a></p>
 
 **A funder specifies a result and a sum of money, and pays the first to achieve it. Often, prizes require the winner to make their discovery public and open.**
 

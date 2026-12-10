@@ -4,7 +4,7 @@ description: "How new medicines are paid for today, what goes wrong, and the ope
 authors: [rufus-pollock]
 ---
 
-<p class="book-nav"><a href="/funding">How to fund open</a> · <a href="/funding/areas">By area</a></p>
+<p class="book-nav"><a href="/funding">Funding information goods</a> · <a href="/funding/areas">By area</a></p>
 
 **Today we pay for the research behind a medicine and for making the pill in a single price, protected by a patent. Pay for the two separately and we can have both access and innovation.**
 

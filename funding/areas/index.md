@@ -4,7 +4,7 @@ description: "How medicines, software, academic papers, data and content are pai
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav"><a href="/funding">How to fund open</a></p>
+<p class="book-nav"><a href="/funding">Funding information goods</a></p>
 
 The same question has to be answered area by area: who pays for the first copy? These are the areas we have worked on most. Each page has the same four parts: how the area is funded today, what goes wrong, the open alternative and how it would be paid for, and which of the [seven funding models](/funding/models) apply.
 

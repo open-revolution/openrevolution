@@ -4,7 +4,7 @@ description: "Funding model: give the digital good away and earn from something 
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav"><a href="/funding">How to fund open</a> · <a href="/funding/models">Funding models</a></p>
+<p class="book-nav"><a href="/funding">Funding information goods</a> · <a href="/funding/models">Funding models</a></p>
 
 **The creator gives the digital good away and earns from something sold alongside it: services, hosting, hardware or advertising. Known as the "fries and ketchup" approach: give away the fries and sell the ketchup, or vice-versa.**
 

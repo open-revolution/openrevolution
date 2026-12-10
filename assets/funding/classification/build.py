@@ -16,7 +16,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 ROOT = HERE.parents[2]
-PAGES = [ROOT / "funding" / "choosing.md", ROOT / "funding" / "terminology.md", ROOT / "handbook" / "index.md"]
+PAGES = [ROOT / "funding" / "choosing.md", ROOT / "funding" / "terminology.md", ROOT / "handbook" / "index.md", ROOT / "funding" / "index.md"]
 W = 480
 FS = 15
 SMALL = 14
@@ -117,14 +117,14 @@ TREES = {
     },
     "choose-start": {
         "title": "Decision tree 1: start here",
-        "root": {"q": "Is it acceptable to charge users for access, knowing some will go without?", "kids": [
-            M(*MODEL["monopoly"], a="Yes, and you can keep non-payers out", sub="Fees pay for the first copy. Access is closed."),
-            {"a": "For some users or uses, not others", "note": "A mix: monopoly rights for those who pay, plus one of the open models below."},
-            {"a": "No: the good must be open", "q": "Where can the money for the first copy come from?", "kids": [
+        "root": {"q": "What are you trying to do?", "kids": [
+            {"a": "Maximize access: the good open to everyone", "q": "Where can the money for the first copy come from?", "kids": [
                 M(*MODEL["mandating"], a="None is needed: the good already exists in others’ hands and an authority can require that it is shared", rare=True),
                 {"a": "A funder: government, philanthropy or a club of users", "note": "Grants, prizes or remuneration rights. Go to tree 2."},
                 {"a": "No funder", "note": "Complementary goods and services, or commons-based peer production. Go to tree 3."},
             ]},
+            {"a": "Cover your costs, with the good open to most", "note": "A mix: monopoly rights for those who pay, plus one of the open models."},
+            M(*MODEL["monopoly"], a="Make as much money as possible", sub="Fees pay for the first copy. Access is closed."),
         ]},
     },
     "choose-funder": {
@@ -273,8 +273,9 @@ def framework(name, inline):
 # A ladder: questions down the left, each "yes" leaves to the right for a model. Each leaf: (caption, model key, lines, rare).
 
 FLOW = [
-    ("Can you charge users for access, and keep non-payers out?", "No: it must be open",
-     [(None, "monopoly", ["Monopoly rights"], False)]),
+    ("What are you trying to do?", "Maximize access: open to everyone",
+     [("Make as much money as possible", "monopoly", ["Monopoly rights"], False),
+      ("Cover your costs, open to most", "mix", ["A mix: fees for some,", "open for the rest"], False)]),
     ("Does it already exist in others’ hands, and can an authority require that it is shared?", "No",
      [(None, "mandating", ["Mandating and", "regulation"], True)]),
     ("Is there a funder? Government, philanthropy or a club of users.", "No",
@@ -293,7 +294,8 @@ def flowchart(name, inline):
     QX, QW, TRUNK, LX, LW = 12, 222, 258, 276, 192
     b, y = [], 14
     arrow = lambda d, style=LINE: b.append(f'<path d="{d}" {style} marker-end="url(#arrow-{name})"/>')
-    b.append(text(QX, y + 14, "Start: you have one digital good to pay for", "sub")); y += 30
+    b.append(text(QX, y + 14, "Start: one digital good to pay for", "sub"))
+    b.append(text(LX, y + 14, "Yellow: the good is open", "sub")); y += 30
     for i, (question, no_label, leaves) in enumerate(FLOW):
         qlines = wrap(question, QW - 22, FS, bold=True)
         qh = 18 + LH * len(qlines)
@@ -317,14 +319,17 @@ def flowchart(name, inline):
         for clines, key, lines, rare, top, box_y, bh in placed:
             for j, line in enumerate(clines):
                 b.append(text(LX, top + 14 + j * 18, line, "sub"))
-            label, slug = MODEL[key]
-            style = BOX_RARE if rare else f'fill="{ACCENT}" stroke="{INK}" stroke-width="1.5"'
+            label, slug = MODEL.get(key, (None, None))
+            closed = key in ("monopoly", "mix")
+            style = BOX_RARE if rare else BOX if closed else f'fill="{ACCENT}" stroke="{INK}" stroke-width="1.5"'
             g = f'<rect x="{LX}" y="{box_y:.0f}" width="{LW}" height="{bh}" rx="3" {style}/>'
             for j, line in enumerate(lines):
-                g += text(LX + 11, box_y + 23 + j * LH, line, "qrare" if rare else "q", underline=slug in LIVE)
-            b.append(f'<a href="{MODELS}{slug}" target="_top">{g}</a>' if slug in LIVE else g)
+                g += text(LX + 11, box_y + 23 + j * LH, line, "qrare" if rare else "q", underline=slug in LIVE or key == "mix")
+            href = "/funding/choosing#mixing-models" if key == "mix" else f"{MODELS}{slug}"
+            b.append(f'<a href="{href}" target="_top">{g}</a>' if slug in LIVE or key == "mix" else g)
             centres.append((box_y + bh / 2, rare))
-        b.append(text(QX + QW + 5, qc - 7, "Yes", "a"))
+        if i:
+            b.append(text(QX + QW + 5, qc - 7, "Yes", "a"))
         if len(centres) == 1:
             arrow(f"M{QX + QW},{qc:.0f} H{LX - 3}", LINE_RARE if centres[0][1] else LINE)
         else:
@@ -336,7 +341,7 @@ def flowchart(name, inline):
         b.append(text(QX + 50, y + 22, no_label, "a"))
         y += 36
     b.append(text(QX, y + 16, "No model fits yet.", "q"))
-    b.append(text(QX, y + 36, "Go back: find a funder, or charge."))
+    b.append(text(QX, y + 36, "Go back: find a funder, or charge some users."))
     return svg(name, y + 50, "\n".join(b), "Which funding model? One flowchart", inline)
 
 

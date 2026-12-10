@@ -4,7 +4,7 @@ description: "The seven ways to pay for the first copy of a digital good, each w
 authors: [rufus-pollock, theo-cox]
 ---
 
-<p class="book-nav"><a href="/funding">How to fund open</a></p>
+<p class="book-nav"><a href="/funding">Funding information goods</a></p>
 
 When it comes to incentives for creating and sharing digital goods it can be easy to overcomplicate things. There really aren't any magic bullets: there are only so many ways to tackle the problem of paying for the first copy, and while they can all be tweaked and varied depending on context, any claims to be able to bypass or innovate past these fundamental principles are likely just noise.
 
