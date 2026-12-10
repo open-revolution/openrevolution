@@ -37,10 +37,6 @@ We outline how these principles and models can be applied in different areas, fo
 
 We provide frameworks and toolkits rather than rigid blueprints: building blocks and patterns that you can use to design specific solutions in many different areas.
 
-## Where this work comes from
-
-Rufus Pollock was one of the pioneers of the open information age. He started working on this in 2001. The book was published in 2018, based on his work over the previous fifteen years. This work continues at the Open Knowledge Foundation and elsewhere, and it is even more urgent in this AI age.
-
 ## Who is behind it
 
 <img src="/img/rufus.jpg" alt="Rufus Pollock" class="h-32 w-32 rounded-full">

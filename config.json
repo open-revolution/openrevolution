@@ -20,8 +20,33 @@
         "name": "Open world"
       },
       {
-        "href": "/funding",
-        "name": "Funding models"
+        "name": "Funding models",
+        "links": [
+          {
+            "name": "Overview",
+            "href": "/funding"
+          },
+          {
+            "name": "The seven models",
+            "href": "/funding/models"
+          },
+          {
+            "name": "How to choose a model",
+            "href": "/funding/choosing"
+          },
+          {
+            "name": "By area",
+            "href": "/funding/areas"
+          },
+          {
+            "name": "Why only these models",
+            "href": "/funding/why-only-these-models"
+          },
+          {
+            "name": "Terminology",
+            "href": "/funding/terminology"
+          }
+        ]
       },
       {
         "href": "/diginomics",
