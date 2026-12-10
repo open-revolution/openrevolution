@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Open Revolution: cover sketches</title>
+<meta name="claude:search" content="Three sketch directions for a new front cover of the book The Open Revolution, shown side by side at full size and at thumbnail size, beside the 2018 cover and a few reference covers. A design options page for picking one direction.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Baskervville:ital,wght@0,400..700;1,400..700&family=Jost:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+:root { --paper:#fffdf7; --ink:#1a1814; --yellow:#f8d858; --red:#b3311f; --muted:#6b6558; --rule:#e2dcc8; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:"Source Serif 4", Georgia, serif; font-size:17px; line-height:1.5; }
+main { max-width:1320px; margin:0 auto; padding:3rem 1.5rem 5rem; }
+h1 { font:400 2.6rem/1.1 Baskervville, serif; margin:0 0 .6rem; }
+h2 { font:400 1.7rem/1.15 Baskervville, serif; margin:3.5rem 0 1rem; padding-top:1rem; border-top:1px solid var(--ink); }
+h3 { font:600 1.05rem/1.2 Jost, sans-serif; margin:1.4rem 0 .3rem; }
+p { margin:.4rem 0; max-width:44rem; }
+.small { font:400 .92rem/1.45 Jost, sans-serif; color:var(--muted); }
+.lead { font-size:1.15rem; }
+.row { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:2.5rem; align-items:start; }
+.row > div { min-width:0; }
+.notes p { font:400 .95rem/1.45 Jost, sans-serif; max-width:none; }
+.notes b { font-weight:600; }
+.rec { display:inline-block; font:600 .78rem Jost, sans-serif; background:var(--ink); color:var(--paper); padding:.15rem .5rem; margin-left:.5rem; vertical-align:middle; }
+.before { display:grid; grid-template-columns:220px minmax(0,1fr); gap:2rem; align-items:start; }
+.before img { width:100%; display:block; box-shadow:0 0 0 1px rgba(0,0,0,.15); }
+.refs { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:1.25rem; }
+.refs img { width:100%; aspect-ratio:2/3; object-fit:cover; display:block; box-shadow:0 0 0 1px rgba(0,0,0,.15); }
+.refs p { font:400 .85rem/1.4 Jost, sans-serif; }
+.thumbs { display:flex; gap:1.5rem; align-items:flex-end; flex-wrap:wrap; }
+.thumbs .t { width:100px; height:150px; overflow:hidden; box-shadow:0 0 0 1px rgba(0,0,0,.15); }
+.thumbs .t .cover { zoom:.25; box-shadow:none; }
+.thumbs img.t { object-fit:cover; display:block; } .thumbs > div > p { text-align:center; }
+@media (max-width:900px) { .row, .refs { grid-template-columns:1fr; } .before { grid-template-columns:1fr; } .before img { max-width:220px; } .cover { margin:0 auto; } }
+
+/* ---- covers: 400 x 600, the 6 x 9 inch page ---- */
+.cover { position:relative; width:400px; height:600px; overflow:hidden; box-shadow:0 0 0 1px rgba(0,0,0,.18), 0 26px 40px -24px rgba(0,0,0,.5); }
+.cover * { margin:0; max-width:none; }
+.dand { position:absolute; pointer-events:none; }
+
+/* A: yellow, set properly */
+.a { background:var(--yellow); color:var(--ink); }
+.a .ti { position:absolute; left:32px; top:30px; font:400 73px/0.97 Baskervville, serif; letter-spacing:-.012em; }
+.a .ti small { display:block; font-size:31px; line-height:1.1; margin-bottom:3px; letter-spacing:0; }
+.a .sub { position:absolute; left:35px; top:218px; width:300px; font:italic 400 19px/1.25 "Source Serif 4", serif; }
+.a .dand { left:14px; top:288px; width:372px; }
+.a .q { position:absolute; right:32px; bottom:84px; width:250px; text-align:right; font:italic 400 17px/1.3 "Source Serif 4", serif; }
+.a .q span { display:block; font:500 11px/1.3 Jost, sans-serif; font-style:normal; margin-top:4px; letter-spacing:.02em; }
+.a .au { position:absolute; right:32px; bottom:30px; font:400 33px/1 Baskervville, serif; }
+
+/* B: night */
+.b { background:#161410; color:var(--paper); }
+.b .dand { left:-22px; top:8px; width:600px; }
+.b .ti { position:absolute; left:80px; top:246px; font:400 60px/0.97 Baskervville, serif; color:var(--yellow); letter-spacing:-.012em; white-space:nowrap; }
+.b .ti small { display:block; font-size:28px; line-height:1.15; letter-spacing:0; }
+.b .sub { position:absolute; left:82px; top:402px; font:italic 400 18px/1.28 "Source Serif 4", serif; color:var(--paper); }
+.b .q { position:absolute; left:82px; bottom:82px; font:italic 400 15px/1.3 "Source Serif 4", serif; color:#d9d3c2; }
+.b .q span { font:500 11px Jost, sans-serif; font-style:normal; margin-left:8px; letter-spacing:.02em; }
+.b .au { position:absolute; left:82px; bottom:30px; font:400 30px/1 Baskervville, serif; color:var(--paper); }
+
+/* C: poster type */
+.c { background:var(--paper); color:var(--ink); }
+.c .blk { position:absolute; left:0; right:0; top:0; height:318px; background:var(--yellow); }
+.c .ti { position:absolute; left:26px; top:24px; font:400 76px/1.02 Anton, Impact, sans-serif; text-transform:uppercase; letter-spacing:.012em; white-space:nowrap; }
+.c .sub { position:absolute; left:28px; top:190px; font:600 16.5px/1.25 Jost, sans-serif; white-space:nowrap; }
+.c .dand { left:-4px; top:236px; width:436px; }
+.c .au { position:absolute; right:26px; bottom:26px; font:400 30px/1 Anton, sans-serif; text-transform:uppercase; letter-spacing:.03em; }
+
+/* ---- A worked up: back, spine, front ---- */
+.wrapc { display:flex; align-items:stretch; width:max-content; max-width:100%; overflow-x:auto; box-shadow:0 0 0 1px rgba(0,0,0,.18), 0 26px 40px -24px rgba(0,0,0,.5); margin:1rem 0 1.5rem; }
+.wrapc .cover { box-shadow:none; flex:none; }
+.spine { flex:none; width:26px; height:600px; background:var(--yellow); border-left:1px solid rgba(26,24,20,.16); border-right:1px solid rgba(26,24,20,.16); position:relative; }
+.spine .st { position:absolute; left:50%; top:22px; transform-origin:0 0; transform:rotate(90deg) translateY(-50%); white-space:nowrap; font:400 16px/1 Baskervville, serif; color:var(--ink); }
+.spine .st span { font-size:12.5px; margin-left:26px; }
+.spine img { position:absolute; left:3px; bottom:14px; width:20px; }
+.back { background:var(--yellow); color:var(--ink); }
+.back .bh { position:absolute; left:34px; right:40px; top:34px; font:400 23px/1.12 Baskervville, serif; }
+.back .bt { position:absolute; left:34px; right:48px; top:136px; font:400 10.4px/1.45 "Source Serif 4", serif; }
+.back .bt p { margin:0 0 7px; }
+.back .bt p.q { font-style:italic; margin-top:14px; margin-bottom:2px; }
+.back .bt p.w { font:500 9.5px/1.3 Jost, sans-serif; margin-bottom:0; }
+.back .bf { position:absolute; left:34px; bottom:34px; width:200px; font:italic 400 13px/1.3 "Source Serif 4", serif; }
+.back .bf span { display:block; font:500 10px Jost, sans-serif; font-style:normal; margin-top:8px; letter-spacing:.03em; }
+.back .bar { position:absolute; right:34px; bottom:34px; width:92px; height:58px; background:var(--paper); font:400 8px/58px Jost, sans-serif; text-align:center; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>The Open Revolution: a new cover</h1>
+<p class="lead">You picked A. It is worked up first below; the three sketches and the reasoning follow. Sketches are front cover only, at the 6 × 9 inch shape. All three keep the 2018 dandelion drawing. A and C keep the yellow ground; B uses the yellow as ink on black. </p>
+
+<h2>A, worked up: back, spine, front</h2>
+<p>The direction you picked, with a back and a spine. The front is now the cover shown on the site's book page. The back uses your words from the book page and Cory Doctorow's endorsement, unedited.</p>
+<div class="wrapc">
+<div class="cover back">
+<p class="bh">Will the digital revolution give us digital dictatorships or digital democracies?</p>
+<div class="bt">
+<p>Forget everything you know about the digital age. It’s not about privacy, surveillance, AI or blockchain—it’s about ownership. Because, in a digital age, who owns information owns the future.</p>
+<p>Digital information can be copied and distributed with ease. But the rules we have made for it, derived from how we manage physical property, are hopelessly maladapted to the digital world. The result: growing inequality, unaffordable medicines, and a handful of tech monopolies with the power to control how we think and vote.</p>
+<p>We must make a choice between making information Open, shared by all, or making it Closed, exclusively owned and controlled. Choosing Open, whilst paying creators more and more equitably, is the path to a more equitable, innovative and profitable future for all.</p>
+<p class="q">“The richest, most powerful people in the world have bet everything on the control of information in all its guises; Pollock's fast-moving, accessible book explains why seizing the means of attention and information is the only path to human freedom and flourishing.”</p>
+<p class="w">Cory Doctorow</p>
+</div>
+<p class="bf">We’re playing by old rules in a new world. It’s time to change that.<span>openrevolution.net</span></p>
+<div class="bar">barcode</div>
+</div>
+<div class="spine"><div class="st">The Open Revolution<span>Rufus Pollock</span></div><img src="img/dandelion-mark.png" alt=""></div>
+<div class="cover a" id="final">
+<p class="ti"><small>The</small>Open<br>Revolution</p>
+<p class="sub">Rewriting the rules of the information age</p>
+<img class="dand" src="img/dandelion-tall.png" alt="">
+<p class="q">“A powerful call to arms.”<span>Beth Noveck</span></p>
+<p class="au">Rufus Pollock</p>
+</div>
+</div>
+<p class="small">Spine drawn for a book of about 150 pages. The white box marks where a barcode goes.</p>
+
+<h2>The 2018 cover, and what holds it back</h2>
+<div class="before">
+<img src="img/open-revolution-cover.jpg" alt="The 2018 cover">
+<div>
+<p>The drawing and the yellow are the strong parts. What reads as unprofessional is the lettering and the layout:</p>
+<p>The title is in a widely spaced Times-like face at four different sizes, all centred, so nothing leads.</p>
+<p>The subtitle and the line at the foot are red on yellow, which is faint, and the foot line is too small to read at any size a shop shows.</p>
+<p>The dandelion is small and sits in the middle, boxed in by text above and below, so the best thing on the cover has the least room.</p>
+<p>There is no endorsement, though the book has nine good ones.</p>
+</div>
+</div>
+
+<h2>Covers to learn from</h2>
+<div class="refs">
+<div><img src="ref/zuboff.jpg" alt=""><p><b>Take</b> calm, serious serif title with lots of air. <b>Leave</b> no image at all.</p></div>
+<div><img src="ref/dawn.jpg" alt=""><p><b>Take</b> one flat colour and type that fills the width; reads at stamp size. <b>Leave</b> all capitals for every line.</p></div>
+<div><img src="ref/doughnut.jpg" alt=""><p><b>Take</b> one hand-drawn image given half the cover. <b>Leave</b> the bestseller strapline clutter.</p></div>
+<div><img src="ref/lessig.jpg" alt=""><p><b>Take</b> a dark ground with one bright colour. <b>Leave</b> the title squeezed into a strip.</p></div>
+<div><img src="ref/blockchain.jpg" alt=""><p><b>Not this:</b> stock technology graphics, many small lines of text, no single idea.</p></div>
+</div>
+
+<h2>Three directions</h2>
+<div class="row">
+
+<div>
+<div class="cover a" id="ca">
+<p class="ti"><small>The</small>Open<br>Revolution</p>
+<p class="sub">Rewriting the rules of the information age</p>
+<img class="dand" src="img/dandelion-tall.png" alt="">
+<p class="q">“A powerful call to arms.”<span>Beth Noveck</span></p>
+<p class="au">Rufus Pollock</p>
+</div>
+<div class="notes">
+<h3>A. The same cover, set properly</h3>
+<p><b>Says</b> a considered book of ideas; recognisably the 2018 cover grown up.</p>
+<p><b>Changes</b> the site's book typefaces, title large and to the left, everything in ink, the dandelion free to blow across the whole width, one endorsement.</p>
+<p><b>Risk</b> the quietest of the three.</p>
+</div>
+</div>
+
+<div>
+<div class="cover b" id="cb">
+<img class="dand" src="img/dandelion-yellow.png" alt="">
+<p class="ti"><small>The</small>Open<br>Revolution</p>
+<p class="sub">Rewriting the rules<br>of the information age</p>
+<p class="q">“A powerful call to arms.”<span>Beth Noveck</span></p>
+<p class="au">Rufus Pollock</p>
+</div>
+<div class="notes">
+<h3>B. Night</h3>
+<p><b>Says</b> urgent, a warning and a hope; the seeds read as light going out into the dark.</p>
+<p><b>Changes</b> black ground, dandelion and title in the yellow, the drawing runs the full height and off the edge.</p>
+<p><b>Risk</b> no longer the yellow cover people know; the site's book page would want a dark version to match.</p>
+</div>
+</div>
+
+<div>
+<div class="cover c" id="cc">
+<div class="blk"></div>
+<p class="ti">The Open<br>Revolution</p>
+<p class="sub">Rewriting the rules of the information age</p>
+<img class="dand" src="img/dandelion-tall.png" alt="">
+<p class="au">Rufus Pollock</p>
+</div>
+<div class="notes">
+<h3>C. Poster</h3>
+<p><b>Says</b> a manifesto; loud, readable across a room and at stamp size.</p>
+<p><b>Changes</b> heavy poster capitals on a yellow block, the dandelion growing up into it from paper below; no endorsement on the front.</p>
+<p><b>Risk</b> the type and the delicate drawing pull apart; furthest from the site's bookish look.</p>
+</div>
+</div>
+
+</div>
+
+<h2>At the size a shop shows them</h2>
+<div class="thumbs">
+<div><img class="t" src="img/open-revolution-cover.jpg" alt="2018"><p class="small">2018</p></div>
+<div><div class="t" data-from="ca"></div><p class="small">A</p></div>
+<div><div class="t" data-from="cb"></div><p class="small">B</p></div>
+<div><div class="t" data-from="cc"></div><p class="small">C</p></div>
+</div>
+<script>document.querySelectorAll('.t[data-from]').forEach(function(t){var c=document.getElementById(t.dataset.from).cloneNode(true);c.removeAttribute('id');t.appendChild(c);});</script>
+
+<h2>To decide</h2>
+<p><b>Which direction?</b> I recommend A: it fixes what is weak, keeps what people know, and matches the site. B is the one to pick if you want the cover to feel new.</p>
+<p><b>Which endorsement?</b> I used Beth Noveck's because it is the shortest. Cory Doctorow's name may carry further with readers.</p>
+<p><b>Subtitle</b> stays "Rewriting the rules of the information age" unless you say otherwise. The 2018 foot line ("We're playing by old rules in a new world. It's time to change that") is dropped from the front in all three and could go on the back.</p>
+</main>
+</body>
+</html>

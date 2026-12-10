@@ -9,7 +9,7 @@ layout: plain
 <p class="or-hero-second">Forget everything you know about the digital age. It’s not about privacy, surveillance, AI or blockchain—it’s about ownership. Because, in a digital age, who owns information owns the future.</p>
 <div class="or-actions"><a href="/book/prologue" class="or-button">Read it Online</a><a href="#get-book" class="or-button or-button--quiet">Get the Book</a></div>
 <blockquote class="or-hero-quote"><p>A manifesto for the future, Open Revolution is a powerful call to arms.</p><footer>Beth Noveck, former director of the White House Open Government Initiative</footer></blockquote>
-</div><div class="or-hero-art"><img class="or-cover" src="/img/open-revolution-cover.jpg" alt="The Open Revolution book cover"></div></div></section><section class="or-band">
+</div><div class="or-hero-art"><img class="or-cover" src="/img/open-revolution-cover-2026.jpg" alt="The Open Revolution book cover"></div></div></section><section class="or-band">
   <div class="or-wrap">
     <h2 class="or-h2">Will the digital revolution give us digital dictatorships or digital democracies?</h2>
     <div class="or-cols">
