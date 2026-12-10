@@ -95,6 +95,18 @@ Rufus, 2026-12-09: direction **A, Paperback** ("yes A"); the feel and the seed m
 - Home (`index.md`) and the book's landing page (`book/index.md`) are `layout: plain` pages built from `or-` classes (`or-hero`, `or-band`, `or-wrap`, `or-cols`, `or-rows`, `or-quote`, `or-toc`, `or-get`). The words were carried over unchanged.
 - Local check without publishing: a Playwright script loads the live site with the local `custom.css`, footer and page body swapped in.
 
+## Changes after the first build (2026-12-09 and 10)
+
+All agreed with Rufus in session, then shipped to `main`.
+
+- **Mark and favicon**: the dandelion head cut from the 2018 cover (`img/dandelion-mark.png`, `img/seed-icon.png`), in place of the drawn seed. The home hero uses the cover's whole dandelion (`img/dandelion-tall.png`) with a short stalk that fades out.
+- **Home** is vision-led: "We dream of an open world" with the definition as standfirst; the choice (open or closed, bold lead-ins); "What we believe" (four headings from the vision essay with their sentences); a yellow commitment band from the manifesto with the sign-up form; three cases (attention, closed medicines, AI and robots); three ways in; video, library, author. All body text is Rufus's, lifted from `vision.md` and `notes/open-world-manifesto.md`.
+- **Book page** is yellow: h1 "Rewriting the rules of the information age", the cover drawn as a book, one line of praise, then the back-cover argument, contents in two columns, get the book, testimonials, author.
+- **Yellow** now appears in three places: home hero, home commitment band, book hero. It is still never a text colour.
+- **Chapters**: numeral hangs in the left margin on wide screens; the rule under the label fills in proportion to the chapter number (`--or-ch`); the first line is in small capitals; the byline is hidden because the label names the author; previous, contents and next sit in a three-part line at the end. Footnotes become margin notes at 1240px and wider through CSS anchor positioning (`anchor-name` on each reference, keyed on footnote ids 1 to 80); elsewhere, and in browsers without anchor positioning, they stay at the foot. Two notes whose references are within a few lines of each other can overlap in the margin; none do today.
+- **Posts and the news list**: a post carries date and author as one line above the title; the list is a dated index with the date to the left of the title.
+- Baskervville is loaded at 400 to 700 so bold in display type is a real bold.
+
 ## Open after this build
 
 - **Working-note marker on note pages.** News posts and notes share one template, so CSS cannot tell them apart. The Library list marks notes with the open ring; the note pages themselves need a class or a front-matter-driven hook from whoever owns `notes/**`.
