@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the music money-flow pair for /open-world (today and open)."""
+"""Generate the money-flow pairs (today and open) for /open-world (music) and /funding/areas/software."""
 import sys, os
 
 INK = "var(--or-ink, #1c1b19)"
@@ -146,11 +146,50 @@ def music(open_):
     return d
 
 
+def software(open_):
+    pid = "ow-software-open" if open_ else "ow-software-today"
+    if open_:
+        label = ("Software in an open world. Everyone pays a common payment, through taxes, into a remuneration fund, which pays software firms and developers by how much their software is used. "
+                 "Public funding carries on as today. The software is open: everyone can use, copy and build on it.")
+    else:
+        label = ("Software today. Users pay the software firm that owns the copyright a licence or subscription, at a price the owner sets. "
+                 "Taxpayers also pay for some software through public funding. Those who pay can use the software; everyone else is shut out.")
+    d = D(pid, label, 586)
+    r1, r2, r3, r4 = ROWS
+    lc, rc = colc(LX, LW), colc(RX, RW)
+    d.tag(LX, r1 - 12, "Where the money comes from")
+    d.tag(LX, r4 - 12, "Who uses it")
+    if open_:
+        d.box(LX, r1, LW, "Everyone", "a common payment", "same")
+        d.box(LX, r2, LW, "Remuneration fund", "an independent fund", "new")
+        d.arrow([(lc, r1 + H), (lc, r2 - 2)], "money", ["through taxes", "or a levy"], lc + 10, r1 + H + 32)
+        d.arrow([(lc, r2 + H), (lc, r3 - 2)], "money", ["shared out", "by use"], lc + 10, r2 + H + 32)
+        d.box(LX, r3, 460, "Software firms and developers", "hold remuneration rights, not copyright", "same")
+    else:
+        d.box(LX, r1, LW, "Users", "people, firms, governments", "same")
+        d.arrow([(lc, r1 + H), (lc, r3 - 2)], "money", ["licence or", "subscription,", "at the owner's", "price"], lc + 10, r1 + H + 62)
+        d.box(LX, r3, 460, "Software firms and developers", "hold copyright: a monopoly right", "same")
+    d.box(RX, r1, RW, "Taxpayers", "through the state", "same")
+    d.box(RX, r2, RW, "Public funding", "grants and contracts", "same")
+    d.arrow([(rc, r1 + H), (rc, r2 - 2)], "money", ["taxes"], rc + 10, r1 + H + 42)
+    d.arrow([(rc, r2 + H), (rc, r3 - 2)], "money", ["paid", "up front"], rc + 10, r2 + H + 32)
+    if open_:
+        d.box(LX, r4, 460, "Everyone", "use, copy and build on it", "new")
+        d.arrow([(240, r3 + H), (240, r4 - 2)], "access", ["open to all"], 250, r3 + H + 42)
+    else:
+        d.box(LX, r4, LW, "Those who pay", "can use it")
+        d.box(RX, r4, RW, "Everyone else", "cannot or will not pay", "closed")
+        d.arrow([(lc, r3 + H), (lc, r4 - 2)], "access", ["if you pay"], lc + 10, r3 + H + 42)
+        d.arrow([(rc, r3 + H), (rc, r4 - 14)], "access", ["shut out"], rc + 10, r3 + H + 42, bar=True)
+    d.legend(572, [("money", "money"), ("access", "the software"), ("same", "same in both"), ("new", "new")])
+    return d
+
+
 if __name__ == "__main__":
     outdir = sys.argv[1]
     os.makedirs(outdir, exist_ok=True)
-    for open_, name in [(False, "music-today"), (True, "music-open")]:
-        d = music(open_)
+    for fn, open_, name in [(music, False, "music-today"), (music, True, "music-open"), (software, False, "software-today"), (software, True, "software-open")]:
+        d = fn(open_)
         with open(os.path.join(outdir, name + ".svg"), "w") as f:
             f.write(d.svg(standalone=True) + "\n")
         with open(os.path.join(outdir, name + ".inline.html"), "w") as f:
