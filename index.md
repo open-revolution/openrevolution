@@ -4,42 +4,31 @@ description: "An open world: a world in which information is openly and freely a
 layout: plain
 ---
 
-<section class="or-hero">
-  <div class="or-wrap">
-    <div>
-      <h1><span class="or-hero-name">Open Revolution</span> <span class="or-hero-line">Rewriting the rules of the information age</span></h1>
-      <p class="or-hero-second">Forget everything you know about the digital age. It’s not about privacy, surveillance, AI or blockchain—it’s about ownership. Because, in a digital age, who owns information owns the future.</p>
-      <div class="or-actions">
-        <a href="/vision" class="or-button">Read the Vision</a>
-        <a href="/book" class="or-button or-button--quiet">Get the Book</a>
-      </div>
-    </div>
-    <div class="or-hero-art"><img src="/img/dandelion-tall.png" width="1300" height="1903" alt="A dandelion letting go of its seeds, among ones and zeros"></div>
-  </div>
-</section>
-
-<section class="or-band">
-  <div class="or-wrap">
-    <h2 class="or-h2">Will the digital revolution give us digital dictatorships or digital democracies?</h2>
-    <div class="or-cols">
-      <div class="or-col">
-        <h3>Information is everywhere</h3>
-        <p>From your DNA to the latest blockbusters, from lifesaving drugs to the app on your phone, from big data to algorithms. Our entire global economy is built on it and the rules around information affect us all every day.</p>
-      </div>
-      <div class="or-col">
-        <h3>The rules are maladapted</h3>
-        <p>Digital information can be copied and distributed with ease. But the rules we have made for it, derived from how we manage physical property, are hopelessly maladapted to the digital world. The result: growing inequality, unaffordable medicines, and a handful of tech monopolies with the power to control how we think and vote.</p>
-      </div>
-      <div class="or-col">
-        <h3>Choose Open</h3>
-        <p>We must make a choice between making information Open, shared by all, or making it Closed, exclusively owned and controlled. Choosing Open, whilst paying creators more and more equitably, is the path to a more equitable, innovative and profitable future for all.</p>
-      </div>
-    </div>
-    <p class="or-more"><a href="/vision">Read the vision in full »</a></p>
-  </div>
-</section>
-
-<section class="or-band">
+<section class="or-hero"><div class="or-wrap"><div>
+<h1><span class="or-hero-line">We dream of an open world</span></h1>
+<p class="or-hero-stand">A world in which information is openly and freely available to us all, and those who create it are paid.</p>
+<div class="or-actions"><a href="/vision" class="or-button">Read the Vision</a><a href="#join" class="or-button or-button--quiet">Help us make it happen</a></div>
+</div><div class="or-hero-art"><img src="/img/dandelion-tall.png" width="1300" height="1903" alt="A dandelion letting go of its seeds, among ones and zeros"></div></div></section><section class="or-band"><div class="or-wrap">
+<h2 class="or-h2">As we enter a digital, information age we face a fundamental choice: open or closed.</h2>
+<div class="or-choice"><div><p><strong>Choose open</strong> and we make an open world where all non-personal information, all software, research, medical formulae, statistics, are free and open to everyone. It is a world where we are richer, freer and healthier.</p></div>
+<div class="or-closed"><p><strong>Choose closed</strong> and we get a closed world, impoverished financially and culturally, it is a dystopia of spiralling inequalities, exploitation and exclusion.</p></div></div>
+</div></section><section class="or-band"><div class="or-wrap">
+<h2 class="or-h2">What we believe</h2>
+<div class="or-beliefs">
+<div><h3>Information is different because it is costlessly copyable</h3><p>In the physical world, one loaf of bread does not mean food for all, one car does not mean cars for everyone. But in the world of information, that is exactly what happens. As if miraculously, digital information, whether it is a photograph or a drug formula, can be copied as often as we want and at practically no cost.</p></div>
+<div><h3>It’s about the rules not the technology</h3><p>You can use a hammer to build a house or kill a man. Likewise digital technology can bring us a better world or a worse one. What determines that is not technology itself but how we use it, and, especially, the social and economic rules we create for it.</p></div>
+<div><h3>We need to pay for the first copy, and we can open-compatibly</h3><p>Just as we all pay taxes for things like national defence or parks, so we can use the same mechanisms to fund the creation of information. Innovators and creators can obtain “remuneration rights” rather than the patent and copyright monopolies they get today.</p></div>
+<div><h3>Choose open not closed</h3><p>From openness comes freedom, equality, innovation, and even a different, better culture built on sharing, collaboration and generosity. From closed comes monopoly and exclusion, exploitation and inequality.</p></div>
+</div><p class="or-more"><a href="/vision">Read the vision in full »</a></p></div></section><section class="or-band or-band--field" id="join"><div class="or-wrap">
+<p class="or-commit">Our commitment is an open world. A world where every single person has freedom to access, use, build on and share any piece of information without charge or permission, and, where innovators and creators are recognized and rewarded more than ever before.</p>
+<p class="or-commit-go">Let’s make it happen.</p><form method="post" action="https://mailer.lifeitself.org/newsletter/v1" class="or-signup"><label for="or-email-h" class="sr-only">Email address</label><input id="or-email-h" name="email" type="email" autocomplete="email" required placeholder="Enter your email"><input type="hidden" name="target" value="open-revolution"><input type="hidden" name="redirect" value="https://openrevolution.net/thanks"><button type="submit">Subscribe</button><p>Send me the Open Revolution newsletter. Unsubscribe at any time. <a href="https://lifeitself.org/privacy-policy">Privacy policy</a></p></form>
+<p class="or-more"><a href="/notes/open-world-manifesto">The open world manifesto »</a></p></div></section><section class="or-band"><div class="or-wrap">
+<h2 class="or-h2">Information monopolies are harming every single one of us</h2>
+<div class="or-cols">
+<div class="or-col"><h3>Monopolising your attention</h3><p>Google and Facebook are monopolies built on closed, proprietary information: their algorithms, their software and their databases. They make their money and preserve their power by selling your attention to the highest bidder.</p></div>
+<div class="or-col"><h3>Closed medicines</h3><p>If you care about affordable healthcare you should care about openness. Drugs are so expensive because of the patent monopoly on the information inside them.</p></div>
+<div class="or-col"><h3>AI, robots and the future of work</h3><p>Will AI be democratically owned and controlled or monopolised and controlled by the few? This is not about robots but about information, and the way information is owned. If we were to open up that information, make it available to everyone, we could democratize the robot revolution.</p></div>
+</div></div></section><section class="or-band">
   <div class="or-wrap">
     <h2 class="or-h2">Three ways in</h2>
     <div class="or-rows">
@@ -69,30 +58,7 @@ layout: plain
       </a>
     </div>
   </div>
-</section>
-
-<section class="or-band" id="testimonials">
-  <div class="or-wrap">
-    <h2 class="or-h2">What People are Saying</h2>
-    <div class="or-cols">
-      <blockquote class="or-quote">
-        <p>The richest, most powerful people in the world have bet everything on the control of information in all its guises; Pollock's fast-moving, accessible book explains why seizing the means of attention and information is the only path to human freedom and flourishing.</p>
-        <footer><img src="/img/cory-doctorow.jpg" alt=""><div><div class="or-who">Cory Doctorow</div><div class="or-role">Journalist and Activist</div></div></footer>
-      </blockquote>
-      <blockquote class="or-quote">
-        <p>This book's practical insights are invaluable in guiding our "Open by Default" philosophy … beyond artificial scarcity and zero-sum games</p>
-        <footer><img src="/img/audrey-tang.jpg" alt=""><div><div class="or-who">Audrey Tang</div><div class="or-role">Taiwan’s Digital Minister</div></div></footer>
-      </blockquote>
-      <blockquote class="or-quote">
-        <p>The Internet and our digital future are under threat and this timely and accessible book shows why and what we can do about it. Essential reading for anyone interested in creating a fair, free and innovative future for the Internet age</p>
-        <footer><img src="/img/mark-surman.jpg" alt=""><div><div class="or-who">Mark Surman</div><div class="or-role">Executive Director of the Mozilla Foundation</div></div></footer>
-      </blockquote>
-    </div>
-    <p class="or-more"><a href="/book#testimonials">More on the book »</a></p>
-  </div>
-</section>
-
-<section class="or-band">
+</section><section class="or-band">
   <div class="or-wrap or-two">
     <div>
       <h2>Watch a Short Video</h2>
@@ -109,9 +75,7 @@ layout: plain
       <p class="or-more"><a href="/library">Browse the library »</a></p>
     </div>
   </div>
-</section>
-
-<section class="or-band">
+</section><section class="or-band">
   <div class="or-wrap">
     <div class="or-person">
       <img src="/img/rufus.jpg" alt="Rufus Pollock">
