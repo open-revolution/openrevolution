@@ -544,7 +544,7 @@ a.or-row:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; 
 } }
 #mdxpage > hr + p:has(> a[href="/book"]) { gap: 0 1.5rem; }
 #mdxpage > hr + p:has(> a[href="/book"]) > a { grid-row: 1; }
-@media (max-width: 640px) { #mdxpage > hr + p > a[href="/book"] { grid-row: 2; padding-top: 1.25rem; } }
+@media (max-width: 640px) { #mdxpage > hr + p:has(> a[href="/book"]) > a[href="/book"] { grid-row: 2; grid-column: 1 / -1; padding-top: 1.25rem; text-align: center; } }
 
 /* ---------- Posts and the news list ---------- */
 /* A post: date and author as one quiet line above the title, the way chapters carry their label */
