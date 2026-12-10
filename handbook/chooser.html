@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which funding model? A chooser | Open Revolution</title>
+<meta name="description" content="Four or five questions about your digital good, and the funding model that fits.">
+<style>
+  :root { --ink: #111827; --text: #374151; --muted: #6b7280; --line: #d1d5db; --accent: #fde047; --accent-dark: #a16207; --paper: #ffffff; --soft: #f9fafb; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--text); background: var(--paper); line-height: 1.55; font-size: 17px; }
+  main { max-width: 42rem; margin: 0 auto; padding: 1rem; }
+  .trail { display: flex; flex-wrap: wrap; gap: 0.4rem; min-height: 2rem; margin: 0 0 0.75rem; padding: 0; list-style: none; font-size: 0.85rem; }
+  .trail button { font: inherit; color: var(--muted); background: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 0.15rem 0.7rem; cursor: pointer; }
+  .trail button:hover { color: var(--ink); border-color: var(--ink); }
+  .step { color: var(--muted); font-size: 0.85rem; margin: 0; }
+  h1 { color: var(--ink); font-size: 1.45rem; line-height: 1.25; font-weight: 800; margin: 0.15rem 0 0.4rem; }
+  .hint { margin: 0 0 1rem; color: var(--muted); }
+  .options { display: grid; gap: 0.6rem; margin: 0; padding: 0; list-style: none; }
+  .options button { display: block; width: 100%; text-align: left; font: inherit; color: var(--ink); background: var(--paper); border: 1.5px solid var(--ink); border-radius: 0.4rem; padding: 0.7rem 0.9rem; cursor: pointer; }
+  .options button:hover, .options button:focus-visible { background: var(--accent); outline: none; }
+  .options strong { display: block; font-weight: 700; }
+  .options span { color: var(--text); font-size: 0.92rem; }
+  .result { border: 1.5px solid var(--ink); border-radius: 0.4rem; padding: 1rem; }
+  .result .tag { display: inline-block; background: var(--accent); color: var(--ink); font-weight: 600; font-size: 0.8rem; border-radius: 0.25rem; padding: 0.1rem 0.5rem; }
+  .result h1 a { color: var(--ink); }
+  .result p { margin: 0.6rem 0; }
+  .result img { display: block; width: 100%; height: auto; margin: 0.75rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 0.5rem 0; }
+  .result .note { border-left: 3px solid var(--accent); padding-left: 0.75rem; }
+  .result ul { margin: 0.6rem 0 0; padding-left: 1.2rem; }
+  a { color: var(--ink); font-weight: 500; }
+  .again { margin-top: 1rem; font: inherit; font-weight: 600; background: var(--accent); color: var(--ink); border: 0; border-radius: 0.4rem; padding: 0.6rem 1.2rem; cursor: pointer; }
+  noscript p { border: 1.5px solid var(--ink); border-radius: 0.4rem; padding: 1rem; }
+</style>
+</head>
+<body>
+<main>
+  <ol class="trail" id="trail" aria-label="Your answers so far"></ol>
+  <div id="stage" aria-live="polite"></div>
+  <noscript><p>This chooser needs scripts. The same questions are set out as three decision trees on <a href="/funding/choosing" target="_top">how to choose a funding model</a>.</p></noscript>
+</main>
+<script>
+// The questions follow the three decision trees on /funding/choosing. Change them there first, then here.
+const KINDS = {
+  software: { label: "Software", sub: "a program, a library, a platform", area: "software", areaName: "software and platforms" },
+  data: { label: "Data", sub: "a database, a dataset, a registry", area: "data", areaName: "data" },
+  content: { label: "Content", sub: "writing, music, film, news", area: "content", areaName: "content" },
+  research: { label: "Research", sub: "papers, findings, scholarship", area: "academic-papers", areaName: "academic papers" },
+  medicine: { label: "A medicine or invention", sub: "the knowledge of how to make something", area: "medicines", areaName: "medicines" },
+};
+
+const MODELS = {
+  "monopoly-rights": { name: "Monopoly rights", line: "Users pay you for access. Fees pay for the first copy, and access is closed." },
+  "remuneration-rights": { name: "Remuneration rights", line: "A fund pays makers in proportion to use or impact, and the good stays open." },
+  "grants": { name: "Grants", line: "A funder pays up front for the work, and the result is open." },
+  "prizes": { name: "Prizes", line: "A funder names the result it wants and pays whoever delivers it." },
+  "complementary-goods": { name: "Complementary goods and services", line: "Give the good away and earn from something sold alongside it." },
+  "mandating": { name: "Mandating and regulation", line: "A rule requires those who hold the good to share it. Nobody is paid." },
+  "commons-based-peer-production": { name: "Commons-based peer production", line: "People do the work unpaid, for ethics, reputation or enjoyment." },
+};
+
+// Each question: id, title, hint, options [{ label, sub, next }], where next is a question id or "=model-slug" or "=none".
+const QUESTIONS = {
+  kind: {
+    title: "What are you trying to fund?",
+    hint: "One good, in the world as it is. The questions are the same for each kind; the examples and warnings differ.",
+    options: Object.entries(KINDS).map(([k, v]) => ({ label: v.label, sub: v.sub, set: { kind: k }, next: "access" })),
+  },
+  access: {
+    title: "Is it acceptable to charge users for access, knowing some will go without?",
+    hint: "You cannot have a fully open good and user fees of any kind.",
+    options: [
+      { label: "No: it must be open", sub: "Free for anyone to use and build on.", next: "money" },
+      { label: "For some users or uses, not others", sub: "For example free for non-commercial use, a fee for commercial use.", set: { mix: true }, next: "money" },
+      { label: "Yes, and I can keep non-payers out", sub: "Making money comes first, or access matters little here.", next: "=monopoly-rights" },
+    ],
+  },
+  money: {
+    title: "Where can the money for the first copy come from?",
+    hint: "If not from the users directly.",
+    options: [
+      { label: "A funder", sub: "Government, philanthropy, or a club of users such as a sector association.", next: "shape" },
+      { label: "Buyers of something else", sub: "You have a service or product that sells better when the good is free.", next: "=complementary-goods" },
+      { label: "None is needed", sub: "The good already exists in others’ hands, and an authority can require that it is shared.", next: "=mandating" },
+      { label: "Nobody yet", sub: "No funder and nothing to sell alongside.", next: "unpaid" },
+    ],
+  },
+  shape: {
+    title: "Is the funder paying for one defined result, or a continuing stream of works?",
+    hint: "One database built once, or many works by many makers over the years.",
+    options: [
+      { label: "One defined result", sub: "You can describe it before the work is done.", next: "who" },
+      { label: "A continuing stream", sub: "Many works, many makers.", next: "measure" },
+    ],
+  },
+  who: {
+    title: "Does the funder know who is best placed to deliver it?",
+    options: [
+      { label: "Yes", sub: "Commission it: a fixed fee for the output.", next: "=grants" },
+      { label: "No", sub: "Let whoever can do it come forward.", next: "=prizes" },
+    ],
+  },
+  measure: {
+    title: "Is there a measure of use or impact that people would accept as fair?",
+    hint: "Downloads, plays, citations, lives saved.",
+    options: [
+      { label: "Yes", sub: "Fix the size of the fund and let use or impact divide it.", next: "=remuneration-rights" },
+      { label: "No", sub: "Then someone has to pick who gets the money.", next: "=grants" },
+    ],
+  },
+  unpaid: {
+    title: "Will enough people do the work unpaid, and keep doing it?",
+    hint: "By and large quality costs money, usually in the form of paying professional suppliers and staff.",
+    options: [
+      { label: "Yes", sub: "The work is small or attractive enough for volunteers.", next: "=commons-based-peer-production" },
+      { label: "No", sub: "", next: "=none" },
+    ],
+  },
+};
+
+// What to say for a model, by kind of good. "*" is the default.
+const NOTES = {
+  "monopoly-rights": { "*": "This is what dominates most private sector production of digital goods. It works only as far as you can keep non-payers out; if you cannot, treat the good as open and start again." },
+  "remuneration-rights": {
+    "*": "Rare today: it needs a funder committed to a standing fund, and for a whole area that usually means the state changing the rules. Until a fund exists, the nearest thing you can use now is grants.",
+    medicine: "Innovators are paid from a fund by health impact, and competing manufacturers sell close to cost. Rare today: the fund has to exist first, which is a matter for states. Until then, grants and prizes.",
+    content: "A small levy or tax, shared out among creators by use. Rare today: a single project cannot set this up alone.",
+  },
+  "grants": {
+    "*": "Grants here include commissioning: a fixed fee for a named piece of work. The funder has to pick who gets the money, and the funding lasts only as long as the funder’s priorities and budget.",
+    research: "Almost all university research is grant-based, and grants account for the majority of funding for basic research.",
+  },
+  "prizes": { "*": "An end prize if makers can fund the work themselves until they win; milestone prizes, or grants to several teams, if they cannot. Make openness a condition of the prize." },
+  "complementary-goods": {
+    "*": "Direct: services, hosting, support. Indirect: advertising. Check that the complement earns enough to pay for the good itself.",
+    software: "The classic open source model: sell services, hosting or add-ons. It often does not work very well: the complementary goods don’t generate enough money for the investment needed in the core product.",
+  },
+  "mandating": { "*": "This works where the good exists or arises from what its holders already do. It does little to bring forth costly new work." },
+  "commons-based-peer-production": { "*": "It works for small goods and is hard to keep up at quality. Many such projects accept donations to cover the running costs." },
+};
+
+const state = { answers: [], kind: null, mix: false };
+const stage = document.getElementById("stage");
+const trail = document.getElementById("trail");
+const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function show(id) {
+  renderTrail();
+  if (id.startsWith("=")) return showResult(id.slice(1));
+  const q = QUESTIONS[id];
+  stage.innerHTML =
+    `<p class="step">Question ${state.answers.length + 1}</p><h1>${esc(q.title)}</h1>` +
+    (q.hint ? `<p class="hint">${esc(q.hint)}</p>` : "") +
+    `<ul class="options">` +
+    q.options.map((o, i) => `<li><button type="button" data-i="${i}"><strong>${esc(o.label)}</strong>${o.sub ? `<span>${esc(o.sub)}</span>` : ""}</button></li>`).join("") +
+    `</ul>`;
+  stage.querySelectorAll("button").forEach((b) =>
+    b.addEventListener("click", () => {
+      const o = q.options[+b.dataset.i];
+      state.answers.push({ id, label: o.label, set: o.set || {}, next: o.next });
+      Object.assign(state, o.set || {});
+      show(o.next);
+    })
+  );
+  stage.querySelector("h1").setAttribute("tabindex", "-1");
+}
+
+function renderTrail() {
+  trail.innerHTML = state.answers.map((a, i) => `<li><button type="button" data-i="${i}" title="Change this answer">${esc(a.label)}</button></li>`).join("");
+  trail.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => rewind(+b.dataset.i)));
+}
+
+function rewind(i) {
+  const id = state.answers[i].id;
+  state.answers = state.answers.slice(0, i);
+  state.kind = null; state.mix = false;
+  state.answers.forEach((a) => Object.assign(state, a.set));
+  show(id);
+}
+
+function showResult(slug) {
+  const kind = KINDS[state.kind];
+  let html;
+  if (slug === "none") {
+    html = `<div class="result"><span class="tag">No model fits yet</span><h1>Free provision will not work</h1>
+      <p>With no funder, nothing to sell alongside and not enough volunteers, the first copy does not get paid for. Go back and find a funder, or charge.</p>`;
+  } else {
+    const m = MODELS[slug];
+    const note = (NOTES[slug] || {})[state.kind] || (NOTES[slug] || {})["*"] || "";
+    html = `<div class="result"><span class="tag">Start from</span>
+      <h1><a href="/funding/models/${slug}" target="_top">${esc(m.name)}</a></h1>
+      <p>${esc(m.line)}</p>
+      <img src="/assets/funding/models/${slug}.svg" alt="${esc(m.name)}: who pays whom for what" onerror="this.remove()">
+      <p class="note">${esc(note)}</p>` +
+      (state.mix && slug !== "monopoly-rights" ? `<p><strong>Plus fees from the users who pay.</strong> Free for some and charged for others is a mix: this model for the open part, monopoly rights for the rest. It gives up full openness.</p>` : "");
+  }
+  html += `<ul>` +
+    (slug !== "none" ? `<li><a href="/funding/models/${slug}" target="_top">${esc(MODELS[slug].name)}</a>: how it works, where it fails, examples</li>` : "") +
+    `<li><a href="/funding/choosing#mixing-models" target="_top">Mixing models</a>, and the <a href="/funding/choosing#how-to-choose" target="_top">same questions as trees</a></li>` +
+    `<li>If the rules could change: <a href="/funding/areas/${kind.area}" target="_top">how ${esc(kind.areaName)} as a whole could be funded and open</a></li>` +
+    `</ul><button type="button" class="again">Start again</button></div>`;
+  stage.innerHTML = html;
+  stage.querySelector(".again").addEventListener("click", () => rewind(0));
+}
+
+show("kind");
+</script>
+</body>
+</html>
