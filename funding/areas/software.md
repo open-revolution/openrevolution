@@ -91,7 +91,7 @@ The solution to platform monopolies is to make the platform open: accessible to 
 
 (The order book is the marketplace itself: who is offering and who is seeking what. See [Platformnomics](/platformnomics).)
 
-It is worth emphasizing that competition between proprietary, closed, platforms is not sufficient. Openness is essential.
+It is worth emphasizing that competition between proprietary, closed, platforms is not sufficient. Openness is essential. For one platform worked through, see [Fixing Facebook](/fixing-facebook).
 
 It costs money to create the software, protocols and (non-personal) data that power a platform. Without the monopoly why would investors invest? One option would be farsighted funding by the state -- as with the Internet. However, this is problematic: how can the state know exactly which entrepreneurs should be backed with what ideas? Remuneration rights answer this for platforms as for any other software: the fund pays for the software and protocols according to use.
 
@@ -118,6 +118,7 @@ Government cannot buy software like it buys office furniture or procures the bui
 ## Read more
 
 * [Platformnomics](/platformnomics) and the [Kronos Effect](/kronos-effect).
+* [Fixing Facebook](/fixing-facebook): how one platform, the social network, could be made open and paid for.
 * [The Internet](/book/the-internet), from the book, and the section on information infrastructure in [Remuneration Rights](/remuneration-rights).
 * Notes: [open source does not work (mostly)](/notes/open-source-does-not-work), [government funding of open](/notes/gov-funding-of-open), [a cloud future](/notes/a-cloud-future).
 * Rufus Pollock, [Why Open Source Software Matters for Government and Civic Tech -- and How to Support It](https://rufuspollock.com/2016/07/13/why-open-source-software-matters-for-government-and-civic-tech-and-how-to-support-it/) (2016).
