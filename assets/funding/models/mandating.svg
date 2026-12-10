@@ -2,8 +2,8 @@
 <title id="t">Mandating and regulation: who pays whom for what</title>
 <desc id="d">No one is paid. A regulator, a funder or a powerful buyer makes sharing a condition: of the law, of receiving funds or of trading. Those who hold the information bear the cost of sharing it.</desc>
 <style>
-  :root { --ink:#1f2933; --muted:#5f6b7a; --paper:#ffffff; --money:#b4541a; --good:#1d6fa5; --open:#e6f3ea; --openline:#2f7d4f; --closed:#eceef1; --fund:#fbf1e6; }
-  text { font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill:var(--ink); }
+  :root { --ink:#1a1814; --muted:#6d675a; --paper:#fffdf7; --money:#b3311f; --good:#1a1814; --open:#f8d858; --openline:#1a1814; --closed:#e9e4d4; --fund:#fffdf7; }
+  text { font-family:Jost, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill:var(--ink); }
   .bg { fill:var(--paper); }
   .actor { fill:var(--paper); stroke:var(--ink); stroke-width:1.5; }
   .faint { stroke-dasharray:4 4; stroke:var(--muted); }
@@ -16,7 +16,7 @@
   .fold.closed { stroke:var(--ink); }
   .label { font-size:17px; font-weight:600; }
   .sub { font-size:14.5px; fill:var(--muted); }
-  .band { font-size:12.5px; font-weight:600; letter-spacing:.08em; fill:var(--muted); }
+  .band { font-size:12.5px; font-weight:600; letter-spacing:.03em; fill:var(--muted); }
   .edge { fill:none; stroke-width:2.25; }
   .edge.money { stroke:var(--money); }
   .edge.good { stroke:var(--good); stroke-dasharray:7 5; }

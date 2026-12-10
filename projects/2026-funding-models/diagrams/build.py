@@ -14,17 +14,18 @@ import glob, json, os, sys
 from xml.sax.saxutils import escape
 
 PALETTE = {
-    "ink": "#1f2933",      # outlines and text
-    "muted": "#5f6b7a",    # secondary text, rules
-    "paper": "#ffffff",    # box fill
-    "money": "#b4541a",    # money arrows
-    "good": "#1d6fa5",     # the good and its arrows
-    "open": "#e6f3ea",     # fill of an open good
-    "openline": "#2f7d4f",
-    "closed": "#eceef1",   # fill of a closed good
-    "fund": "#fbf1e6",     # fill of a fund / pot of money
+    # The site's palette (custom.css --or-*): ink on paper, the cover yellow for the open good, red for money.
+    "ink": "#1a1814",      # outlines and text
+    "muted": "#6d675a",    # secondary text, rules
+    "paper": "#fffdf7",    # box fill
+    "money": "#b3311f",    # money arrows
+    "good": "#1a1814",     # the good and its arrows (dashed)
+    "open": "#f8d858",     # fill of an open good
+    "openline": "#1a1814",
+    "closed": "#e9e4d4",   # fill of a closed good
+    "fund": "#fffdf7",     # fill of a fund / pot of money
 }
-FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+FONT = "Jost, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 W = 480
 LH = 20  # line height
 
@@ -150,7 +151,7 @@ def build(spec):
   .fold.closed {{ stroke:var(--ink); }}
   .label {{ font-size:17px; font-weight:600; }}
   .sub {{ font-size:14.5px; fill:var(--muted); }}
-  .band {{ font-size:12.5px; font-weight:600; letter-spacing:.08em; fill:var(--muted); }}
+  .band {{ font-size:12.5px; font-weight:600; letter-spacing:.03em; fill:var(--muted); }}
   .edge {{ fill:none; stroke-width:2.25; }}
   .edge.money {{ stroke:var(--money); }}
   .edge.good {{ stroke:var(--good); stroke-dasharray:7 5; }}

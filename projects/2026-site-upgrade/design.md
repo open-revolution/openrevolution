@@ -106,6 +106,8 @@ All agreed with Rufus in session, then shipped to `main`.
 - **Chapters**: numeral hangs in the left margin on wide screens; the rule under the label fills in proportion to the chapter number (`--or-ch`); the first line is in small capitals; the byline is hidden because the label names the author; previous, contents and next sit in a three-part line at the end. Footnotes become margin notes at 1240px and wider through CSS anchor positioning (`anchor-name` on each reference, keyed on footnote ids 1 to 80); elsewhere, and in browsers without anchor positioning, they stay at the foot. Two notes whose references are within a few lines of each other can overlap in the margin; none do today.
 - **Posts and the news list**: a post carries date and author as one line above the title; the list is a dated index with the date to the left of the title.
 - **Book cover**: the poster cover (option C: Anton capitals on a yellow block, dandelion growing up into it) replaced the 2018 cover on the book page, press page, PDF and ePub on 2026-12-10. Options A and B are archived in `cover/`. Rufus decided the poster typeface stays on the cover only, not on the site (mock-ups in `poster-type/`).
+- **Funding diagrams** are rebuilt in the site palette (ink, paper, yellow for the open good, red for money): `PALETTE` in `projects/2026-funding-models/diagrams/build.py`.
+- **Working notes** carry an open ring and the words "Working note" above the title, keyed in CSS on the page address (`/notes/`).
 - Baskervville is loaded at 400 to 700 so bold in display type is a real bold.
 
 ## Open after this build

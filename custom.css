@@ -583,3 +583,6 @@ a.or-row:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; 
   .or-only-narrow { display: none; }
   #mdxpage .or-wide { width: min(94vw, 72rem); margin-left: 50%; transform: translateX(-50%); }
 }
+
+/* Working notes: an open ring and a label above the title. Notes and news share a template, so this keys on the page address. The manifesto and the open world essay are finished pieces and are left out. */
+html:has(link[rel="canonical"][href*="/notes/"]:not([href$="/notes/open-world-manifesto"]):not([href$="/notes/open-world"])) .page-header::before { content: "Working note"; display: block; order: -3; margin: 0 0 0.8rem; padding-left: 1.25em; font: 500 0.875rem/1.4 var(--or-label); color: var(--or-muted); background: radial-gradient(circle, transparent 0 0.2em, currentColor 0.21em 0.3em, transparent 0.31em) left center / 0.75em 0.75em no-repeat; }
