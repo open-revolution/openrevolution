@@ -6,7 +6,7 @@ created: '2026-12-10'
 
 # Book footnotes — inventory and plan
 
-Task: Beads `openrev-ly4.24`. Status: inventory done; waiting for Rufus's OK on the plan below before changing anything in the book.
+Task: Beads `openrev-ly4.24`. Status: plan agreed (10 Dec 2026); draft notes transferred; research under way.
 
 ## What exists
 
@@ -37,9 +37,24 @@ None. The text of `book/` here and `v2/open-revolution.md` is word-for-word the 
 4. **PDF: side notes** (the Tufte template already does these well). **ePub: notes at the end of each chapter**, linked both ways.
 5. Research notes added now are marked where the source is from after 2018 ("Update:"), and the log of claims and sources is kept in this folder.
 
+## Decisions (Rufus, 10 Dec 2026)
+
+- Footnotes are kept in `v2/open-revolution.md`; the web chapters are generated from it (`make web`, `v2/make-web.py`).
+- The text of the book is not corrected. Rounded figures are fine as they are. Any suggested change to the text goes on a list for Rufus to review; discrepancies found in research are recorded in the claims log and, where useful, explained in a footnote.
+- Footnotes are not only for sources: commentary is welcome, and so are substantial excerpts from the source.
+- PDF: built with the Life Itself report pipeline (`life-itself/pdf-report-publishing`, Typst, Essay style), not LaTeX. `v2/build-pdf.sh`.
+- A library of the source texts (a private repo, fed from Zotero) is wanted as its own piece of work.
+
+## Bibliography
+
+Rufus's Zotero has a collection "open revolution" (58 items: Sulston and Ferry, Williams, Green, Waterston, Handke, Hollis, Angell, Naughton, Zittrain and others) plus sub-collections (monopoly, pharma, fries-and-ketchup, inequality) and the iMed collections on access to medicines. The bibliographic details are on this machine; the attached files are not (Zotero's storage folder here does not hold them), so quotes from books such as *The Common Thread* could only be checked where the text is online.
+
 ## Build
 
-This machine has pandoc but no LaTeX or Ghostscript, so the PDF cannot be rebuilt yet. Proposed: install `tectonic` with Homebrew (no admin password, one command to remove) and adjust the Makefile if needed.
+- ePub: `make epub` (pandoc). Notes sit at the end of each chapter, linked both ways. Passes epubcheck.
+- PDF: `make pdf` (Typst). A4, notes at the foot of the page.
+- Web: `make web SITE=<site repo>`.
+- The ePub template `v2/epub/pandoc-epub-template.html` is not committed in the book repo (it is one of Rufus's untracked files), so the ePub build only works on this machine until it is.
 
 ## Claims log
 
