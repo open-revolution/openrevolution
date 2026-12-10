@@ -8,7 +8,7 @@ authors: [rufus-pollock]
 
 **You could have an Open music system in the Netherlands and pay artists *more* than they receive now, for less than the cost of a bus ride each month.**
 
-*Music is the worked example here because it is the one the book works through. The same applies equally to other media.*
+*Music is the worked example here because it is the one the book works through. The same applies equally to other media. The figures are the book's, from 2015-18; revenues have grown since, which changes the sums but not the argument.*
 
 ## How content is funded today
 

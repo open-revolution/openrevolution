@@ -13,7 +13,7 @@ This page shows all of those ways on one diagram, and then helps you choose betw
 Another way of thinking about this is via decisions. Deciding on what you do or don’t want with respect to a certain feature will inevitably lead you towards certain models over others. To illustrate, here’s the decision tree we put together in 2023 around financing and payment.
 
 <figure class="or-diagram" id="diagram-tree-of-models" style="margin: 1.5rem 0">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 673" width="100%" role="img" aria-label="The tree of funding models" font-size="15" style="font-family: inherit; max-width: 480px; height: auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 673" width="100%" role="img" aria-label="The tree of funding models" font-size="15" style="font-family: inherit; max-width: 480px; min-width: 0; height: auto">
 <defs><marker id="arrow-tree-of-models" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <text x="14" y="35" fill="var(--or-ink, #1c1b19)" font-weight="700">Paid or free provision: are suppliers paid money?</text>
 <text x="38" y="62" fill="var(--or-muted, #77736a)" font-size="14" font-style="italic">Paid</text>
@@ -77,7 +77,7 @@ We tried listing the models by their features, as a taxonomy, and decided that i
 ### Tree 1: start here
 
 <figure class="or-diagram" id="diagram-choose-start" style="margin: 1.5rem 0">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 542" width="100%" role="img" aria-label="Decision tree 1: start here" font-size="15" style="font-family: inherit; max-width: 480px; height: auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 542" width="100%" role="img" aria-label="Decision tree 1: start here" font-size="15" style="font-family: inherit; max-width: 480px; min-width: 0; height: auto">
 <defs><marker id="arrow-choose-start" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <text x="14" y="35" fill="var(--or-ink, #1c1b19)" font-weight="700">Is it acceptable to charge users for access,</text>
 <text x="14" y="55" fill="var(--or-ink, #1c1b19)" font-weight="700">knowing some will go without?</text>
@@ -121,7 +121,7 @@ We tried listing the models by their features, as a taxonomy, and decided that i
 ### Tree 2: a funder pays. Grants, prizes or remuneration rights?
 
 <figure class="or-diagram" id="diagram-choose-funder" style="margin: 1.5rem 0">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 592" width="100%" role="img" aria-label="Decision tree 2: a funder pays. Grants, prizes or remuneration rights?" font-size="15" style="font-family: inherit; max-width: 480px; height: auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 592" width="100%" role="img" aria-label="Decision tree 2: a funder pays. Grants, prizes or remuneration rights?" font-size="15" style="font-family: inherit; max-width: 480px; min-width: 0; height: auto">
 <defs><marker id="arrow-choose-funder" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <text x="14" y="35" fill="var(--or-ink, #1c1b19)" font-weight="700">Are you funding one defined result, or a</text>
 <text x="14" y="55" fill="var(--or-ink, #1c1b19)" font-weight="700">continuing stream of many works by many makers?</text>
@@ -169,7 +169,7 @@ A funder's money can be **conditional or unconditional**.
 ### Tree 3: no funder. Can the good be supplied free?
 
 <figure class="or-diagram" id="diagram-choose-free" style="margin: 1.5rem 0">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 392" width="100%" role="img" aria-label="Decision tree 3: no funder. Can the good be supplied free?" font-size="15" style="font-family: inherit; max-width: 480px; height: auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 392" width="100%" role="img" aria-label="Decision tree 3: no funder. Can the good be supplied free?" font-size="15" style="font-family: inherit; max-width: 480px; min-width: 0; height: auto">
 <defs><marker id="arrow-choose-free" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <text x="14" y="35" fill="var(--or-ink, #1c1b19)" font-weight="700">Do suppliers have something to sell that sells</text>
 <text x="14" y="55" fill="var(--or-ink, #1c1b19)" font-weight="700">better when the good is free?</text>

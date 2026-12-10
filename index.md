@@ -32,29 +32,29 @@ layout: plain
   <div class="or-wrap">
     <h2 class="or-h2">Three ways in</h2>
     <div class="or-rows">
+      <a href="/handbook" class="or-row">
+        <p class="or-label">Fund one good</p>
+        <div>
+          <h3>How to fund your information good</h3>
+          <p>A short handbook for entrepreneurs and officials with one piece of software, one database or some content to pay for, in the world as it is. One flowchart, seven models.</p>
+        </div>
+        <p class="or-go">Open the handbook »</p>
+      </a>
+      <a href="/open-world" class="or-row">
+        <p class="or-label">Change the rules</p>
+        <div>
+          <h3>Funding an open world</h3>
+          <p>How whole areas, from medicines to music, could be paid for and be open to everyone. The argument of the book, area by area, for those who set the rules of the game.</p>
+        </div>
+        <p class="or-go">See how »</p>
+      </a>
       <a href="/diginomics" class="or-row">
         <p class="or-label">Understand it</p>
         <div>
           <h3>Diginomics 101</h3>
-          <p>Become expert on the digital economy in seven short lessons. Atoms and bits, costless copying, the magical apple tree, and the core tension between access and innovation.</p>
+          <p>The background. Become expert on the digital economy in seven short lessons: atoms and bits, costless copying, the magical apple tree, and the core tension between access and innovation.</p>
         </div>
         <p class="or-go">Start lesson 1 »</p>
-      </a>
-      <a href="/funding" class="or-row">
-        <p class="or-label">Fund it</p>
-        <div>
-          <h3>Funding the Commons</h3>
-          <p>How do we pay for the first copy and have open access? Building blocks and models for sustainably funding public interest software, data, content and medicines.</p>
-        </div>
-        <p class="or-go">Read the guide »</p>
-      </a>
-      <a href="/book" class="or-row">
-        <p class="or-label">Read the book</p>
-        <div>
-          <h3>The Open Revolution</h3>
-          <p>The full argument, with the stories: the internet, music, the human genome and medicines. In keeping with the philosophy of the book, it is free to read online and to download.</p>
-        </div>
-        <p class="or-go">Read it free »</p>
       </a>
     </div>
   </div>

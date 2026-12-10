@@ -16,7 +16,7 @@ There are two things to pay for, and they are paid for differently.
 
 **The publishing: [monopoly rights](/funding/models/monopoly-rights).** Scholars hand their papers, and their copyrights, to journals; libraries pay the publishers subscriptions so that their scholars can read them. Consider an academic publisher such as Elsevier, the custodian of thousands of new pages of information every year, most of it generated in publicly-funded institutions, which it keeps rigorously closed, behind paywalls thousands of pounds high. Cleverly, Elsevier has inserted itself as an intermediary -- a platform -- between academic authors and academic readers, controlling many journals which are mini-monopolies in their fields. Meanwhile, they depend for their content and much of the editorial work on the same scholars, who offer their publicly-funded labour (and their copyrights) for free. Elsevier told the *Guardian* in 2017 that it published 420,000 articles a year, and that "800,000 scientists donate their time to help them with editing and peer-review".
 
-Since these passages were written, open access journals that charge authors a fee per article, and "read and publish" deals between libraries and publishers, have grown. They open the papers but leave the journals, and their pricing power, in place.
+Since 2018, open access journals that charge authors a fee per article, and "read and publish" deals between libraries and publishers, have grown. They open the papers but leave the journals, and their pricing power, in place.
 
 Scholarly publishing serves two goals:
 
@@ -27,7 +27,7 @@ These goals are distinct and they need not be pursued together -- in fact, it is
 
 ## What goes wrong
 
-**Monopoly pricing.** Increasingly, publishers like Elsevier are exploiting the very academic community they should serve, using monopoly power to hike prices year after year. And since academics have little choice, because they are obliged to publish in "reputable journals", they are held to ransom as surely as the libraries that are obliged to subscribe to the journals. The annual library subscription to a single online journal can run to tens of thousands of pounds. Studies of journal pricing find commercial publishers charging around three times what non-profit ones do (Dewatripont et al. 2007), a difference that widened particularly in the 1980s and 90s (Bergstrom and Bergstrom 2004).
+**Monopoly pricing.** Increasingly, publishers like Elsevier are exploiting the very academic community they should serve, using monopoly power to hike prices year after year. And since academics have little choice, because they are obliged to publish in "reputable journals", they are held to ransom as surely as the libraries that are obliged to subscribe to the journals. The annual library subscription to a single online journal can run to tens of thousands of pounds. Studies of journal pricing find commercial publishers charging around three times what non-profit ones do (Dewatripont et al. 2007).
 
 **Lock-in.** The lock-in and platform power that are the cause of these ill-effects themselves arise largely from the second activity: the selection and filtering function. Put crudely: everyone has to buy Nature because it is a top journal, it is a top journal because everyone wants to publish in it and everyone wants to publish in it because everyone reads it etc. This is the reinforcing cycle of journal lock-in which creates pricing power and stands in the way of change.
 
@@ -77,7 +77,7 @@ All payments should be public and openly shared in the community. Transparency i
 | [Grants](/funding/models/grants) | Pay for the research itself, and for effort rather than results. |
 | [Monopoly rights](/funding/models/monopoly-rights) | Today's journals: copyright assigned to publishers, subscriptions paid by libraries. |
 | [Commons-based peer production](/funding/models/commons-based-peer-production) | Writing, editing and peer review are already donated by scholars, unpaid by the journals. |
-| [Mandating](/funding/models/mandating) | Funders can require it: mandate that all work funded via public monies is made open, that is, all research papers should be in open access publications and all associated materials should be open and made available (from a [2007 response to an EU consultation](/notes/escience-recommendations-20170801)). |
+| [Mandating](/funding/models/mandating) | Funders can require it: mandate that all work funded via public monies is made open, that is, all research papers should be in open access publications and all associated materials should be open and made available (from a [2007 response to an EU consultation](/notes/escience-recommendations-20170801)). Many funders now do: Plan S in Europe (2021), UKRI (2022) and the 2022 US federal policy. |
 | [Remuneration rights](/funding/models/remuneration-rights) | The proposal above: the funding pool pays platforms and filtering services by papers hosted and by use. |
 
 [Prizes](/funding/models/prizes) and [complementary goods](/funding/models/complementary-goods) play little part here.

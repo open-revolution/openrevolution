@@ -18,7 +18,7 @@ Today, innovators are awarded a monopoly right on their inventions, a patent, wh
 
 Medicine is made up of two parts: information and manufacture. The information part of medicine is intangible, produced through R&D, and extremely expensive. The manufactured part of medicine is physical, produced in factories and relatively cheap to make. Patents create a single payment for these two elements of medicine: both R&D and the manufactured pill are paid for by the consumer, be they a government, an insurer or an individual patient. Thus, when we buy a pill for \$100 we may be paying 1% (\$1) for manufacture and 99% (\$99) towards the R&D.
 
-Patents are not the only source of money. Even today, approximately half of all medical R&D in the United States is funded directly by the government, mostly as [grants](/funding/models/grants) for basic research.
+Patents are not the only source of money. Even today, between a fifth and two fifths of all medical R&D in the United States is paid for by government and non-profits, mostly as [grants](/funding/models/grants) for basic research.
 
 ## What goes wrong
 
@@ -112,7 +112,7 @@ Proposals of this kind have been made before: the Health Impact Fund of Aidan Ho
 
 * [Openness: The Best Medicine](/book/the-best-medicine), the book's chapter on medicines, and [Meet Jamie Love](/book/meet-jamie-love).
 * [Remuneration Rights](/remuneration-rights): the full paper, with the section on medical and pharmaceutical research and development.
-* The iMed project's site, kept as it was: [iMed](/imed/index.html), with its [white paper](/imed/white-paper/index.html), *Remuneration Rights: An innovative two-part payment system for funding medicines*, its [horizon scan](/imed/horizon-scan/index.html) of funding proposals, the [proposals database](/imed/proposals-database/index.html) and the [FAQ](/imed/faq/index.html).
+* The iMed project's site: [iMed](/imed), with its [white paper](/imed/white-paper), *Remuneration Rights: An innovative two-part payment system for funding medicines*, its [horizon scan](/imed/horizon-scan) of funding proposals, the [proposals database](/imed/proposals-database) and the [FAQ](/imed/faq).
 * Notes: [drug spending](/notes/drug-spending), [the cost of medical research and development](/notes/medical-research-and-development-cost), [hepatitis C](/notes/hepatitis-c) and the [medical innovation convention](/notes/medical-innovation-convention).
 
 ---

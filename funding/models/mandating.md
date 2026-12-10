@@ -12,7 +12,7 @@ authors: [rufus-pollock, theo-cox]
 
 ## Who pays whom for what
 
-![Mandating and regulation: a regulator or buyer sets a rule that holders of information must share or pay a penalty or lose access; the holders bear the cost themselves; the good is shared with everyone or with those the rule names.](/assets/funding/models/mandating.svg)
+![Mandating and regulation: a regulator, funder or buyer sets a rule that holders of information must share or face a penalty or lose the deal; the holders bear the cost themselves; the good is shared with everyone or with those the rule names.](/assets/funding/models/mandating.svg)
 
 * **Who pays:** nobody pays the suppliers. They bear the cost of sharing themselves, as a cost of doing business or of taking the grant.
 * **Who is paid, and for what:** no one.
@@ -22,9 +22,9 @@ authors: [rufus-pollock, theo-cox]
 
 Mandating/regulation means incentivizing sharing by making withholding costly, either through regulation or making sharing a condition of trade.
 
-In the terms of the [building blocks](/funding#building-blocks-constraints-and-model-types), suppliers are unpaid and their contribution is **compulsory**: suppliers have to contribute due to regulation or other mandates. There is no revenue model, because there is nothing to pay for: those who hold the information bear the cost of sharing it.
+In the terms of the [building blocks](/funding#building-blocks-constraints-and-model-types), suppliers are unpaid and their contribution is **compulsory**: suppliers have to contribute due to regulation or other mandates. There is no revenue model: those who hold the information bear the cost of sharing it.
 
-Mandates come in three strengths:
+Mandates come in three forms:
 
 * **A law or regulation** that applies to everyone: companies must publish accounts, drug trials must be registered.
 * **A condition of trade**, set by a powerful buyer or a marketplace: suppliers who want the contract must share their data.
@@ -41,14 +41,14 @@ Mandates come in three strengths:
 
 ## Where it works
 
-* **The information already exists** as a by-product of something else, so the only cost is the cost of sharing it. Company accounts, emissions figures and clinical trial results are produced anyway.
+* **The information already exists** as a by-product of something else, so the only cost is the cost of sharing it. Company accounts and clinical trial results are produced anyway.
 * **Someone has the power to insist**: a state over those it regulates, a funder over those it funds, a large buyer over its suppliers.
 * **Attached to public money.** This is the natural partner of [grants](/funding/models/grants): mandate that all work funded via public monies is made open, that is, all research papers should be in open access publications and all associated materials should be open and made available.
 * **Procurement.** Government can introduce into tenders either an explicit requirement for an open source solution or a significant points value for open source in the scoring for solutions.
 
 ## Where it fails
 
-Lack of feasibility is why we greyed out mandating when we compared the models in 2023.
+Mandating rarely suffices on its own, which is why it is drawn dashed on [the tree of models](/funding/choosing).
 
 * **It does not pay for the first copy.** A mandate can make people share what they have. It gives no one a reason to create what does not yet exist, and it takes away a reason if creating it is costly and sharing is compulsory.
 * **Unfavourable information.** It is hard to get accurate data where the data is unfavourable to the one generating it, for example where it points to below-average environmental performance. A mandate gets compliance, not quality.

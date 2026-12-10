@@ -11,7 +11,7 @@ This is a guide for **designers** of **business models** for **digital goods**. 
 ## How the pieces fit together
 
 <figure class="or-diagram" id="diagram-framework" style="margin: 1.5rem 0">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 596" width="100%" role="img" aria-label="How the pieces fit together" font-size="15" style="font-family: inherit; max-width: 480px; height: auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 596" width="100%" role="img" aria-label="How the pieces fit together" font-size="15" style="font-family: inherit; max-width: 480px; min-width: 0; height: auto">
 <defs><marker id="arrow-framework" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <rect x="150" y="14" width="180" height="44" rx="3" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
 <text x="240.0" y="41.0" fill="var(--or-ink, #1c1b19)" font-weight="700" text-anchor="middle">Business model</text>
@@ -96,7 +96,7 @@ A **mental model** is something else again: how you’re thinking about the worl
 The production and supply of digital goods is a matter of more than just a single organization. It's better to think of digital goods _ecosystems_ when considering the flow of goods and of value. The diagram below gives a brief summary of how such an ecosystem might function, outlining the different ways suppliers can be compensated and how value flows. It is useful for naming the components.
 
 <figure class="or-diagram" id="diagram-ecosystem" style="margin: 1.5rem 0">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 446" width="100%" role="img" aria-label="The digital good ecosystem" font-size="15" style="font-family: inherit; max-width: 480px; height: auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 446" width="100%" role="img" aria-label="The digital good ecosystem" font-size="15" style="font-family: inherit; max-width: 480px; min-width: 0; height: auto">
 <defs><marker id="arrow-ecosystem" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <circle cx="240" cy="215" r="62" fill="var(--or-diagram-fill, none)" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5"/>
 <text x="240" y="220" fill="var(--or-ink, #1c1b19)" font-weight="700" text-anchor="middle">Digital good</text>

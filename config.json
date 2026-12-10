@@ -12,16 +12,16 @@
     "title": "Open Revolution",
     "links": [
       {
-        "href": "/vision",
-        "name": "Vision"
+        "href": "/handbook",
+        "name": "Handbook"
+      },
+      {
+        "href": "/open-world",
+        "name": "Open world"
       },
       {
         "href": "/diginomics",
         "name": "Diginomics"
-      },
-      {
-        "href": "/funding",
-        "name": "How to fund open"
       },
       {
         "href": "/book",

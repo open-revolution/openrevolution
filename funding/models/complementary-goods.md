@@ -24,7 +24,7 @@ This model relies on the digital good being produced having at least one other g
 
 The complement can be of two types:
 
-* **_Direct_**: firms will sell goods/services directly to the users of their free product e.g. giving away free razor blades and selling razors, or creating an open source database with a paid SaaS/API offering.
+* **_Direct_**: firms will sell goods/services directly to the users of their free product e.g. giving away free razors and selling the blades, or creating an open source database with a paid SaaS/API offering.
 * **_Indirect_**: firms can sell things like advertising opportunities on their free product, which become more desirable to buy the more free users there are. Google and Facebook are obvious examples. Attention itself can be seen as a complementary good. Google provide me with useful search results and in exchange get my attention which they sell to advertisers.
 
 ### Building blocks
@@ -59,8 +59,8 @@ Could we fund most of the open information we need via open business models? Pro
 ## Examples
 
 * **Open source companies:** Red Hat and the many firms selling support, hosting and add-ons around open source software.
-* **Sandstorm:** the indie web app hoster [shut down](/notes/sandstorm-shutting-down) its service in 2019; the money raised by the community since asking for contributions in 2021 was about 5k.
-* **Google and Facebook:** free services paid for by advertisers.
+* **Sandstorm:** the indie web app hoster [shut down](/notes/sandstorm-shutting-down) its hosted service in 2019; by January 2023 the community had raised only about 5k since asking for contributions in 2021.
+* **Google and Facebook:** free services paid for by advertisers. Free to use, but not open: the same revenue model with a closed good.
 * **Open map data:** billion dollar businesses have grown up around this, like Mapbox, as well as hundreds of consultancies.
 * **Musicians:** recordings shared freely, income from live concerts.
 

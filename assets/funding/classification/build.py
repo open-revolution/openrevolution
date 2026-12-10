@@ -15,7 +15,8 @@ from html import escape
 from pathlib import Path
 
 HERE = Path(__file__).parent
-PAGES = [HERE.parents[2] / "funding" / "choosing.md", HERE.parents[2] / "funding" / "terminology.md"]
+ROOT = HERE.parents[2]
+PAGES = [ROOT / "funding" / "choosing.md", ROOT / "funding" / "terminology.md", ROOT / "handbook" / "index.md"]
 W = 480
 FS = 15
 SMALL = 14
@@ -47,7 +48,7 @@ def svg(name, height, body, title, inline):
               f'<path d="M1,1 L9,5 L1,9" {LINE}/></marker></defs>')
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {height}" width="100%" role="img" aria-label="{escape(title)}" '
-        f'font-size="{FS}" style="font-family: {escape(font)}; max-width: {W}px; height: auto">\n'
+        f'font-size="{FS}" style="font-family: {escape(font)}; max-width: {W}px; min-width: 0; height: auto">\n'
         f'{marker}\n{body}\n</svg>'
     )
 
@@ -268,9 +269,81 @@ def framework(name, inline):
     return svg(name, 596, "\n".join(b), "How the pieces fit together", inline)
 
 
+# --- The one-page flowchart (handbook landing) ---------------------------------
+# A ladder: questions down the left, each "yes" leaves to the right for a model. Each leaf: (caption, model key, lines, rare).
+
+FLOW = [
+    ("Can you charge users for access, and keep non-payers out?", "No: it must be open",
+     [(None, "monopoly", ["Monopoly rights"], False)]),
+    ("Does it already exist in others’ hands, and can an authority require that it is shared?", "No",
+     [(None, "mandating", ["Mandating and", "regulation"], True)]),
+    ("Is there a funder? Government, philanthropy or a club of users.", "No",
+     [("One result, and you know who can deliver it", "grants", ["Grants"], False),
+      ("One result, and you don’t know who", "prizes", ["Prizes"], False),
+      ("A stream of works, with use you can measure", "remuneration", ["Remuneration rights"], False)]),
+    ("Do you have something to sell that sells better when the good is free?", "No",
+     [(None, "complementary", ["Complementary goods", "and services"], False)]),
+    ("Will enough people do the work unpaid, and keep doing it?", "No",
+     [(None, "commons", ["Commons-based", "peer production"], True)]),
+]
+ACCENT = "var(--or-accent, #f8d858)"
+
+
+def flowchart(name, inline):
+    QX, QW, TRUNK, LX, LW = 12, 222, 258, 276, 192
+    b, y = [], 14
+    arrow = lambda d, style=LINE: b.append(f'<path d="{d}" {style} marker-end="url(#arrow-{name})"/>')
+    b.append(text(QX, y + 14, "Start: you have one digital good to pay for", "sub")); y += 30
+    for i, (question, no_label, leaves) in enumerate(FLOW):
+        qlines = wrap(question, QW - 22, FS, bold=True)
+        qh = 18 + LH * len(qlines)
+        # lay out the leaves first to know the row height
+        placed, ly = [], y
+        for caption, key, lines, rare in leaves:
+            clines = wrap(caption, LW, SMALL) if caption else []
+            bh = 14 + LH * len(lines)
+            placed.append((clines, key, lines, rare, ly, ly + 18 * len(clines) + (4 if clines else 0), bh))
+            ly += 18 * len(clines) + (4 if clines else 0) + bh + 12
+        row_h = max(qh, ly - 12 - y)
+        if len(leaves) == 1:  # centre a single leaf on its question
+            clines, key, lines, rare, top, box_y, bh = placed[0]
+            placed[0] = (clines, key, lines, rare, top, y + (row_h - bh) / 2, bh)
+        qy = y + (row_h - qh) / 2 if len(leaves) == 1 else y
+        qc = qy + qh / 2
+        b.append(f'<rect x="{QX}" y="{qy:.0f}" width="{QW}" height="{qh}" rx="3" {BOX}/>')
+        for j, line in enumerate(qlines):
+            b.append(text(QX + 11, qy + 24 + j * LH, line, "q"))
+        centres = []
+        for clines, key, lines, rare, top, box_y, bh in placed:
+            for j, line in enumerate(clines):
+                b.append(text(LX, top + 14 + j * 18, line, "sub"))
+            label, slug = MODEL[key]
+            style = BOX_RARE if rare else f'fill="{ACCENT}" stroke="{INK}" stroke-width="1.5"'
+            g = f'<rect x="{LX}" y="{box_y:.0f}" width="{LW}" height="{bh}" rx="3" {style}/>'
+            for j, line in enumerate(lines):
+                g += text(LX + 11, box_y + 23 + j * LH, line, "qrare" if rare else "q", underline=slug in LIVE)
+            b.append(f'<a href="{MODELS}{slug}" target="_top">{g}</a>' if slug in LIVE else g)
+            centres.append((box_y + bh / 2, rare))
+        b.append(text(QX + QW + 5, qc - 7, "Yes", "a"))
+        if len(centres) == 1:
+            arrow(f"M{QX + QW},{qc:.0f} H{LX - 3}", LINE_RARE if centres[0][1] else LINE)
+        else:
+            b.append(f'<path d="M{QX + QW},{qc:.0f} H{TRUNK} M{TRUNK},{min(qc, centres[0][0]):.0f} V{centres[-1][0]:.0f}" {LINE}/>')
+            for c, rare in centres:
+                arrow(f"M{TRUNK},{c:.0f} H{LX - 3}")
+        y += row_h
+        arrow(f"M{QX + 40},{(qy + qh):.0f} V{y + 33}")
+        b.append(text(QX + 50, y + 22, no_label, "a"))
+        y += 36
+    b.append(text(QX, y + 16, "No model fits yet.", "q"))
+    b.append(text(QX, y + 36, "Go back: find a funder, or charge."))
+    return svg(name, y + 50, "\n".join(b), "Which funding model? One flowchart", inline)
+
+
 DIAGRAMS = {name: (lambda inline, n=name, s=spec: render_tree(n, s, inline)) for name, spec in TREES.items()}
 DIAGRAMS["ecosystem"] = lambda inline: ecosystem("ecosystem", inline)
 DIAGRAMS["framework"] = lambda inline: framework("framework", inline)
+DIAGRAMS["choose-flow"] = lambda inline: flowchart("choose-flow", inline)
 
 if __name__ == "__main__":
     pages = {p: p.read_text() for p in PAGES}
