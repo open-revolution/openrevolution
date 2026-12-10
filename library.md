@@ -37,6 +37,7 @@ All posts, newest first: [news](/news).
 * [Music to our Ears](/book/music-to-our-ears)
 * [How the Secret of Life Almost Stayed Secret](/book/the-secret-of-life) (the human genome)
 * [Openness: The Best Medicine](/book/the-best-medicine)
+* [Western Union and the stolen election of 1876](/news/western-union-and-the-1876-election) (2015, from the original manuscript)
 * [Hepatitis C](/notes/hepatitis-c) (note)
 * [Matrix and Element: a case study of funding an open protocol for real time chat](/news/matrix-new-vector-real-time-chat-open-decentralized)
 

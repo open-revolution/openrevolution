@@ -2,6 +2,15 @@
 
 Rufus (2026-12-10): ship without waiting for review, keep his language, and log here what he may want to look at later. Newest first. Each entry says what is his text, what was cut, and every place where words were added or changed.
 
+## 2026-12-10: Western Union and the stolen election of 1876 (`/news/western-union-and-the-1876-election`)
+
+- Source: `dystopia.md` ("A Closed World - the Dystopian Default"), the eight paragraphs that tell the Western Union and Facebook stories; first written August 2015, the date the post carries. The rest of that chapter is not published.
+- Cut: the paragraphs on Florida 2000 and the 2016 election and on Facebook's later experiments, because the book's chapter Face to Face with Power now tells them with sources; the footnotes; one TODO line.
+- Facts corrected, following Tim Wu's The Master Switch and the Nature paper: the result was in doubt "for months", not "days"; the telegraph was "almost entirely" in one company's hands; lines built by "the Union Army", not "northern Republican troops"; "continental US landmass"; The Gilded Age credited to Twain and Charles Dudley Warner; the Civil War "the bloodiest war in American history"; Facebook's message went to "61 million of its US users" and produced "about" 340,000 votes; German limits are on "television viewership".
+- **Softened claims to check:** "the election almost certainly went to the Democrats" became "may well have gone to the Democrats" (historians dispute who would have won a fair count); "it was not discovered until many years later" became "it came to light only later" (Congress subpoenaed telegrams in 1877 and cipher dispatches were published in 1878); "25% of all increase in turnout -- and biggest factor of any affecting turnout" became "perhaps a quarter of the rise in the turnout rate" (the paper makes no "biggest factor" claim).
+- **New writing to check:** the title, the italic note at the top, and the "Since this was written" and "Sources" lines at the end.
+- Not verified online: the Cambridge Analytica sentence (from general knowledge); Wu was read in an excerpt, not the book itself.
+
 ## 2026-12-10: Knowledge is Power: William Tyndale (`/news/tyndale-knowledge-is-power`)
 
 - Source: `attic/tyndable-knowledge-is-power.md`, written May to June 2015; the post is dated 13 June 2015.
