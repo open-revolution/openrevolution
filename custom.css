@@ -545,3 +545,24 @@ a.or-row:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; 
 #mdxpage > hr + p:has(> a[href="/book"]) { gap: 0 1.5rem; }
 #mdxpage > hr + p:has(> a[href="/book"]) > a { grid-row: 1; }
 @media (max-width: 640px) { #mdxpage > hr + p > a[href="/book"] { grid-row: 2; padding-top: 1.25rem; } }
+
+/* ---------- Posts and the news list ---------- */
+/* A post: date and author as one quiet line above the title, the way chapters carry their label */
+.post-page .post-header { display: flex; flex-direction: column; margin-bottom: 2.5rem; }
+.post-page .post-header .post-byline { order: -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.6rem; margin: 0 0 1.1rem; padding-bottom: 0.7rem; border-bottom: 1px solid var(--or-ink); font: 500 0.875rem/1.4 var(--or-label); color: var(--or-ink); }
+.post-page .post-byline .post-byline-avatars, .post-page .post-byline svg { display: none; }
+.post-page .post-byline .post-byline-authors { order: 2; display: inline-flex; margin: 0; }
+.post-page .post-byline .post-byline-authors::before { content: "·"; margin-right: 0.6rem; }
+.post-page .post-byline .post-byline-meta { order: 1; margin: 0; }
+.post-page .post-byline :is(a, span, time) { font: inherit; color: inherit; text-transform: none; letter-spacing: 0; }
+.post-page .page-header-title { font-size: clamp(2.2rem, 4.6vw, 3.1rem); line-height: 1.08; text-wrap: balance; }
+/* The list: a dated index, date to the left of the title */
+.list-component--list .list-component-item { padding: 1.05rem 0; border-bottom: 1px solid var(--or-rule); }
+.list-component--list .list-component-item:first-child { border-top: 1px solid var(--or-ink); }
+.list-component--list .list-component-item-content { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0 1.5rem; align-items: baseline; width: 100%; }
+.list-component--list .list-component-item-meta { grid-column: 1; grid-row: 1; margin: 0; font: 400 0.875rem/1.4 var(--or-label); color: var(--or-muted); white-space: nowrap; }
+#mdxpage .list-component--list .list-component-item-headline { grid-column: 2; grid-row: 1; margin: 0; font-size: 1.35rem; line-height: 1.22; }
+.list-component--list .list-component-item-content > :not(.list-component-item-meta):not(.list-component-item-headline) { grid-column: 2; }
+@media (max-width: 640px) { .list-component--list .list-component-item-content { grid-template-columns: minmax(0, 1fr); } .list-component--list .list-component-item-meta, #mdxpage .list-component--list .list-component-item-headline { grid-column: 1; grid-row: auto; } .list-component--list .list-component-item-meta { order: -1; margin-bottom: 0.2rem; } }
+.list-component--list .list-component-item-meta, .list-component--list .list-component-item-meta time { padding: 0; margin-left: 0; }
+.list-component--list .list-component-item-content { padding-left: 0; }
