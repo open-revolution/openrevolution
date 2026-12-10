@@ -1,0 +1,157 @@
+#!/usr/bin/env python3
+"""Generate the music money-flow pair for /open-world (today and open)."""
+import sys, os
+
+INK = "var(--or-ink, #1c1b19)"
+MUTED = "var(--or-muted, #77736a)"
+ACCENT = "var(--or-accent, #f8d858)"
+RED = "var(--or-accent-2, #b3311f)"
+FILL = "var(--or-diagram-fill, none)"
+SAMEFILL = "rgba(119, 115, 106, 0.16)"
+
+W = 480
+LX, LW = 10, 205      # left column
+RX, RW = 265, 205     # right column
+H = 62
+ROWS = [36, 180, 324, 468]
+
+
+def esc(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+class D:
+    def __init__(self, pid, label, height):
+        self.pid, self.label, self.h = pid, label, height
+        self.out = []
+
+    def box(self, x, y, w, title, sub, kind="ink"):
+        stroke, fill, dash, tcol = INK, FILL, "", INK
+        if kind == "same":
+            stroke, fill = MUTED, SAMEFILL
+        elif kind == "new":
+            fill = ACCENT
+        elif kind == "closed":
+            stroke, tcol, dash = RED, RED, ' stroke-dasharray="5 4"'
+        self.out.append(f'<rect x="{x}" y="{y}" width="{w}" height="{H}" rx="3" fill="{fill}" stroke="{stroke}" stroke-width="1.5"{dash}/>')
+        cx = x + w / 2
+        self.out.append(f'<text x="{cx}" y="{y+26}" fill="{tcol}" font-size="17" font-weight="700" text-anchor="middle">{esc(title)}</text>')
+        self.out.append(f'<text x="{cx}" y="{y+47}" fill="{INK if kind != "closed" else RED}" font-size="15" text-anchor="middle">{esc(sub)}</text>')
+
+    def tag(self, x, y, text, anchor="start", col=None):
+        self.out.append(f'<text x="{x}" y="{y}" fill="{col or MUTED}" font-size="15" font-style="italic" text-anchor="{anchor}">{esc(text)}</text>')
+
+    def arrow(self, pts, kind="money", labels=(), lx=0, ly=0, anchor="start", bar=False):
+        d = "M" + " L".join(f"{a},{b}" for a, b in pts)
+        if kind == "money":
+            st = f'stroke="{INK}" stroke-width="2.25"'
+            mk = f'marker-end="url(#{self.pid}-m)"'
+            col = INK
+        else:
+            st = f'stroke="{MUTED}" stroke-width="1.75" stroke-dasharray="6 5"'
+            mk = "" if bar else f'marker-end="url(#{self.pid}-a)"'
+            col = MUTED
+        self.out.append(f'<path d="{d}" fill="none" {st} stroke-linecap="round" stroke-linejoin="round" {mk}/>')
+        if bar:
+            (x, y) = pts[-1]
+            self.out.append(f'<path d="M{x-11},{y} L{x+11},{y}" stroke="{RED}" stroke-width="3" stroke-linecap="round"/>')
+        for i, t in enumerate(labels):
+            w = "600" if kind == "money" else "400"
+            self.out.append(f'<text x="{lx}" y="{ly + i*18}" fill="{col}" font-size="15" font-weight="{w}" text-anchor="{anchor}">{esc(t)}</text>')
+
+    def legend(self, y, items):
+        self.out.append(f'<line x1="10" y1="{y-22}" x2="470" y2="{y-22}" stroke="{MUTED}" stroke-width="0.75" opacity="0.5"/>')
+        x = 10
+        for kind, text in items:
+            if kind == "money":
+                self.out.append(f'<path d="M{x},{y-5} L{x+30},{y-5}" stroke="{INK}" stroke-width="2.25" marker-end="url(#{self.pid}-m)"/>')
+                x += 38
+            elif kind == "access":
+                self.out.append(f'<path d="M{x},{y-5} L{x+30},{y-5}" stroke="{MUTED}" stroke-width="1.75" stroke-dasharray="6 5" marker-end="url(#{self.pid}-a)"/>')
+                x += 38
+            elif kind == "same":
+                self.out.append(f'<rect x="{x}" y="{y-14}" width="22" height="16" rx="2" fill="{SAMEFILL}" stroke="{MUTED}" stroke-width="1.5"/>')
+                x += 28
+            elif kind == "new":
+                self.out.append(f'<rect x="{x}" y="{y-14}" width="22" height="16" rx="2" fill="{ACCENT}" stroke="{INK}" stroke-width="1.5"/>')
+                x += 28
+            self.out.append(f'<text x="{x}" y="{y}" fill="{INK}" font-size="15">{esc(text)}</text>')
+            x += 7.6 * len(text) + 16
+
+    def svg(self, standalone=False):
+        m = (f'<defs><marker id="{self.pid}-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="{INK}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>'
+             f'<marker id="{self.pid}-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="{MUTED}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>')
+        ns = ' xmlns="http://www.w3.org/2000/svg"'
+        size = f' width="{W}" height="{self.h}"' if standalone else ' width="100%"'
+        style = "font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" if standalone else "font-family: inherit; max-width: 480px; min-width: 0; height: auto"
+        bg = f'<rect width="{W}" height="{self.h}" fill="#fffdf7"/>' if standalone else ""
+        return (f'<svg{ns} viewBox="0 0 {W} {self.h}"{size} role="img" aria-label="{esc(self.label)}" style="{style}">'
+                + m + bg + "".join(self.out) + "</svg>")
+
+
+def colc(x, w):
+    return x + w / 2
+
+
+def music(open_):
+    pid = "ow-music-open" if open_ else "ow-music-today"
+    if open_:
+        label = ("Music in an open world. Everyone pays a small levy, through taxes, into a remuneration fund, "
+                 "which pays artists and labels by plays. Arts grants from taxpayers carry on as today. The music is open to everyone, via Spotify or any other service.")
+    else:
+        label = ("Music today. Listeners pay Spotify and other services a subscription of about ten euros a month; the services pay royalties to the artists and labels who own the copyright. "
+                 "Taxpayers also fund arts grants. Subscribers can listen; everyone else is shut out.")
+    d = D(pid, label, 586)
+    r1, r2, r3, r4 = ROWS
+    lc, rc = colc(LX, LW), colc(RX, RW)
+    # row labels
+    d.tag(LX, r1 - 12, "Where the money comes from")
+    d.tag(LX, r4 - 12, "Who listens")
+    # row 1
+    if open_:
+        d.box(LX, r1, LW, "Everyone", "as taxpayers", "same")
+    else:
+        d.box(LX, r1, LW, "Listeners", "who subscribe", "same")
+    d.box(RX, r1, RW, "Taxpayers", "through the state", "same")
+    # row 2
+    if open_:
+        d.box(LX, r2, LW, "Remuneration fund", "run for the public", "new")
+    else:
+        d.box(LX, r2, LW, "Spotify and others", "licensed by the labels")
+    d.box(RX, r2, RW, "Arts grants", "e.g. the Arts Council", "same")
+    # row 3 (wide)
+    if open_:
+        d.box(LX, r3, 460, "Artists and labels", "hold remuneration rights, not copyright", "same")
+    else:
+        d.box(LX, r3, 460, "Artists and labels", "hold copyright: a monopoly right", "same")
+    # money arrows
+    if open_:
+        d.arrow([(lc, r1 + H), (lc, r2 - 2)], "money", ["levy, about 85¢", "a month per adult"], lc + 10, r1 + H + 32)
+        d.arrow([(lc, r2 + H), (lc, r3 - 2)], "money", ["shared out", "by plays"], lc + 10, r2 + H + 32)
+    else:
+        d.arrow([(lc, r1 + H), (lc, r2 - 2)], "money", ["subscription,", "about €10 a month"], lc + 10, r1 + H + 32)
+        d.arrow([(lc, r2 + H), (lc, r3 - 2)], "money", ["royalties"], lc + 10, r2 + H + 32)
+    d.arrow([(rc, r1 + H), (rc, r2 - 2)], "money", ["taxes"], rc + 10, r1 + H + 42)
+    d.arrow([(rc, r2 + H), (rc, r3 - 2)], "money", ["grants,", "up front"], rc + 10, r2 + H + 32)
+    # row 4
+    if open_:
+        d.box(LX, r4, 460, "Everyone", "listen and share, via Spotify or any service", "new")
+        d.arrow([(240, r3 + H), (240, r4 - 2)], "access", ["open to all"], 250, r3 + H + 42)
+    else:
+        d.box(LX, r4, LW, "Subscribers", "can listen")
+        d.box(RX, r4, RW, "Everyone else", "cannot or will not pay", "closed")
+        d.arrow([(lc, r3 + H), (lc, r4 - 2)], "access", ["if you pay"], lc + 10, r3 + H + 42)
+        d.arrow([(rc, r3 + H), (rc, r4 - 14)], "access", ["shut out"], rc + 10, r3 + H + 42, bar=True)
+    d.legend(572, [("money", "money"), ("access", "the music"), ("same", "same in both"), ("new", "new")])
+    return d
+
+
+if __name__ == "__main__":
+    outdir = sys.argv[1]
+    os.makedirs(outdir, exist_ok=True)
+    for open_, name in [(False, "music-today"), (True, "music-open")]:
+        d = music(open_)
+        with open(os.path.join(outdir, name + ".svg"), "w") as f:
+            f.write(d.svg(standalone=True) + "\n")
+        with open(os.path.join(outdir, name + ".inline.html"), "w") as f:
+            f.write(d.svg(standalone=False) + "\n")

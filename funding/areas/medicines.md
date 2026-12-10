@@ -50,6 +50,8 @@ How it works, step by step:
 4. **The formula is open.** In exchange for a Remuneration Right, the innovator must make their innovation freely available to any certified manufacturers to produce and researchers to build on. This enables competition among manufacturers to make high quality, cheap medicines.
 5. **Patients receive medicines in the same way as today**, but at prices close to the cost of manufacture, just like generics today.
 
+**Public grants for basic research carry on as today.** Academic-style funding for research could continue largely unchanged ([Remuneration Rights](/remuneration-rights)). Basic research does not fit remuneration rights well: like patents, they are outcome-based and suited to commercial development. Remuneration rights pay for the part that patents pay for now: developing a medicine and bringing it to market.
+
 ### What more access means in practice
 
 Today with the payment system we have, we can treat 50 people for \$100,000. Under a Remuneration Rights Fund we could treat 150 people for \$102,000 (only a 2% increase).
