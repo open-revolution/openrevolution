@@ -26,7 +26,7 @@ Done when:
 
 **The material is sitting unused, and there are two different things it could become: separate pieces on the site, or a longer edition of the book. They pull in different directions and nothing has been chosen.**
 
-- The drafts date from 2015–17 and still carry working notes and TODOs, so none of it can go out as it is. How much work each piece needs is not yet known (being assessed now).
+- The drafts date from 2015–17 and still carry working notes and TODOs, so none of it can go out as it is. A first read puts about 38,000 words as new to readers of the book and in a finished or nearly finished state; the rest is mostly earlier versions of what the book says (appendix).
 - The material overlaps the book in places, so publishing it beside the book risks saying the same thing twice. (guess)
 - A longer edition would change the text that the footnotes work is checking right now.
 - An earlier attempt to pull this work together (2023) left many pieces open; the site brief names the risk of a plan that never finishes.
@@ -58,7 +58,7 @@ Criteria:
 
 ## Appendix: first inventory
 
-Sizes are word counts of the files in the book repository. Quality, state and overlap per piece are being assessed and will be added here.
+Sizes are word counts of the files in the book repository. The per-piece verdicts are in the second table below.
 
 | Group | Pieces | Words |
 |---|---|---|
@@ -71,3 +71,42 @@ Sizes are word counts of the files in the book repository. Quality, state and ov
 | Essays (about 2018–20) | Thirteen, among them capitalism and the digital, digital casino capitalism, how to fix Facebook, the future of work, information co-ops | about 21k |
 
 Not Rufus's writing, so out of scope: the third-party reports in `archive/` and the unpacked ePub in `v2/tmp/`.
+
+## Appendix: first read, piece by piece
+
+From a first read on 2026-12-10: each file sampled at its start, middle and end and compared with the published text, not read in full. The verdicts are a starting point for Rufus's review, not decisions. Of the finished or nearly finished material, about 38,000 words has no counterpart in the book and about 47,000 overlaps it in part, most of that replaced by the book's rewrite. Only the genome chapter went into the book nearly word for word; the rest of the book was rewritten.
+
+Not in the book, and reads as finished or close:
+
+| Piece | Words | What it is | Work needed |
+|---|---|---|---|
+| Android, Linux and open software | 7.8k | Case study: Unix, GNU, Linux, Android | Fill 8 missing citations; market figures are from 2017 |
+| Open clinical trials | 6.9k (short version 2.3k) | Case study: TGN1412, Vioxx, trial registries | Sources for figures and for claims about named companies; the law described is pre-2014 |
+| The wizard and three dukes | 2.5k | Fairy-tale parable of the copying box | Light |
+| Epilogue | 1.6k | Personal reflection on technology outpacing wisdom | Light; a longer draft ("Four Areas") sits in the cutting-room floor |
+| The information age | 3.3k | Scene-setter: Moocall, Foxconn, the robber barons | Light; one uncited passage; dated examples |
+| Tyndale: knowledge is power | 2.3k | Printing and control of the Bible | Medium: 6 TODOs and a loose Luther section |
+| Information co-ops | 1.4k | Short extract; pairs with the "open offsets" section of The Way Forward | Light |
+| Lawyers, doctors and engineers | 1.4k | Professions as existing open commons | Light |
+
+Not in the book, but needs real work:
+
+| Piece | Words | What it is | Work needed |
+|---|---|---|---|
+| Open maps | 7.2k | Case study: geodata, Google Maps and OpenStreetMap | Heavy: outline at the top, conclusion in bullets; leans on the cut Tyndale chapter |
+| Blueprint for an open world | 10.8k | Who pays: medical research, music, infrastructure | Medium: trim what the book already says; figures from 2012–14; reads as a technical appendix |
+| The closed world as default | 5.7k | Includes Western Union and the 1876 election | Medium: the Western Union story is the strong part; strong claims about named companies need sources |
+| The way forward | 6.9k | Rachel Carson, policy, co-ops, open offsets | Rough, many bullets; the co-ops and offsets sections are the parts to lift |
+| Why information is different | 4.2k | Colmcille and the cost of copying | The Colmcille story is the book's Coda; the cost-of-copying section is the new part |
+| Radio revolution remembered | 1.1k | Armstrong, Sarnoff and FM | Strong opening, then bullets: needs writing |
+| Preface (two versions) | 2.1k and 1.1k | Opens on a personal story | Well written, but rests on a private person's story: needs consent or reworking |
+| Proposal introduction | 2.8k | Attention, medicines, robots | Only the robots section is not in the book; 2016 news hooks |
+| Essays of 2018–20 | about 12k | Capitalism and the digital; digital casino capitalism; future of work; the commons; an appendix on lawyers | Mixed: some end in notes or have unfilled figures; some are off the book's subject |
+
+Already in the book in substance, so not candidates as separate pieces: the longer genome, medicines, music and internet chapters; "What is open?"; the old "An Open World" opener; the introduction; the Colmcille draft. The longer medicines and music chapters may still hold passages worth lifting for a longer edition; that has not been checked.
+
+Already public elsewhere, by their own notes: "Requiem for an internet dream" (rufuspollock.com, 2017), "How to fix Facebook" (a reworked version on rufuspollock.com), "Capitalism and the digital" (artearthtech, 2018). These would be cross-posts.
+
+Notes and fragments, not candidates: the cutting-room floor (apart from "Four Areas"), the thesis and ideas notes, the appendices on funding and recommendations, the digital history draft, the outline and diagram files, and several stubs.
+
+One loose end in the 2018 build: `v2/prequotes.md` holds a Dante epigraph that was never in any edition.
