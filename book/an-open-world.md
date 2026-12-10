@@ -41,4 +41,4 @@ Welcome to the Open Revolution.
 
 ← [Prologue: Monopolies of Attention](/book/prologue) · [Contents](/book) · [Defining Information and Openness](/book/defining-information-and-openness) →
 
-[^c010]: By stock-market value at 31 March 2018 the five largest companies in the world were Apple ($851bn), Alphabet ($719bn), Microsoft ($703bn), Amazon ($701bn) and Tencent ($496bn): PwC, *Global Top 100 Companies by Market Capitalisation: 31 March 2018 Update* (London: PwC, 2018).
+[^c010]: By stock-market value at 31 March 2018 the five largest companies in the world were Apple (\$851bn), Alphabet (\$719bn), Microsoft (\$703bn), Amazon (\$701bn) and Tencent (\$496bn): PwC, *Global Top 100 Companies by Market Capitalisation: 31 March 2018 Update* (London: PwC, 2018).
