@@ -6,6 +6,8 @@ authors: [rufus-pollock, theo-cox]
 
 If you're a social entrepreneur or policymaker and you want to design a sustainable digital business model for a public interest digital good like a piece of software, a database or some content, this guide is for you.
 
+*Two shorter ways in. With one good to pay for, in the world as it is: the handbook, [how to fund your information good](/handbook), which starts from one flowchart. Setting the rules for a whole area: [funding an open world](/open-world). This page is the long version of the handbook.*
+
 ## Digital goods are needed and we're not good at finding ways to sustainably pay for them
 
 Why did we create this guide? Because digital goods are needed and we're not good at finding ways to sustainably pay for them, especially for public interest digital goods -- where we care about access.
