@@ -600,7 +600,7 @@ html:has(link[rel="canonical"][href*="/notes/"]:not([href$="/notes/open-world-ma
 #mdxpage .or-hero--open-world h1 .or-hero-line { max-width: 17em; font-size: clamp(2.2rem, 4.8vw, 3.6rem); }
 #mdxpage p.or-source { font-family: var(--or-label); font-size: 0.875rem; line-height: 1.45; color: var(--or-muted); margin: 0 0 1rem; }
 /* Navigation menu (Funding models): same label type as the bar, square, no shadow */
-.site-navbar-dropdown-trigger { margin-left: 0; font: inherit; }
+.site-navbar-dropdown-trigger { margin-left: 0; font-family: var(--or-label); font-weight: 500; }
 .site-navbar-dropdown-panel { border: 1px solid var(--or-ink); border-radius: 0; box-shadow: none; padding: 0.35rem 0; background: var(--or-paper, #fffdf7); }
 .site-navbar-dropdown-item { font: 500 0.95rem/1.3 var(--or-label); color: var(--or-ink); padding: 0.5rem 1rem; }
 .site-navbar-dropdown-item:hover { background: var(--or-accent); color: var(--or-ink); }
