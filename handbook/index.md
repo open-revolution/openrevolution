@@ -12,7 +12,7 @@ It is for people with one good to pay for, in the world as it is. You cannot cha
 
 Four or five questions. Each answer brings up the next.
 
-<iframe src="/handbook/chooser.html" title="Which funding model? A chooser" loading="lazy" style="width: 100%; height: 640px; border: 1px solid #d1d5db; border-radius: 0.4rem"></iframe>
+<iframe src="/handbook/chooser.html" title="Which funding model? A chooser" loading="lazy" style="width: 100%; height: 720px; border: 1px solid #d1d5db; border-radius: 0.4rem"></iframe>
 
 The chooser also has [a page of its own](/handbook/chooser.html), and the same questions are set out as [three decision trees](/funding/choosing#how-to-choose).
 

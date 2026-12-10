@@ -6,12 +6,13 @@
 <title>Which funding model? A chooser | Open Revolution</title>
 <meta name="description" content="Four or five questions about your digital good, and the funding model that fits.">
 <style>
-  :root { --ink: #111827; --text: #374151; --muted: #6b7280; --line: #d1d5db; --accent: #fde047; --accent-dark: #a16207; --paper: #ffffff; --soft: #f9fafb; }
+  :root { --ink: #111827; --text: #374151; --muted: #6b7280; --line: #d1d5db; --accent: #fde047; --accent-dark: #a16207; --paper: transparent; --soft: #f9fafb; }
   * { box-sizing: border-box; }
   html, body { margin: 0; }
-  body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--text); background: var(--paper); line-height: 1.55; font-size: 17px; }
-  main { max-width: 42rem; margin: 0 auto; padding: 1rem; }
-  .trail { display: flex; flex-wrap: wrap; gap: 0.4rem; min-height: 2rem; margin: 0 0 0.75rem; padding: 0; list-style: none; font-size: 0.85rem; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--text); background: transparent; line-height: 1.55; font-size: 17px; }
+  main { max-width: 42rem; margin: 0 auto; padding: 0.9rem; }
+  .trail:empty { display: none; }
+  .trail { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.75rem; padding: 0; list-style: none; font-size: 0.85rem; }
   .trail button { font: inherit; color: var(--muted); background: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 0.15rem 0.7rem; cursor: pointer; }
   .trail button:hover { color: var(--ink); border-color: var(--ink); }
   .step { color: var(--muted); font-size: 0.85rem; margin: 0; }
