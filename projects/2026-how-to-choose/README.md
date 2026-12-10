@@ -1,6 +1,6 @@
 # Classifying the models and choosing between them
 
-Planning: brief (draft 2026-12-09, written from Rufus's instruction "getting up the topological classification work") > built and published 2026-12-09 > next: Rufus and Theo review the three new decision trees
+Planning: brief (draft 2026-12-09, written from Rufus's instruction "getting up the topological classification work") > built and published 2026-12-09 > three shelves, handbook flowchart and chooser, shared map at /funding, Excalidraw archive 2026-12-10 > next: handbook as chapters with PDF and EPUB; Rufus and Theo review the trees and flowchart; back-dated posts; the "theorem" appendix (all in Beads under openrev-ly4)
 
 Done when:
 
