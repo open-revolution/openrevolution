@@ -2,7 +2,7 @@
 
 Rufus (2026-12-10): ship without waiting for review, keep his language, and log here what he may want to look at later. Newest first. Each entry says what is his text, what was cut, and every place where words were added or changed.
 
-## 2026-12-10: Western Union and the stolen election of 1876 (`/news/western-union-and-the-1876-election`)
+## 2026-12-10: Western Union and the election of 1876 (`/news/western-union-and-the-1876-election`)
 
 - Source: `dystopia.md` ("A Closed World - the Dystopian Default"), the eight paragraphs that tell the Western Union and Facebook stories; first written August 2015, the date the post carries. The rest of that chapter is not published.
 - Cut: the paragraphs on Florida 2000 and the 2016 election and on Facebook's later experiments, because the book's chapter Face to Face with Power now tells them with sources; the footnotes; one TODO line.

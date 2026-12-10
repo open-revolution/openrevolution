@@ -1,5 +1,5 @@
 ---
-title: "Western Union and the stolen election of 1876: what an information monopoly can do"
+title: "Western Union and the election of 1876: what an information monopoly can do"
 date: 2015-08-14
 authors: [rufus-pollock]
 type: Blog
