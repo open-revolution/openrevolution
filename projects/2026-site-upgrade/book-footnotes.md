@@ -40,3 +40,25 @@ None. The text of `book/` here and `v2/open-revolution.md` is word-for-word the 
 ## Build
 
 This machine has pandoc but no LaTeX or Ghostscript, so the PDF cannot be rebuilt yet. Proposed: install `tectonic` with Homebrew (no admin password, one command to remove) and adjust the Makefile if needed.
+
+## Claims log
+
+[book-claims-log.csv](book-claims-log.csv): 334 checkable claims in book order (110 high priority, 151 medium, 73 low). 77 already have a source in a book note, a draft note or `footnotes.md`; 257 have none. Sources and "checked" are filled in during the research step.
+
+## Possible errors in the text (not yet verified; changes need Rufus's OK)
+
+Spotted while listing claims, from memory only. Each is a row in the claims log and will be checked against sources in the research step.
+
+- C130: "gaining €35 a month in value" does not follow from the book's own figures (€600m over 15 million adults is about €40 a year).
+- C072: "Henry Tuttle" of Hush-a-Phone; the court record in the draft note says Harry C. Tuttle.
+- C099: "British Telecom's Ceefax"; Ceefax was the BBC's, BT's service was Prestel.
+- C153, C165: "millions of genes" in human DNA; the worm's "579 cells".
+- C167: "Sulston, Waterson and Crick agreed" (probably Watson).
+- C195: Stratton "at the University of Surrey" (probably the Institute of Cancer Research, Sutton, Surrey).
+- C020: Diamond Sutra dated 10 May 868 (usually 11 May).
+- C257, C261: copyright term extension "in 2009" (the EU directive was adopted in 2011).
+- C302: "Trump's America did not sign" the TPP (the US signed in 2016 and withdrew in 2017).
+- C286: AZT patent "granted March 1987" and "takeover by GlaxoSmithKline".
+- C314: Free Software Foundation "founded 1986" (usually 1985).
+- C035: Android listed as share-alike.
+- Spellings: Waterson (Waterston), Horowitz (Horwitz), Brobrow (Bobrow), Molville (Moville), Elsivier (Elsevier).
