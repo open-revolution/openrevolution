@@ -56,8 +56,8 @@ layout: plain
         <h3>Free and Open Version</h3>
         <p>In keeping with the philosophy of the book, The Open Revolution is available &quot;openly&quot; and you can download it directly for free.</p>
         <ul class="or-formats">
-          <li><span><span class="or-fmt">PDF</span><span class="or-price">$0</span></span><a href="/media/open-revolution.pdf" class="or-button">Download PDF</a></li>
-          <li><span><span class="or-fmt">ePUB</span><span class="or-price">$0</span></span><a href="/media/open-revolution.epub" class="or-button">Download ePUB</a></li>
+          <li><span><span class="or-fmt">PDF</span><span class="or-price">$0</span></span><a href="/book/download" class="or-button">Download PDF</a></li>
+          <li><span><span class="or-fmt">ePUB</span><span class="or-price">$0</span></span><a href="/book/download" class="or-button">Download ePUB</a></li>
         </ul>
       </div>
       <div>
