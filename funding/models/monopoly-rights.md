@@ -38,7 +38,7 @@ Information is not naturally *property* at all. It requires the state to create 
 The positive of this model, driven by financial incentives, is that it can and does allow for more innovation due to the availability of more resources.
 
 * **No one has to decide in advance what gets made.** Market mechanisms specifically reward innovations according to take-up.
-* **Users with money and a known product.** Where enough users can and will pay, fees bring in income, and income pays for quality.
+* **Users who can pay.** Where enough users can and will pay, fees bring in income, and income pays for quality.
 * **Prices carry some information.** A monopoly rights system for information, such as we have at present, does have the advantage of allowing differential pricing of information goods, which gives some indication of differences in value.
 
 ## Where it fails

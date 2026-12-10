@@ -1,6 +1,6 @@
 # Funding models: a page per model, with diagrams
 
-Planning: built and live 2026-12-09 (models, areas, guide, redirects). Sources and new text: [provenance](provenance.md). Still open, in Beads: Rufus's review; redirect of the old iMed domain; restyle of the diagrams once the site design is picked.
+Planning: built and live 2026-12-09 (models, areas, guide, redirects) > iMed moved to `/imed`, old domain redirected, 2026-12-10 > Fable review applied 2026-12-10 > closed. Still open, in Beads: Rufus and Theo's review (`openrev-ly4.19`); restyle of the diagrams to the site design (`openrev-ly4.21`). Sources and new text: [provenance](provenance.md). iMed move: [imed-move](imed-move/README.md).
 
 Done when:
 
@@ -8,6 +8,16 @@ Done when:
 - Each area (medicines, software, academic papers, data, content) has a page under `/funding/areas/` showing which models apply, with the medicines page carrying the iMed detail.
 - `/funding` is the full guide: the 2023 outline filled in, linking every model and area page, no "in progress" markers left.
 - The old `notes/` model pages redirect to the new ones.
+
+## Pattern: a page per model
+
+Reuse this shape for any new model or area page.
+
+- **Model page** (`funding/models/<slug>.md`), sections in this order: what it is; who pays whom (the diagram); where it works; where it fails; real examples. Rufus's own text first, bridges only where pieces join.
+- **Area page** (`funding/areas/<slug>.md`): the area's problem, which models apply and how, one diagram of how the money flows today or under the proposal, links to the model pages.
+- **Diagram**: write a JSON spec in `assets/funding/models/<name>.json` (boxes with a role, arrows typed money, good or rule), copy an existing one for the fields, then run `python3 projects/2026-funding-models/diagrams/build.py` to write the SVG beside it. Solid arrow = money, dashed = the good, dotted = a rule. Colours live only in the script's `PALETTE`.
+- **Images**: host them under `assets/`, never hot-link.
+- **Review**: a Fable-model critique of new pages before calling them done, aimed at bland bridging text, overclaims and broken links.
 
 ## SCQ
 

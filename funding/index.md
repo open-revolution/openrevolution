@@ -10,11 +10,11 @@ If you're a social entrepreneur or policymaker and you want to design a sustaina
 
 Why did we create this guide? Because digital goods are needed and we're not good at finding ways to sustainably pay for them, especially for public interest digital goods -- where we care about access.
 
-Costless copying means that once the first copy exists, every other copy is nearly free. Access is limited under monopoly capitalism, whilst innovation is limited in hippiedom (the two poles drawn in [lesson 7 of Diginomics 101](/diginomics/7-access-vs-innovation)). So what can we do? Are we limited to simply finding the best trade-off: a bit more access for a bit more innovation or vice versa? **Or is there a way to get the best of both worlds?** How can we pay for the first copy _and_ have open access?
+Costless copying means that once the first copy exists, every other copy is nearly free. Access is limited under monopoly capitalism, whilst innovation is limited in hippiedom (the two poles drawn in [lesson 7 of Diginomics 101](/diginomics/7-access-vs-innovation)). So what can we do? Are we limited to simply finding the best trade-off: a bit more access for a bit more innovation or vice versa? **Or is there a way to get the best of both worlds?** How can we pay for the first copy _and_ have open access? **Yes, there is.** There are seven ways to pay for the first copy, and six of them leave the good open.
 
 ## What is in this guide
 
-The guide has four parts, and a concrete example runs through it: designing the business model for a database of emissions data. Why emissions data? It is not important in itself; we just want a concrete example.
+The guide has four parts, and a concrete example runs through it: designing the business model for a database of emissions data. Why emissions data? Any database would do; we just want a concrete example.
 
 1. [Why and what](#1-why-and-what): digital goods are different, and the difference matters.
 2. [How](#2-how): the building blocks, the rules for assembling them, and the [seven models](/funding/models) that result, each with its own page and a diagram of who pays whom for what.
@@ -72,7 +72,7 @@ The **business model** is the part of the entity or project which incentivises t
 * **Legal structure**: how the entity is organized and incorporated
 * **Supplier remuneration mechanism**: how suppliers are incentivised to contribute
 
-The [model pages](/funding/models) describe each model with a slightly fuller list from our earlier notes: revenue source, compensation mechanism, governance model and rights framework (open or closed).
+The [model pages](/funding/models) describe each model with four: revenue source (the revenue model here), compensation mechanism (supplier remuneration), governance model (close to legal structure) and rights framework (open or closed).
 
 There are a number of different options for each building block. There are **constraints** on how different building block options can be combined. This limits the number of combinations which are possible, as choices around one building block can limit others.
 
@@ -90,7 +90,7 @@ Different model types can vary across these dimensions. Choosing a model type wi
 
 The diagram below shows the different options available for each building block. We will describe these below. Note that these options are categories and each one can be varied and tweaked in a variety of ways. Our aim here is to give a broad outline and distinguish the main categories from which one begins to assemble a business model. Think of it like a car: you choose the make and model and the broad features and then at the end you choose details like the specific color or trim or whether it has a sunroof or not.
 
-![building blocks](https://user-images.githubusercontent.com/72795023/232063665-80cbe3c0-5a21-42e4-95d5-e59258f869eb.svg)
+![Building blocks: the options for revenue model, supplier remuneration and legal structure](/assets/funding/building-blocks/building-blocks.svg)
 
 #### Revenue model
 
@@ -101,7 +101,7 @@ This building block determines how the business model earns the revenue to suppo
     * **_Unconditional_**: Simply given upfront with no strings attached (beyond perhaps delivering some output). Examples include “unrestricted funding” in the philanthropy sector, or things like open ended research/PhD funding.
 * **User fees**: revenue comes exclusively from fees charged to users in exchange for access.
 * **Complementary goods/services**: while the core goods are provided for free, revenue is made from selling other goods and services which people may want alongside the free one. These can be of two types:
-    * **_Direct_**: firms will sell goods/services directly to the users of their free product e.g. giving away free razor blades and selling razors, or creating an open source database with a paid SaaS/API offering.
+    * **_Direct_**: firms will sell goods/services directly to the users of their free product e.g. giving away free razors and selling the blades, or creating an open source database with a paid SaaS/API offering.
     * **_Indirect_**: firms can sell things like advertising opportunities on their free product, which become more desirable to buy the more free users there are. Google and Facebook are obvious examples.
 * **No revenue**: this is rarely seen, but some Open Source projects will have no revenue model at all.
 
@@ -201,8 +201,8 @@ Two questions sit under every paid model, and each has a range of answers.
 The full version, with three decision trees, is on its own page: [how to choose a funding model](/funding/choosing#how-to-choose). In outline:
 
 * **What key factors about your situation to consider.** How much access matters. Who has money and a reason to pay: users, a public body, an industry that depends on the resource. How many suppliers there are, and how far you can know in advance what you need from them. What it costs to keep the good up to date and to check its quality.
-* **What features do you care about.** If you want the good fully open, there can be no user fees of any kind: that rules out monopoly rights and leaves six. If you want suppliers paid in proportion to the value of what they supply, without a committee choosing, that points to remuneration rights. If suppliers are few and the need is clear, grants, paying suppliers fixed fees, are simpler.
-* **Expect a mix.** Most real models are mixes: one main model, with others added. A mix of streams is safer than reliance on one.
+* **What features do you care about.** If you want the good fully open, there can be no user fees of any kind: that rules out monopoly rights and leaves six. If you want suppliers paid in proportion to the value of what they supply, without a committee choosing, that points to remuneration rights. If suppliers are few and the need is clear, grants are simpler: suppliers are paid fixed fees.
+* **Expect a mix.** Most real models have one main model with others added; several streams are safer than one.
 
 *For the emissions database:* access matters, because the point is that everyone uses the same figures: open. Some of the data already sits with firms, and a regulator can require it: mandating. For the rest, public bodies and the sector that needs the data can pay: grants at the start, paying suppliers fixed fees, when there are few suppliers and little use to measure, and remuneration rights later, when there are many datasets from many suppliers and downloads to count. Services built around the data can add a complementary stream. This walk through the trees is set out on the [choosing page](/funding/choosing#two-walks-through-the-trees).
 
@@ -216,7 +216,7 @@ The same question has to be answered area by area. These are the ones we have wo
 * **[Data](/funding/areas/data):** public data paid for by government and updaters and free to users; incentives for data shared between many parties.
 * **[Content: music, film and news](/funding/areas/content):** a small levy shared out among creators by use.
 
-All five are on one page at [funding open, area by area](/funding/areas).
+Compare the five side by side: [funding open, area by area](/funding/areas).
 
 ## Further reading
 

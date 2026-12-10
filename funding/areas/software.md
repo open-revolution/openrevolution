@@ -70,7 +70,7 @@ Government cannot buy software like it buys office furniture or procures the bui
 - **Recognize and reward open source in IT procurement.** Give open source explicit recognition and beneficial treatment in procurement. Specifically, introduce into government tenders: either an explicit requirement for an open source solution or a significant points value for open source in the scoring for solutions (more than 30% of the points on offer).
 - **Open Offsets: establish target levels of open source financing combined with an "offsets" style scheme to discharge these obligations.** Participants, who could include government, philanthropists and private sector, take on a target such as 20% of all IT spending. They discharge it either through direct spending such as procurement or sponsorship or via purchase of open source "offsets". Administrators of the open offset fund distribute the funds to relevant open source projects and communities in a transparent manner, likely using some combination of expert advice, community voting and value generated (this latter based on an estimate of the usage and value created by given pieces of open software).
 
-Direct public funding happens already: the European Union chose PostgreSQL as a key part of a publicly funded analytics technology project in its Seventh Framework Programme, and that funding paid for new features ([note](/notes/gov-funding-of-open)).
+Direct public funding has happened: the European Union chose PostgreSQL as a key part of a publicly funded analytics technology project in its Seventh Framework Programme (2007-13), and that funding paid for new features ([note](/notes/gov-funding-of-open)).
 
 ## Which models apply
 
@@ -78,7 +78,7 @@ Direct public funding happens already: the European Union chose PostgreSQL as a 
 |---|---|
 | [Monopoly rights](/funding/models/monopoly-rights) | Proprietary licences and subscriptions; the closed platforms. Pays well, at the price of lock-in and monopoly. |
 | [Complementary goods](/funding/models/complementary-goods) | The classic open source model: services, hosting, add-ons. Fries and ketchup. |
-| [Commons-based peer production](/funding/models/commons-based-peer-production) | Volunteer projects, with share-alike licences to keep the work open: GNU/Linux and many small open software projects. |
+| [Commons-based peer production](/funding/models/commons-based-peer-production) | Volunteer projects, with share-alike licences to keep the work open: GNU/Linux in its early years, Debian and many small open software projects. |
 | [Grants](/funding/models/grants) | Farsighted funding by the state, as with the Internet; EU funding of PostgreSQL. |
 | [Mandating](/funding/models/mandating) | Requiring open source in government tenders; forcing a monopolist to open its interfaces or its order book. |
 | [Remuneration rights](/funding/models/remuneration-rights) | The proposal for software, protocols and platforms: a common payment, shared out by use. Open Offsets is a small-scale relative. |
@@ -94,4 +94,4 @@ Direct public funding happens already: the European Union chose PostgreSQL as a 
 
 ---
 
-*This page is stitched from [Platformnomics](/platformnomics), [Remuneration Rights](/remuneration-rights), the book, the notes linked above and the 2016 paper on open source software and government. The headings, the table and the linking sentences are new.*
+*This page is stitched from [Platformnomics](/platformnomics), [Remuneration Rights](/remuneration-rights), the book, the notes linked above and the 2016 paper on open source software and government. The headings, the table and the linking sentences are new. Figures and examples date from 2016-18.*

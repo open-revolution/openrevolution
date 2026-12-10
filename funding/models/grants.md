@@ -40,7 +40,7 @@ The funder need not be the state. Until the mid 18th century many writers and co
 Traditional state funding of academic research pays for effort, not specific results. It allows researchers to determine their avenues of study partially or entirely for themselves and does not condition remuneration on achieving stated goals. It is particularly useful for funding basic research, which can be very long-term indeed, and high-risk research, which may be worthwhile even though it produces negative results. The results are unpredictable, and very hard to quantify, but can be spectacular, and have included many of the great achievements of every academic discipline.
 
 * **Early-stage and exploratory work.** Grants are the most suitable mechanisms for early stage research, as information remains open for others to build upon and funding is not tied to specific outcomes, allowing exploratory work.
-* **Market failures and upfront costs.** Grants are beneficial in addressing market failures and upfront costs: they pay before there is anything to sell.
+* **Upfront costs.** Grants pay before there is anything to sell, which is what a market failure needs.
 * **It is uncontroversial.** Even strong opponents of the current system agree that grants should continue to operate as a funding mechanism.
 
 ## Where it fails
@@ -53,10 +53,10 @@ Traditional state funding of academic research pays for effort, not specific res
 
 ## Examples
 
-* **University research:** close to half of all medical R&D in the United States is funded directly by taxpayers.
+* **Medical research:** in the United States between a fifth and two fifths of all medical R&D is paid for by government and non-profits, including most basic research.
 * **The internet:** its early development was paid for by public research funding. See [The Internet](/book/the-internet).
 * **The Human Genome Project:** public and philanthropic money kept the genome open. See [The Secret of Life](/book/the-secret-of-life).
-* **The BBC:** paid for by a licence fee from all who watch television.
+* **The BBC:** paid for by a licence fee from all who watch television. Publicly funded, though its programmes are not open.
 * **Open source software:** PostgreSQL features paid for through the European Union's Seventh Framework Programme. See the note on [government funding of open](/notes/gov-funding-of-open).
 
 By area: [Academic papers](/funding/areas/academic-papers): grants already pay for most research, and the question is whether the results are open; [Medicines](/funding/areas/medicines): grants for basic research alongside remuneration rights for new treatments; [Data](/funding/areas/data) and [software](/funding/areas/software): public funding of shared infrastructure.

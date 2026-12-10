@@ -37,7 +37,7 @@ Different model types can vary across these dimensions. Choosing a model type wi
 The diagram below shows the different options available for each building block. We will describe these below. Note that these options are categories and each one can be varied and tweaked in a variety of ways. Our aim here is to give a broad outline and distinguish the main categories from which one begins to assemble a business model. Think of it like a car: you choose the make and model and the broad features and then at the end you choose details like the specific color or trim or whether it has a sunroof or not.
 
 
-![building blocks](https://user-images.githubusercontent.com/72795023/232063665-80cbe3c0-5a21-42e4-95d5-e59258f869eb.svg)
+![building blocks](/assets/funding/building-blocks/building-blocks.svg)
 
 
 
@@ -50,7 +50,7 @@ This building block determines how the business model earns the revenue to suppo
     * **_Unconditional_**: Simply given upfront with no strings attached (beyond perhaps delivering some output). Examples include “unrestricted funding” in the philanthropy sector, or things like open ended research/PhD funding. 
 * **User fees**: revenue comes exclusively from fees charged to users in exchange for access.
 * **Complementary goods/services**: while the core goods are provided for free, revenue is made from selling other goods and services which people may want alongside the free one. These can be of two types:
-    * **_Direct_**: firms will sell goods/services directly to the users of their free product e.g. giving away free razor blades and selling razors, or creating an open source database with a paid SaaS/API offering.
+    * **_Direct_**: firms will sell goods/services directly to the users of their free product e.g. giving away free razors and selling the blades, or creating an open source database with a paid SaaS/API offering.
     * **_Indirect_**: firms can sell things like advertising opportunities on their free product, which become more desirable to buy the more free users there are. Google and Facebook are obvious examples.
 * **No revenue**: this is rarely seen, but some Open Source projects will have no revenue model at all.
 

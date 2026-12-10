@@ -76,7 +76,7 @@ Proposals:
 * **Health Impact Fund:** the proposal of Aidan Hollis and Thomas Pogge to pay for new medicines according to their measured health impact.
 * **Medical Innovation Prize Fund:** a bill put to the US Senate by Bernie Sanders, most recently in 2017, to replace drug patents' monopoly with payments from a fund.
 
-By area: [medicines](/funding/areas/medicines) (payment by health impact, in place of patents), [content](/funding/areas/content) (music and film paid by plays), [software](/funding/areas/software) and [data](/funding/areas/data) (payment by use).
+By area: [Medicines](/funding/areas/medicines): payment by health impact, in place of patents; [Content](/funding/areas/content): music and film paid by plays; [Software](/funding/areas/software) and [data](/funding/areas/data): payment by use.
 
 ## Read more
 
