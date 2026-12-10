@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 542" width="100%" role="img" aria-label="Decision tree 1: start here" font-size="15" style="font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif; max-width: 480px; height: auto">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 542" width="100%" role="img" aria-label="Decision tree 1: start here" font-size="15" style="font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif; max-width: 480px; min-width: 0; height: auto">
 <defs><marker id="arrow-choose-start" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="var(--or-ink, #1c1b19)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <text x="14" y="35" fill="var(--or-ink, #1c1b19)" font-weight="700">Is it acceptable to charge users for access,</text>
 <text x="14" y="55" fill="var(--or-ink, #1c1b19)" font-weight="700">knowing some will go without?</text>

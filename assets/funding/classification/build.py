@@ -48,7 +48,7 @@ def svg(name, height, body, title, inline):
               f'<path d="M1,1 L9,5 L1,9" {LINE}/></marker></defs>')
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {height}" width="100%" role="img" aria-label="{escape(title)}" '
-        f'font-size="{FS}" style="font-family: {escape(font)}; max-width: {W}px; height: auto">\n'
+        f'font-size="{FS}" style="font-family: {escape(font)}; max-width: {W}px; min-width: 0; height: auto">\n'
         f'{marker}\n{body}\n</svg>'
     )
 
