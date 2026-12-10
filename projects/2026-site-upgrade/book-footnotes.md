@@ -89,3 +89,7 @@ Spotted while listing claims, from memory only. Each is a row in the claims log 
 ## Independent fact-check (10 Dec 2026)
 
 A separate agent rechecked 20 footnotes from scratch against the sources: 16 correct, 4 with minor errors (a publisher's name, a paraphrase of an IFPI figure, a settlement detail, "statement" for "affidavit"), none wrong; every quotation was word for word. The four are fixed. It also found footnotes whose source is narrower than the sentence it sits on (`c280` NIH funding, `c254` the broadcasting treaty and Jamie Love's part in it, `c319` open access in biomedicine, `c144` YouTube's payments, `c087` ARPA's budget): these are for Rufus to review alongside [book-text-review.md](book-text-review.md).
+
+## Published (10 Dec 2026)
+
+Rufus said to publish. The footnoted chapters, and the PDF and ePub with notes at `/media/open-revolution.pdf` and `.epub`, are live from `main`. Three things changed in `make-web.py` and `custom.css` on the way: dollar signs are escaped in the web pages (the site sets text between two dollar signs as maths); notes are numbered 1 to n per chapter in the web pages, because the margin-note styles are keyed on numeric footnote ids (the book source keeps its named labels); and each margin note now sits below the one before it when they would otherwise overlap. Still open: Rufus's review of `book-text-review.md`, and pushing the `footnotes` branch of the book repo.
