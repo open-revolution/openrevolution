@@ -110,8 +110,18 @@ All agreed with Rufus in session, then shipped to `main`.
 - **Working notes** carry an open ring and the words "Working note" above the title, keyed in CSS on the page address (`/notes/`).
 - Baskervville is loaded at 400 to 700 so bold in display type is a real bold.
 
-## Open after this build
+## Finished on 2026-12-10 and 11
 
-- **Working-note marker on note pages.** News posts and notes share one template, so CSS cannot tell them apart. The Library list marks notes with the open ring; the note pages themselves need a class or a front-matter-driven hook from whoever owns `notes/**`.
-- **Funding-model and area diagrams** are image files with their own palette (white ground, orange and blue lines, small tracked capitals). They sit on the paper through `mix-blend-mode: multiply`, but should be regenerated in the shared diagram style above: ink `#1a1814`, yellow `#f8d858` for the one emphasis fill, red `#b3311f` for closed or cost, Jost for labels, sentence case.
-- **Home card title** still reads "Funding the Commons" though the section is now "How to fund open". Wording, so left for Rufus.
+- **Navigation**: "Funding models" opens a menu of its six parts (`nav.links` in `config.json`; menu styled at the end of `custom.css`).
+- **Cover C** has a back and a spine as a drawing (`cover/wrap-c.jpg`): the question and "Forget everything…" on the yellow block, then four endorsements, Cory Doctorow's first. Rufus: several quotes on a back cover give credibility.
+- **About** has a section "Where this work comes from", in Rufus's words.
+- **Home page**: no highlight on "open world", no eyebrow, endorsements stay where they are.
+
+## Working pages (Claude artifacts, private to Rufus)
+
+- Home and book page drafts: https://claude.ai/artifact/9PkmLdQhb9HFCmHkBeVVr1
+- Cover directions, and C with back and spine: https://claude.ai/artifact/4qbTaBW3wTwW4oU3ei8gmd (source kept here as `cover/cover.html`)
+
+## Still open
+
+- **Print-ready cover file** (bleed, exact spine width, barcode): only needed if print copies are made, and needs the printer's specification.
