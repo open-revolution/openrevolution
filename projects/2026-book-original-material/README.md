@@ -4,7 +4,7 @@
 
 Status: brief signed off 2026-12-10 by Rufus ("the done when seems good... good to go on"). Plan: not yet agreed.
 
-Planning: brief (signed off 2026-12-10) > advice and plan (next)
+Planning: brief (signed off 2026-12-10) > advice ([advice.md](advice.md), 2026-12-10, awaiting Rufus's decision) > next actions
 
 Done when:
 
@@ -87,10 +87,10 @@ Not in the book, and reads as finished or close:
 | Android, Linux and open software | 7.8k | Case study: Unix, GNU, Linux, Android | Fill 8 missing citations; market figures are from 2017 |
 | Open clinical trials | 6.9k (short version 2.3k) | Case study: TGN1412, Vioxx, trial registries | Sources for figures and for claims about named companies; the law described is pre-2014 |
 | The wizard and three dukes | 2.5k | Fairy-tale parable of the copying box | Light |
-| Epilogue | 1.6k | Personal reflection on technology outpacing wisdom | Light; a longer draft ("Four Areas") sits in the cutting-room floor |
+| Epilogue | 1.6k | Personal reflection on technology outpacing wisdom | Already posted on rufuspollock.com in April 2019 ("Children playing with sharp knives"), so a cross-post; a longer draft ("Four Areas") sits in the cutting-room floor |
 | The information age | 3.3k | Scene-setter: Moocall, Foxconn, the robber barons | Light; one uncited passage; dated examples |
 | Tyndale: knowledge is power | 2.3k | Printing and control of the Bible | Medium: 6 TODOs and a loose Luther section |
-| Information co-ops | 1.4k | Short extract; pairs with the "open offsets" section of The Way Forward | Light |
+| Information co-ops | 1.4k | Short extract; pairs with the "open offsets" section of The Way Forward | Already on this site (`news/information-coops.md`, 2017): nothing to do |
 | Lawyers, doctors and engineers | 1.4k | Professions as existing open commons | Light |
 
 Not in the book, but needs real work:
