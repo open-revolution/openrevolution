@@ -6,6 +6,7 @@ Essays, talks, cases and working notes on the open information society and the e
 
 ## Essays
 
+* [The Magical Apple Tree: the digital economy as a fairy tale](/magical-apple-tree)
 * [Platformnomics: Platforms, Platform Monopolies & How to Fix Them](/platformnomics)
 * [Remuneration Rights](/remuneration-rights)
 * [Kronos Effect](/kronos-effect)
@@ -13,6 +14,7 @@ Essays, talks, cases and working notes on the open information society and the e
 * [The Open Revolution: the vital struggle of open vs closed, free vs unfree](/news/2018-06-12-the-open-revolution-vital-struggle-of-open-vs-closed) (2018)
 * [The Monopolists are Happy](/news/2018-07-04-the-monopolists-are-happy) (2018)
 * [Intellectual property as theft](/news/2018-06-21-intellectual-property-as-theft) (2018)
+* [The Wizard and the Three Dukes: a fairy tale about sharing and magic](/news/the-wizard-and-the-three-dukes) (2016, from the original manuscript)
 * [Information and Platform Coops: Collective Funding of Information Goods from Software to Platforms to Medicines](/news/information-coops) (2017)
 * [Matrix and Element: a case study of funding an open protocol for real time chat](/news/matrix-new-vector-real-time-chat-open-decentralized) (2021)
 * [From Open Revolution to Diginomics: a major evolution of the project is underway](/news/open-revolution-to-diginomics) (2023)

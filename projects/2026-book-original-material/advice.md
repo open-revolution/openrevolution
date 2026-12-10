@@ -1,12 +1,12 @@
 # Advice: what to do with the original manuscript
 
-Date: 2026-12-10. Status: advice for Rufus to decide on; nothing here is agreed or done. Based on a close read of the main candidates (Android, clinical trials long and short, the wizard tale, the epilogue, the closed-world chapter), the TEDx transcript and Diginomics lessons 4 to 7, with a second independent read. Facts flagged below as wrong are from memory and need checking before anything is edited.
+Date: 2026-12-10. Status: the staged plan was agreed by Rufus on 2026-12-10, with the changes recorded under Decisions in [README.md](README.md): pieces are backdated to when written, the wizard tale goes out as a blog post, no permission is needed for the lesson text, and a second edition (with a section on AI) is a possibility for later. Based on a close read of the main candidates (Android, clinical trials long and short, the wizard tale, the epilogue, the closed-world chapter), the TEDx transcript and Diginomics lessons 4 to 7, with a second independent read. Facts flagged below as wrong are from memory and need checking before anything is edited.
 
 ## Recommendation
 
 1. **No extended edition made by stitching the old chapters in.** Publish a small, capped set of pieces in the Library under one label, "From the original manuscript", and mark everything else hold or leave so this closes.
 2. **One change to the book: the apple orchard parable as a new, dated preface.** It goes in at the single rebuild after the footnotes pass, so the 2018 chapters are not touched.
-3. **A real second edition is a separate decision for after launch.** It would mean new writing (the orchard as the opening, a Linux chapter, something on AI), not offcuts.
+3. **A real second edition is a separate decision for after the new site's launch (target: end of January 2027).** It would mean new writing (the orchard as the opening, a Linux chapter, something on AI), not offcuts.
 
 ## Why not weave the case studies in
 
@@ -19,7 +19,7 @@ Date: 2026-12-10. Status: advice for Rufus to decide on; nothing here is agreed 
 ## The apple orchard in the book
 
 - A preface of about 900 words, before the Prologue: "Preface, 2027: The magical apple tree".
-- Base it on the TEDx telling: Rufus's voice alone and close to the book's register. Take the fuller plot from Diginomics lessons 4 and 5 (the seeds spread; Mr Gates removes the cores). Those lessons are co-written with Theo Cox, so his OK is needed for anything lifted.
+- Base it on the TEDx telling: Rufus's voice alone and close to the book's register. Take the fuller plot from Diginomics lessons 4 and 5 (the seeds spread; Mr Gates removes the cores).
 - The third act, the village paying for the seed so that everyone can plant it, exists only as a teaser in lesson 7. It needs two or three new sentences from Rufus. The Orsino ending of the wizard tale is his own model for it.
 - The wizard tale and the orchard are the same three-act argument. Only one belongs in the book; both can be on the site.
 

@@ -2,9 +2,9 @@
 
 **In brief.** The Open Revolution (2018) is a cut-down version of a much longer manuscript, and most of what was cut has never been published: about 38,000 words that would be new to readers of the book and are close to finished, among them three whole case studies. The best short telling of the book's argument, the apple orchard parable from the 2018 TEDx talk, is not in the book either. This project decides what becomes of all that: which pieces are published on openrevolution.net, whether there is a longer or revised edition of the book, and in what order. Nothing is published, edited or moved until a plan is agreed.
 
-Status: brief signed off 2026-12-10 by Rufus ("the done when seems good... good to go on"). Plan: not yet agreed.
+Status: brief signed off 2026-12-10 by Rufus. Staged plan agreed the same day (see Decisions).
 
-Planning: brief (signed off 2026-12-10) > advice ([advice.md](advice.md), 2026-12-10, awaiting Rufus's decision) > next actions
+Planning: brief (signed off 2026-12-10) > advice ([advice.md](advice.md), 2026-12-10; staged plan agreed by Rufus) > next actions in Beads under `openrev-ly4.13` > done 2026-12-10
 
 Done when:
 
@@ -12,6 +12,16 @@ Done when:
 - The pieces chosen for publishing can be read on openrevolution.net, each showing when it was written and when it was first published.
 - There is a decision on a longer edition of the book: yes with an agreed contents list, or no with the reason written down.
 - The 2018 text and the footnotes work on it are not disturbed along the way: the current book stays readable and downloadable as it is until Rufus says otherwise.
+
+## Decisions (Rufus, 2026-12-10)
+
+- The staged plan in [advice.md](advice.md) goes ahead: pieces in the Library, no edition stitched from the old chapters.
+- A second or slightly extended edition is a possibility for later, not a commitment. If it happens it should add a section on AI, where the argument is much the same, and the apple tree tale.
+- Dates: pieces are backdated to when they were written, with a line under the title saying they were written for the original manuscript and when they were first published here.
+- The Wizard and the Three Dukes is the weaker tale: publish it as a blog post. The apple tree tale is the one to feature, told with the witch coming to the village, Mr Gates buying the seed, and the village that could have bought it.
+- The Diginomics lesson text is Rufus's own, written largely with a collaborator who has agreed to its use; no one else's permission is needed.
+- Correcting errors of fact in the old drafts is fine.
+- Keep Rufus's review time low: do the work, then collect one review list, not a question per piece.
 
 ## SCQ
 
