@@ -59,7 +59,8 @@
     "/.git",
     "/.beads",
     "/.claude",
-    "/.obsidian"
+    "/.obsidian",
+    "/handbook/build-book.py"
   ],
   "redirects": [
     {
@@ -150,6 +151,10 @@
       "from": "/notes/commons-peer-production",
       "to": "/funding/models/commons-based-peer-production",
       "permanent": true
+    },
+    {
+      "from": "/handbook/guide",
+      "to": "/handbook"
     }
   ],
   "logo": "img/dandelion-head.png"

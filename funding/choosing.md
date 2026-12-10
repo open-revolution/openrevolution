@@ -6,7 +6,7 @@ authors: [rufus-pollock, theo-cox]
 
 When it comes to mechanism design, particularly in the context of data, it can be easy to overcomplicate things. This is complex, technical stuff and the solutions should be too, right? Well, not really. As much as shiny new and “innovative” models are alluring, there really aren’t any magic bullets when it comes to incentives. We hope this page can show that there are only so many ways to tackle this problem, and that while they can all be tweaked and varied depending on context any claims to be able to bypass or innovate past these fundamental principles are likely just noise.
 
-This page shows all of those ways on one diagram, and then helps you choose between them. It is part of the guide [How to fund open](/handbook/guide); the words used here are defined in the [terminology](/funding/terminology).
+This page shows all of those ways on one diagram, and then helps you choose between them. It is part of the handbook [How to fund your information good](/handbook); the words used here are defined in the [terminology](/funding/terminology).
 
 ## All the models on one diagram
 
@@ -214,7 +214,7 @@ The options can be mixed together, and most real models are mixes. The trees giv
 
 **Medicines.** Access matters: charging the profit maximizing price means people go without. So the good, the knowledge of how to make the drug, must be open. Who can pay? Governments already do, through what they spend on drugs. Tree 2: for one defined result, for example a new vaccine for HIV or a new drug for Hepatitis C, a prize. For the continuing stream of new medicines, where health impact can be measured, remuneration rights: innovators are paid from a dedicated fund, for example in proportion to the number of lives saved by their innovation relative to all other innovations covered by the fund. Basic research stays with grants. More in [Openness: The Best Medicine](/book/the-best-medicine).
 
-**A database of emissions data**, the worked example of [the guide](/handbook/guide). Access matters, because the point is that everyone uses the same figures: open. Some of the data already sits with firms, and a regulator can require it: mandating. For the rest, who can pay? Public bodies, and the sector that needs the data. Tree 2: at the start it is one defined result, a first set of datasets from suppliers the funder knows, so grants and fixed fees. Later it is a stream, with many datasets from many suppliers and downloads to count: remuneration rights. Services built around the data can add a complementary stream.
+**A database of emissions data**, the [worked example](/handbook/worked-example-emissions-database) of the handbook. Access matters, because the point is that everyone uses the same figures: open. Some of the data already sits with firms, and a regulator can require it: mandating. For the rest, who can pay? Public bodies, and the sector that needs the data. Tree 2: at the start it is one defined result, a first set of datasets from suppliers the funder knows, so grants and fixed fees. Later it is a stream, with many datasets from many suppliers and downloads to count: remuneration rights. Services built around the data can add a complementary stream.
 
 ## What else to weigh
 

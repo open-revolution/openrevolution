@@ -4,7 +4,7 @@ description: "The words we use when designing funding models for digital goods: 
 authors: [rufus-pollock, theo-cox]
 ---
 
-When discussing what we are doing, especially the design of "models", it helps to have a clear set of terminology so that we and others don't get confused (for example: what is a model?). This page is that set. It belongs to the guide [How to fund open](/handbook/guide).
+When discussing what we are doing, especially the design of "models", it helps to have a clear set of terminology so that we and others don't get confused (for example: what is a model?). This page is that set. It belongs to the handbook [How to fund your information good](/handbook).
 
 This is a guide for **designers** of **business models** for **digital goods**. It shows how business models are composed of building **blocks** which can be assembled under **constraints** to make a limited number of business model **types**. Learning these types -- and the list of blocks and the rules for assembly -- allow you to rapidly design business models that are **successful** for your chosen **outcomes**.
 
@@ -66,7 +66,7 @@ The **business model** is the part of the entity or project which incentivises t
 * **Legal structure**: how the entity is organized and incorporated
 * **Supplier remuneration mechanism**: how suppliers are incentivised to contribute
 
-There are a number of different options for each building block; they are set out in [the guide](/handbook/guide#outlining-building-blocks). We prefer building blocks to "ingredients".
+There are a number of different options for each building block; they are set out in [the handbook](/handbook/building-blocks#outlining-building-blocks). We prefer building blocks to "ingredients".
 
 There are **constraints** on how different building block options can be combined. This limits the number of combinations which are possible, as choices around one building block can limit others. The two most obvious ones:
 

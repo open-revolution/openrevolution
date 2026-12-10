@@ -79,6 +79,7 @@ Each has a page with a diagram of who pays whom for what, where it works, where 
 ## Going further
 
 * [How to choose a funding model](/funding/choosing): the decision trees, mixing models and the comparison table.
-* [The building blocks](/handbook/guide#2-how) that the seven models are made of, in the long guide.
+* [The building blocks](/handbook/building-blocks) that the seven models are made of, in the handbook.
+* [Why there are only these models](/funding/why-only-these-models): an attempt at a proof, from four choices.
 * [Terminology](/funding/terminology), with the same model under its many names.
 * [Diginomics 101](/diginomics): why digital goods are different in the first place.

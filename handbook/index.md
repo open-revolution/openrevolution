@@ -179,15 +179,31 @@ The seven models themselves, on one map that holds for a single good and for a w
 
 Business models are composed of **building blocks** which can be assembled under **constraints** to make a **limited number of business model types**. Learning these types–and the list of blocks and the rules for assembly–allow you to rapidly design business models that are successful for chosen outcomes.
 
-1. **[Why digital goods are different](/handbook/guide#1-why-and-what).** Costless copying means that once the first copy exists, every other copy is nearly free. The question is who pays for the first copy.
-2. **[The building blocks](/handbook/guide#2-how).** Revenue model, legal structure and supplier remuneration mechanism, the options for each, and the constraints on combining them.
-3. **[The seven models](/funding/models).** Each with a diagram of who pays whom for what, where it works, where it fails and real examples.
-4. **[How to choose](/funding/choosing).** All seven on one tree, three decision trees, mixes, and two walks through the trees.
-5. **[What else to weigh](/handbook/guide#3-evaluation).** Access, quality and profitability, and what you are optimizing for.
-6. **[Terminology](/funding/terminology).** Model, building block, constraint, type, feature, outcome, and the parts of the digital good ecosystem.
+1. **[Why digital goods are different](/handbook/why-digital-goods-are-different).** Costless copying means that once the first copy exists, every other copy is nearly free. The question is who pays for the first copy.
+2. **[What are you trying to do?](/handbook/what-are-you-trying-to-do)** Increasing social welfare or making money, and what that means for access, quality and profitability.
+3. **[The building blocks](/handbook/building-blocks).** Revenue model, legal structure and supplier remuneration mechanism, the options for each, and the constraints on combining them.
+4. **[The seven models](/handbook/the-seven-models).** The types that result, each with a page: a diagram of who pays whom for what, where it works, where it fails and real examples.
+5. **[How to choose](/handbook/how-to-choose).** The flowchart, the key factors about your situation, and what else to weigh.
+6. **[A worked example](/handbook/worked-example-emissions-database).** A database of emissions data, from "it is a digital good like any other" to a mix of models.
 
-Chapters 1, 2 and 5 are parts of one long page, the guide [How to fund open: paying for the first copy](/handbook/guide), which you can also read straight through.
+The whole handbook to read offline: [PDF](/assets/handbook/how-to-fund-your-information-good.pdf) or [EPUB](/assets/handbook/how-to-fund-your-information-good.epub).
+
+Reference: [terminology](/funding/terminology) (model, building block, constraint, type, feature, outcome, and the parts of the digital good ecosystem); [the decision trees in full](/funding/choosing); and an appendix, [why there are only these models](/funding/why-only-these-models).
 
 ## Background
 
 Digital goods have different rules to "normal" (physical) goods. If you have not done so yet, take the seven short lessons of [Diginomics 101](/diginomics) first. For platforms, see [Platformnomics](/platformnomics).
+
+## Further reading
+
+* [Remuneration Rights](/remuneration-rights): the full paper on paying creators in proportion to use, in place of monopoly rights.
+* [Making an Open World](/book/making-an-open-world): the book's chapter on how remuneration rights would work.
+* [Mechanism design and baking bread](/notes/mechanisms-bread) and its [background](/notes/background-bread).
+* [All our previous analyses of model types](/notes/summary-past-work) and [a starting point for comparing them](/notes/comparing-models).
+* [Could we fund information goods via open business models? Probably not](/notes/could-we-fund-information-goods-via-open-business-models-probably-not).
+* [Is funding only by open business models feasible?](/notes/is-funding-only-by-open-business-models-feasible)
+* [Our report on mechanism design for environmental data sharing](https://labs.lifeitself.org/writing/incentives).
+
+---
+
+*This handbook follows the outline in our working plan of 2023. The text on building blocks, constraints, outcomes and comparing the models (chapters 2, 3 and 5) is as written then; chapter 1 is stitched from [Why diginomics](/notes/why-diginomics); the flowchart, the chooser, the emissions-data notes and the outline of how to choose were added in 2026.*

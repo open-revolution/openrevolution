@@ -10,7 +10,7 @@ authors: [rufus-pollock, theo-cox]
 
 ## How data is funded today
 
-Data shares the features of all digital goods set out in [the guide](/handbook/guide#data-is-different): costless copying and significant fixed costs of "quality production". And more than most it depends on aggregation: data is usually valuable aggregated and there can be thousands or even millions of "suppliers" (think of OpenStreetMap or carbon emissions in consumer goods).
+Data shares the features of all digital goods set out in [the handbook](/handbook/why-digital-goods-are-different#data-is-different): costless copying and significant fixed costs of "quality production". And more than most it depends on aggregation: data is usually valuable aggregated and there can be thousands or even millions of "suppliers" (think of OpenStreetMap or carbon emissions in consumer goods).
 
 Any information holder can be seen as having two sides to their operation: the input (write/update) and the output (read/use) side. For example, a registrar of companies must collect the data for its register (input/write) and then may supply this information to third parties (output/read). So a policy-maker seeking to fund the production and maintenance of a dataset has three possible options (not mutually exclusive):
 

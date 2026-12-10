@@ -16,7 +16,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 ROOT = HERE.parents[2]
-PAGES = [ROOT / "funding" / "choosing.md", ROOT / "funding" / "terminology.md", ROOT / "handbook" / "index.md", ROOT / "funding" / "index.md"]
+PAGES = [ROOT / "funding" / "choosing.md", ROOT / "funding" / "terminology.md", ROOT / "handbook" / "index.md", ROOT / "funding" / "index.md", ROOT / "handbook" / "how-to-choose.md"]
 W = 480
 FS = 15
 SMALL = 14

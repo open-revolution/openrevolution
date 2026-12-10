@@ -22,7 +22,7 @@ authors: [rufus-pollock, theo-cox]
 
 Mandating/regulation means incentivizing sharing by making withholding costly, either through regulation or making sharing a condition of trade.
 
-In the terms of the [building blocks](/handbook/guide#building-blocks-constraints-and-model-types), suppliers are unpaid and their contribution is **compulsory**: suppliers have to contribute due to regulation or other mandates. There is no revenue model: those who hold the information bear the cost of sharing it.
+In the terms of the [building blocks](/handbook/building-blocks), suppliers are unpaid and their contribution is **compulsory**: suppliers have to contribute due to regulation or other mandates. There is no revenue model: those who hold the information bear the cost of sharing it.
 
 Mandates come in three forms:
 
