@@ -7,7 +7,7 @@ authors:
 
 In March 2018, when the scandal broke around the political consulting firm Cambridge Analytica and Facebook, the *Guardian* in London quoted a former director of the consultancy:
 
-> Corporations like Google, Facebook, Amazon, all of these large companies, are making tens or hundreds of billions of dollars [from] monetising people's data ... I've been telling companies and governments for years that data is probably your most valuable asset. Individuals should be able to monetise their own data -- that's their own human value, not to be exploited.
+> Corporations like Google, Facebook, Amazon, all of these large companies, are making tens or hundreds of billions of dollars [from] monetising people's data ... I've been telling companies and governments for years that data is probably your most valuable asset. Individuals should be able to monetise their own data -- that's their own human value, not to be exploited.[^c002]
 
 Other commentators agreed: the problem with these internet giants is their control of our personal data. But this diagnosis is fundamentally mistaken, and, just as in medicine, misdiagnosis matters.
 
@@ -59,4 +59,6 @@ Here's how.
 
 [Contents](/book) · [An Open World](/book/an-open-world) →
 
-[^whatsapp]: “Facebook's $22 Billion WhatsApp Deal Buys $10 Million in Sales”, *Bloomberg*, 28 October 2014: “The social network paid $22 billion for a startup that generated $10.2 million in revenue last year.” https://www.bloomberg.com/news/articles/2014-10-28/facebook-s-22-billion-whatsapp-deal-buys-10-million-in-sales. See also https://www.theverge.com/2014/10/28/7085905/facebooks-prized-acquisition-whatsapp-lost-140-million-last-year (both last checked 15 May 2018).
+[^c002]: Brittany Kaiser, formerly business development director at Cambridge Analytica, quoted in Paul Lewis and Paul Hilder, “Former Cambridge Analytica exec says she wants lies to stop”, *Guardian*, 23 March 2018, https://www.theguardian.com/uk-news/2018/mar/23/former-cambridge-analytica-executive-brittany-kaiser-wants-to-stop-lies.
+
+[^whatsapp]: Sarah Frier, “Facebook $22 Billion WhatsApp Deal Buys $10 Million in Sales”, *Bloomberg*, 28 October 2014: “The social network paid $22 billion for a startup that generated $10.2 million in revenue last year.” https://www.bloomberg.com/news/articles/2014-10-28/facebook-s-22-billion-whatsapp-deal-buys-10-million-in-sales. See also https://www.theverge.com/2014/10/28/7085905/facebooks-prized-acquisition-whatsapp-lost-140-million-last-year.

@@ -6,7 +6,7 @@ created: '2026-12-10'
 
 # Book footnotes — inventory and plan
 
-Task: Beads `openrev-ly4.24`. Status: plan agreed (10 Dec 2026); draft notes transferred; research under way.
+Task: Beads `openrev-ly4.24`. Status (10 Dec 2026): 105 footnotes in the book source and in all three editions built from it. All 110 high-priority claims researched. Waiting on Rufus: review of [points where sources differ from the text](book-text-review.md), and OK to publish.
 
 ## What exists
 
@@ -56,11 +56,19 @@ Rufus's Zotero has a collection "open revolution" (58 items: Sulston and Ferry, 
 - Web: `make web SITE=<site repo>`.
 - The ePub template `v2/epub/pandoc-epub-template.html` is not committed in the book repo (it is one of Rufus's untracked files), so the ePub build only works on this machine until it is.
 
-## Claims log
+## Claims log and results
 
-[book-claims-log.csv](book-claims-log.csv): 334 checkable claims in book order (110 high priority, 151 medium, 73 low). 77 already have a source in a book note, a draft note or `footnotes.md`; 257 have none. Sources and "checked" are filled in during the research step.
+[book-claims-log.csv](book-claims-log.csv): 334 checkable claims in book order, plus a row for each of the 39 existing footnotes that were checked against their source.
 
-## Possible errors in the text (not yet verified; changes need Rufus's OK)
+- Footnotes in the book: 17 originally, 43 transferred from the drafts and `footnotes.md`, 45 added from research (one more source was appended to an existing note): 105.
+- High-priority claims (110): 53 sourced, 50 where the source differs from the book in some way, 7 with no source found. Another 26 medium-priority quotes and studies were researched too.
+- Existing notes checked: 39; 32 were corrected or filled out (dead links replaced, page ranges, exact quotations, DOIs).
+- Not researched: 109 medium and 61 low-priority claims; 28 claims rest on a draft note that was not rechecked.
+- Every source is from before the book came out (June 2018); nothing had to be marked as an update.
+- "Checked" in the log: `yes` means the fact was read in the source; `partial` means the citation was confirmed but the passage could not be opened (the Guardian, New York Times, Bloomberg and nature.com refuse automated reading).
+- Points where a source differs from the text are listed for review in [book-text-review.md](book-text-review.md). The text has not been changed. For those claims no footnote was added, except where an existing note was corrected to quote its source accurately.
+
+## First list of possible errors (superseded by book-text-review.md)
 
 Spotted while listing claims, from memory only. Each is a row in the claims log and will be checked against sources in the research step.
 
