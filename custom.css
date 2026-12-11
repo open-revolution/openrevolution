@@ -613,3 +613,11 @@ html:has(link[rel="canonical"][href*="/notes/"]:not([href$="/notes/open-world-ma
 .changelog-header, .changelog-entry { display: block; }
 .changelog-entry-meta { position: static; margin: 0 0 0.5rem; font-family: var(--or-label); color: var(--or-muted); }
 .changelog-entry-title { font-family: var(--or-display); font-weight: 400; }
+
+/* Navbar: keep two-word items on one line, arrow beside "Funding models", search shrinks to an icon when space is tight */
+.site-navbar-link { white-space: nowrap; }
+.site-navbar-links-container { gap: 0.25rem 1.15rem; }
+.site-navbar-dropdown { margin-left: 0; }
+.site-navbar-dropdown-trigger { display: inline-flex; align-items: center; gap: 0.2rem; }
+.site-navbar-dropdown-icon { width: 1rem; height: 1rem; flex: none; }
+@media (max-width: 1360px) { .site-navbar-search-container .search-placeholder, .site-navbar-search-container .search-shortcut-hint { display: none; } }
