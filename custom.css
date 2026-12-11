@@ -141,16 +141,16 @@ iframe { max-width: 100%; }
 .list-component--compact .list-component-item { margin: 0.5rem 0; }
 
 /* Library: the marker says what kind of thing each item is */
-#mdxpage :is(h2#essays, h2#talks-interviews-and-reviews, h2#cases) + ul,
+#mdxpage :is(h2#start-here, h2#essays, h2#talks-interviews-and-reviews, h2#cases) + ul,
 #mdxpage h2#notes + p + ul { list-style: none; padding-left: 0; }
-#mdxpage :is(h2#essays, h2#talks-interviews-and-reviews, h2#cases) + ul > li,
+#mdxpage :is(h2#start-here, h2#essays, h2#talks-interviews-and-reviews, h2#cases) + ul > li,
 #mdxpage h2#notes + p + ul > li { padding: 0.5em 0 0.5em 1.5em; margin: 0; border-bottom: 1px solid var(--or-rule); position: relative; line-height: 1.4; }
-#mdxpage :is(h2#essays, h2#talks-interviews-and-reviews, h2#cases) + ul > li::before,
+#mdxpage :is(h2#start-here, h2#essays, h2#talks-interviews-and-reviews, h2#cases) + ul > li::before,
 #mdxpage h2#notes + p + ul > li::before { content: ""; position: absolute; left: 0.1em; top: 1.02em; width: 0.6em; height: 0.6em; border-radius: 50%; border: 1.5px solid var(--or-ink); background: var(--or-ink); }
 #mdxpage h2#notes + p + ul > li::before { background: none; }
-#mdxpage :is(h2#essays, h2#talks-interviews-and-reviews, h2#cases) + ul > li a,
+#mdxpage :is(h2#start-here, h2#essays, h2#talks-interviews-and-reviews, h2#cases) + ul > li a,
 #mdxpage h2#notes + p + ul > li a { text-decoration: none; }
-#mdxpage :is(h2#essays, h2#talks-interviews-and-reviews, h2#cases) + ul > li a:hover,
+#mdxpage :is(h2#start-here, h2#essays, h2#talks-interviews-and-reviews, h2#cases) + ul > li a:hover,
 #mdxpage h2#notes + p + ul > li a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--or-accent); }
 
 /* ---------- Components ---------- */
