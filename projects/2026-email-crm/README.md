@@ -18,3 +18,5 @@ Done when:
 Defaults taken: privacy link points to the Life Itself privacy policy, since Life Itself runs the mailer and holds the data; consent copy "Send me the Open Revolution newsletter. Unsubscribe at any time."
 
 Tasks: Beads `openrev-ly4.9` and `openrev-ly4.15`.
+
+All sign-up routes, as a diagram: [signup-routes.md](signup-routes.md).
