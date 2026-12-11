@@ -58,7 +58,7 @@ Lack of feasibility is why we greyed out mandating and commons-based peer produc
 * **Open source software** in its volunteer form: Linux and Debian began this way, though much of the work on large projects is now done by paid staff of firms using the [complementary goods](/funding/models/complementary-goods) model.
 * **OpenStreetMap:** volunteers mapping the world.
 
-A close relative is the **information coop**, a bottom-up version of the state-coordinated funding model: individuals voluntarily pool resources to fund information goods such as music, medicines or software and then share access or revenues. Crowdfunding is the ad-hoc form of the same thing. See [Information Coops](/news/information-coops) for why scale is the difficulty.
+A close relative is the **information coop**, a bottom-up version of the state-coordinated funding model: individuals voluntarily pool resources to fund information goods such as music, medicines or software and then share access or revenues. Crowdfunding is the ad-hoc form of the same thing. See [Information Coops](/blog/information-coops) for why scale is the difficulty.
 
 By area: [Software](/funding/areas/software): volunteer open source and its limits; [Data](/funding/areas/data): data commons and pooled data; [Content](/funding/areas/content): Wikipedia and the free culture movement.
 

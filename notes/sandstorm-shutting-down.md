@@ -3,7 +3,7 @@ title: Sandstorm.io the Indie Web App Hoster is Shutting Down
 date: 2019-09-15
 ---
 
-https://sandstorm.io/news/2019-09-15-shutting-down-oasis
+https://sandstorm.io/blog/2019-09-15-shutting-down-oasis
 
 Perhaps more evidence that (Pure) [[notes/open-source-does-not-work|Open Source (mostly) does not work]].
 

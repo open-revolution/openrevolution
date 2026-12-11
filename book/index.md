@@ -121,7 +121,7 @@ layout: plain
       <img src="/img/rufus.jpg" alt="">
       <p><strong>Dr Rufus Pollock</strong> is a researcher, technologist and entrepreneur. He has been a pioneer in the global Open Data movement, advising national governments, international organisations and industry on how to succeed in the digital world. He is the founder of Open Knowledge, a leading NGO with a presence in over 35 countries, empowering people and organizations with access to information so they can create insight and drive change. Formerly, he was the Mead Fellow in Economics at Emmanuel College, University of Cambridge. He has been the recipient of a $1m Shuttleworth Fellowship and is currently an Ashoka Fellow and Fellow of the RSA. He holds a PhD in Economics and a double first in Mathematics from the University of Cambridge.</p>
       <iframe class="or-video" src="https://www.youtube.com/embed/15L7i0201ms?autoplay=0&amp;showinfo=0&amp;controls=1" allowfullscreen></iframe>
-      <p class="or-more"><a href="/press">Press kit</a> · <a href="/news/diane-coyle-review-of-open-revolution">Diane Coyle's review</a> · <a href="/news/2018-08-01-interview-in-the-economists-babbage-podcast">Interview on The Economist's Babbage podcast</a></p>
+      <p class="or-more"><a href="/press">Press kit</a> · <a href="/blog/diane-coyle-review-of-open-revolution">Diane Coyle's review</a> · <a href="/blog/2018-08-01-interview-in-the-economists-babbage-podcast">Interview on The Economist's Babbage podcast</a></p>
     </div>
   </div>
 </section>

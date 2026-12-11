@@ -109,6 +109,6 @@ Although the Medical Innovation Convention has not been adopted, it remains a bl
 
 [^19]: The proposal is known publicly as the Medical Research and Development Treaty: see Tim Hubbard and James Love, “A New Trade Framework for Global Healthcare R&D”, *PLoS Biology* 2, no. 2 (2004): e52, and discussion draft 4 of the treaty (Consumer Project on Technology, February 2005). On such “delinkage” proposals generally, which pay for research by something “other than willingness to pay”, see Narmeen Haider, Aidan Hollis and James Love, “Delinkage Proposals and the Measurement of Health Benefits”, *Whittier Law Review* 35, no. 3 (2014): 349–362.
 
-[^20]: The World Health Organization estimated that 584,000 people died of malaria in 2013: *World Malaria Report 2014* (Geneva: WHO, 2014); https://www.who.int/news/item/09-12-2014-scale-up-in-effective-malaria-control-dramatically-reduces-deaths.
+[^20]: The World Health Organization estimated that 584,000 people died of malaria in 2013: *World Malaria Report 2014* (Geneva: WHO, 2014); https://www.who.int/blog/item/09-12-2014-scale-up-in-effective-malaria-control-dramatically-reduces-deaths.
 
 [^21]: UNAIDS counted 9.7 million people on antiretroviral therapy in low- and middle-income countries at the end of 2012 (*AIDS by the numbers*, 2013) and 19.5 million worldwide in 2016 (“Fact sheet”, July 2017).

@@ -88,7 +88,7 @@ For news, the proposal is "Open News". This combines two parts:
 | [Mandating](/funding/models/mandating) | Blanket compulsory licences: the law requires rights-holders to license to all comers on standard terms. |
 | [Commons-based peer production](/funding/models/commons-based-peer-production) | Volunteer work freely shared, as with Wikipedia. |
 
-[Prizes](/funding/models/prizes) play little part. A co-operative owned by its listeners is another route, but it faces a chicken and egg problem: members will be reluctant to join without a good catalogue, and the catalogue needs up-front money ([information co-ops](/news/information-coops)).
+[Prizes](/funding/models/prizes) play little part. A co-operative owned by its listeners is another route, but it faces a chicken and egg problem: members will be reluctant to join without a good catalogue, and the catalogue needs up-front money ([information co-ops](/blog/information-coops)).
 
 ## Read more
 

@@ -113,7 +113,7 @@ Hubbard, Tim, and James Love. "A New Trade Framework for Global Healthcare R&D (
 
 **Commentary:**
 
-Dimasi, Joseph A., and Henry G. Grabowski. "Patents and R&D Incentives: Comments on the Hubbard and Love Trade Framework for Financing Pharmaceutical R&D," 2004. [http://www.who.int/intellectualproperty/news/en/Submission3.pdf](http://www.who.int/intellectualproperty/news/en/Submission3.pdf).
+Dimasi, Joseph A., and Henry G. Grabowski. "Patents and R&D Incentives: Comments on the Hubbard and Love Trade Framework for Financing Pharmaceutical R&D," 2004. [http://www.who.int/intellectualproperty/blog/en/Submission3.pdf](http://www.who.int/intellectualproperty/blog/en/Submission3.pdf).
 
 Hubbard, Tim. "Reply to the Comments Requested by IPIH and WHO to the CPTech Proposal for a Medical Research and Development Treaty (MRDT)," 2005. [http://www.who.int/intellectualproperty/submissions/SubmissionsHubbard.pdf](http://www.who.int/intellectualproperty/submissions/SubmissionsHubbard.pdf).
 

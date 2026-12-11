@@ -4,7 +4,7 @@ Source for https://openrevolution.net.
 
 ## Site
 
-The site is published by Flowershow Cloud from the repository root. Settings are in `config.json`, styles in `custom.css`, the footer in `_footer.html`. Every new file is published unless `contentExclude` in `config.json` covers it, so add non-site files and folders there. News posts need `type: Blog`, `layout: post` and a `date`. Moving from the old host: `projects/2026-site-upgrade/flowershow-migration.md`.
+The site is published by Flowershow Cloud from the repository root. Settings are in `config.json`, styles in `custom.css`, the footer in `_footer.html`. Every new file is published unless `contentExclude` in `config.json` covers it, so add non-site files and folders there. Blog posts (in `blog/`; old `/news/...` addresses redirect) need `type: Blog`, `layout: post` and a `date`. Moving from the old host: `projects/2026-site-upgrade/flowershow-migration.md`.
 
 ## Projects
 

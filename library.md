@@ -2,13 +2,13 @@
 title: Library
 ---
 
-The pieces to read first, then the longer essays and the cases. Everything else, by date, is on the [blog](/news).
+The pieces to read first, then the longer essays and the cases. Everything else, by date, is on the [blog](/blog).
 
 ## Start here
 
 * [The Magical Apple Tree: the digital economy as a fairy tale](/magical-apple-tree)
-* [The Open Revolution: the vital struggle of open vs closed, free vs unfree](/news/2018-06-12-the-open-revolution-vital-struggle-of-open-vs-closed) (2018)
-* [Digital Tech + Exclusive Ownership: the Hidden Source of Inequality and Instability](/news/tedx-tech-hidden-cause-of-inequality-rufus-pollock-2018) (talk, 2018)
+* [The Open Revolution: the vital struggle of open vs closed, free vs unfree](/blog/2018-06-12-the-open-revolution-vital-struggle-of-open-vs-closed) (2018)
+* [Digital Tech + Exclusive Ownership: the Hidden Source of Inequality and Instability](/blog/tedx-tech-hidden-cause-of-inequality-rufus-pollock-2018) (talk, 2018)
 * [Remuneration Rights](/remuneration-rights)
 * [Fixing Facebook: How to Resolve the Facebook Monopoly and Make the Social Network Open (Again)](/fixing-facebook)
 * [The Open Revolution](/book) (the book)
@@ -18,7 +18,7 @@ The pieces to read first, then the longer essays and the cases. Everything else,
 * [Platformnomics: Platforms, Platform Monopolies & How to Fix Them](/platformnomics)
 * [Open Search: How to Resolve the Google Monopoly and Make Search Open](/open-search)
 * [Kronos Effect](/kronos-effect)
-* [Information and Platform Coops: Collective Funding of Information Goods from Software to Platforms to Medicines](/news/information-coops) (2017)
+* [Information and Platform Coops: Collective Funding of Information Goods from Software to Platforms to Medicines](/blog/information-coops) (2017)
 
 ## Cases
 
@@ -26,14 +26,14 @@ The pieces to read first, then the longer essays and the cases. Everything else,
 * [Music to our Ears](/book/music-to-our-ears)
 * [How the Secret of Life Almost Stayed Secret](/book/the-secret-of-life) (the human genome)
 * [Openness: The Best Medicine](/book/the-best-medicine)
-* [Linux, Android and open software: how the most used software in the world gets made and paid for](/news/linux-android-and-open-software) (2017, from the original manuscript)
-* [Western Union and the election of 1876](/news/western-union-and-the-1876-election) (2015, from the original manuscript)
-* [Matrix and Element: a case study of funding an open protocol for real time chat](/news/matrix-new-vector-real-time-chat-open-decentralized) (2021)
+* [Linux, Android and open software: how the most used software in the world gets made and paid for](/blog/linux-android-and-open-software) (2017, from the original manuscript)
+* [Western Union and the election of 1876](/blog/western-union-and-the-1876-election) (2015, from the original manuscript)
+* [Matrix and Element: a case study of funding an open protocol for real time chat](/blog/matrix-new-vector-real-time-chat-open-decentralized) (2021)
 * [Hepatitis C](/notes/hepatitis-c) (note)
 
 ## Everything else
 
-* [Blog](/news): every post by date, including talks, interviews, reviews and working drawings.
+* [Blog](/blog): every post by date, including talks, interviews, reviews and working drawings.
 * [Notes](/notes): our more informal wiki and notebook. Working notes, not finished pieces.
 * [Index](/_all): everything on the site, A to Z.
 

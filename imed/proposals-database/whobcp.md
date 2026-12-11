@@ -201,11 +201,11 @@ CPTech response to 2006 resolution - "Statement on WHA Passage of Historic Resol
 
 **2008 resolution:** "WHA61.21: Global Strategy and Plan of Action on Public Health, Innovation and Intellectual Property." WHA, 2008. [http://www.wpro.who.int/health\_research/policy\_documents/global\_strategy\_may2008.pdf?ua=1](http://www.wpro.who.int/health_research/policy_documents/global_strategy_may2008.pdf?ua=1).
 
-**Background on the EWG:** "WHO \| Proposals Considered and Evaluated by the Former Expert Working Group on R&D Financing and Coordination (EWG)." WHO. Accessed June 26, 2017. [http://www.who.int/phi/news/cewg\_proposals/en/](http://www.who.int/phi/news/cewg_proposals/en/).
+**Background on the EWG:** "WHO \| Proposals Considered and Evaluated by the Former Expert Working Group on R&D Financing and Coordination (EWG)." WHO. Accessed June 26, 2017. [http://www.who.int/phi/blog/cewg\_proposals/en/](http://www.who.int/phi/blog/cewg_proposals/en/).
 
 **2010 EWG report:** "Research and Development - Coordination and Financing." Report of the Expert Working Group on Research and Development Financing. WHO, 2010. [http://www.who.int/phi/documents/RDFinancingEN.pdf?ua=1](http://www.who.int/phi/documents/RDFinancingEN.pdf?ua=1).
 
-**2010 resolution:** "WHA63.28: Establishment of a Consultative Expert Working Group on Research and Development: Financing and Coordination." WHA, 2010. [http://www.who.int/phi/news/wha\_A63\_R28\_en.pdf](http://www.who.int/phi/news/wha_A63_R28_en.pdf).
+**2010 resolution:** "WHA63.28: Establishment of a Consultative Expert Working Group on Research and Development: Financing and Coordination." WHA, 2010. [http://www.who.int/phi/blog/wha\_A63\_R28\_en.pdf](http://www.who.int/phi/blog/wha_A63_R28_en.pdf).
 
 **Background on the CEWG:**
 
@@ -213,7 +213,7 @@ CPTech response to 2006 resolution - "Statement on WHA Passage of Historic Resol
 
 "WHO \| Consultative Expert Working Group on Research and Development: Financing and Coordination (CEWG)." WHO. Accessed June 26, 2017. [http://www.who.int/phi/implementation/research/cewg-consultation/en/](http://www.who.int/phi/implementation/research/cewg-consultation/en/).
 
-"WHO \| Consultative Expert Working Group on Research and Development: Financing and Coordination (CEWG)." WHO. Accessed July 7, 2017. [http://www.who.int/phi/news/cewg\_2011\_background/en/](http://www.who.int/phi/news/cewg_2011_background/en/).
+"WHO \| Consultative Expert Working Group on Research and Development: Financing and Coordination (CEWG)." WHO. Accessed July 7, 2017. [http://www.who.int/phi/blog/cewg\_2011\_background/en/](http://www.who.int/phi/blog/cewg_2011_background/en/).
 
 **2012 CEWG report:** "Research and Development to Meet Health Needs in Developing Countries: Strengthening Global Financing and Coordination." Report of the Consultative Expert Working Group on Research and Development: Financing and Coordination. World Health Organisation, 2012. [http://apps.who.int/iris/bitstream/10665/254706/1/9789241503457-eng.pdf?ua=1](http://apps.who.int/iris/bitstream/10665/254706/1/9789241503457-eng.pdf?ua=1).
 

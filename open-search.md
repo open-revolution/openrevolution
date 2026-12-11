@@ -96,7 +96,7 @@ One prevalent misdiagnosis is that the issue with Facebook and Google and the so
 
 Google and Facebook are making money from their **monopoly of your attention *not* your data**. Even if they had zero data on you they would still make lots of money and have a dominant position -- just as dominant TV networks made lots of money without any data-driven ad-targeting in the old days. In Google's case the fact you type in a specific search from a particular location is already enough to target effectively.
 
-Worse, focusing on privacy actually reinforces their monopoly position, because it increases compliance costs which burden less wealthy competitors disproportionately. A classic example is the "right to be forgotten" which actually makes it harder for alternative search firms to compete with Google. (More: [The Problem with Facebook and Google is Monopoly not Privacy](/news/2018-07-31-facebook-and-google-need-fewer-controls-not-more).)
+Worse, focusing on privacy actually reinforces their monopoly position, because it increases compliance costs which burden less wealthy competitors disproportionately. A classic example is the "right to be forgotten" which actually makes it harder for alternative search firms to compete with Google. (More: [The Problem with Facebook and Google is Monopoly not Privacy](/blog/2018-07-31-facebook-and-google-need-fewer-controls-not-more).)
 
 ## The open approach
 

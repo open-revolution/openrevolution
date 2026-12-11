@@ -69,7 +69,7 @@ layout: plain
       <h2>From the Library</h2>
       <ul class="or-list">
         <li><a href="/platformnomics">Platformnomics: Platforms, Platform Monopolies &amp; How to Fix Them</a></li>
-        <li><a href="/news/2018-07-31-facebook-and-google-need-fewer-controls-not-more">The Problem with Facebook and Google is Monopoly not Privacy</a></li>
+        <li><a href="/blog/2018-07-31-facebook-and-google-need-fewer-controls-not-more">The Problem with Facebook and Google is Monopoly not Privacy</a></li>
         <li><a href="/remuneration-rights">Remuneration Rights</a></li>
       </ul>
       <p class="or-more"><a href="/library">Browse the library »</a></p>

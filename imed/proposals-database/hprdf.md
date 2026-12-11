@@ -80,11 +80,11 @@ The 2016 report was presented to the 69th WHA in 2016, which noted the report an
 
 **The official webpage describing the proposal:**
 
-"TDR \| New Approach Proposed for Funding and Managing Health Product R&D." WHO. Accessed July 18, 2017. [http://www.who.int/tdr/news/2016/funding\_managing\_health\_product\_R\_D/en/](http://www.who.int/tdr/news/2016/funding_managing_health_product_R_D/en/).
+"TDR \| New Approach Proposed for Funding and Managing Health Product R&D." WHO. Accessed July 18, 2017. [http://www.who.int/tdr/blog/2016/funding\_managing\_health\_product\_R\_D/en/](http://www.who.int/tdr/blog/2016/funding_managing_health_product_R_D/en/).
 
 **A presentation on the proposal given at the World Health Summit:** Rob Terry. "Proposal for Financing and Operation of a Health Product R&D Fund." presented at the World Health Summit, Geneva, 2016.
 
-**News article outlining plans for the discussion of the fund:** "TDR \| TDR Report Recommendations for Potential Pooled Fund to Be Discussed." WHO. Accessed August 10, 2017. [http://www.who.int/tdr/news/2016/recommend-potential-pooled-fund/en/](http://www.who.int/tdr/news/2016/recommend-potential-pooled-fund/en/).
+**News article outlining plans for the discussion of the fund:** "TDR \| TDR Report Recommendations for Potential Pooled Fund to Be Discussed." WHO. Accessed August 10, 2017. [http://www.who.int/tdr/blog/2016/recommend-potential-pooled-fund/en/](http://www.who.int/tdr/blog/2016/recommend-potential-pooled-fund/en/).
 
 **A narrower operational proposal made in 2017:** "Health Product Research and Development Fund: Operational Plan for Voluntary Pooled Funding Mechanism." WHO, 2017.
 

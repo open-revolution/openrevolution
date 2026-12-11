@@ -4,7 +4,7 @@ description: "A witch, a magical seed, Mr Gates and the village that could have 
 authors: [rufus-pollock]
 ---
 
-*You can get everything you need to know about the digital economy with a simple, good old fairy tale. I first told this one in [my TEDx talk in 2018](/news/tedx-tech-hidden-cause-of-inequality-rufus-pollock-2018) and it is told at more length in the [Diginomics 101](/diginomics) course. Here it is in full, with its three endings.*
+*You can get everything you need to know about the digital economy with a simple, good old fairy tale. I first told this one in [my TEDx talk in 2018](/blog/tedx-tech-hidden-cause-of-inequality-rufus-pollock-2018) and it is told at more length in the [Diginomics 101](/diginomics) course. Here it is in full, with its three endings.*
 
 ![](/assets/diginomics/apple_trees.jpeg)
 

@@ -1620,7 +1620,7 @@ VIII. Bibliography
 
  "2015 Patent Dispute Report." Unified Patents. Accessed December 22,
  2017.
- [[https://www.unifiedpatents.com/news/2016/5/30/2015-patent-dispute-report]{.underline}](https://www.unifiedpatents.com/news/2016/5/30/2015-patent-dispute-report).
+ [[https://www.unifiedpatents.com/blog/2016/5/30/2015-patent-dispute-report]{.underline}](https://www.unifiedpatents.com/blog/2016/5/30/2015-patent-dispute-report).
 
  "A Look Back at Pharmaceuticals in 2006: Aggressive Advertising Cannot
  Hide the Absence of Therapeutic Advances." *Prescrire International*
@@ -1700,7 +1700,7 @@ VIII. Bibliography
 
  "Fund for Research and Development in Neglected Diseases." CEWG
  submission, 2011.
- [[http://www.who.int/phi/news/phi\_20\_cewg\_frind\_en.pdf]{.underline}](http://www.who.int/phi/news/phi_20_cewg_frind_en.pdf).
+ [[http://www.who.int/phi/blog/phi\_20\_cewg\_frind\_en.pdf]{.underline}](http://www.who.int/phi/blog/phi_20_cewg_frind_en.pdf).
 
  "Geneva Technical Workshop on Proposals for a Cancer Innovation Fund
  (CIF) -- Union for Affordable Cancer Treatment," 2017.
@@ -1739,7 +1739,7 @@ VIII. Bibliography
 
  Hollis, Aidan. "An Efficient Reward System for Pharmaceutical
  Innovation," 2005.
- [[http://www.who.int/intellectualproperty/news/en/Submission-Hollis6-Oct.pdf]{.underline}](http://www.who.int/intellectualproperty/news/en/Submission-Hollis6-Oct.pdf).
+ [[http://www.who.int/intellectualproperty/blog/en/Submission-Hollis6-Oct.pdf]{.underline}](http://www.who.int/intellectualproperty/blog/en/Submission-Hollis6-Oct.pdf).
 
  Hollis, Aidan, and Thomas Pogge. *The Health Impact Fund: Making New
  Medicines Accessible for All*. Incentives for Global Health, 2008.
@@ -1759,7 +1759,7 @@ VIII. Bibliography
 
  Jon Cohen, Jon. "How the Battle Lines over CRISPR Were Drawn." Science
  \| AAAS, February 15, 2017.
- [[http://www.sciencemag.org/news/2017/02/how-battle-lines-over-crispr-were-drawn]{.underline}](http://www.sciencemag.org/news/2017/02/how-battle-lines-over-crispr-were-drawn).
+ [[http://www.sciencemag.org/blog/2017/02/how-battle-lines-over-crispr-were-drawn]{.underline}](http://www.sciencemag.org/blog/2017/02/how-battle-lines-over-crispr-were-drawn).
 
  "Judging Whether Public Health Interventions Offer Value for Money \|
  Guidance and Guidelines." Accessed November 29, 2017.

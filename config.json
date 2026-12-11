@@ -57,7 +57,7 @@
         "name": "Book"
       },
       {
-        "href": "/news",
+        "href": "/blog",
         "name": "Blog"
       },
       {
@@ -94,8 +94,8 @@
   ],
   "redirects": [
     {
-      "from": "/news/index",
-      "to": "/news",
+      "from": "/blog/index",
+      "to": "/blog",
       "permanent": true
     },
     {
@@ -129,7 +129,7 @@
     },
     {
       "from": "/inequality",
-      "to": "/news/tedx-tech-hidden-cause-of-inequality-rufus-pollock-2018",
+      "to": "/blog/tedx-tech-hidden-cause-of-inequality-rufus-pollock-2018",
       "permanent": true
     },
     {
@@ -185,6 +185,16 @@
     {
       "from": "/handbook/guide",
       "to": "/handbook"
+    },
+    {
+      "from": "/news",
+      "to": "/blog",
+      "permanent": true
+    },
+    {
+      "from": "/news/*",
+      "to": "/blog/:splat",
+      "permanent": true
     }
   ],
   "logo": "img/dandelion-head.png"
