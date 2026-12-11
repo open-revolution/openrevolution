@@ -14,7 +14,7 @@ Google is a monopoly in search, and that is a problem. The root cause is costles
 
 An open search would be achieved by:
 
-* Making the algorithms, software, non-personal data and know-how behind search [open, free to all to use, build on and share](https://opendefinition.org/).
+* Making the algorithms, software, non-personal data (the crawl and the index) and know-how behind search [open, free to all to use, build on and share](https://opendefinition.org/). Personal data is not opened: people own their data and decide who has access to it.
 * Separating the "software" and "service" parts of a search engine's activity. Anyone can then run a search service on the open software, on their own servers, and compete.
 * Putting in place a remuneration rights system to pay the innovators who keep improving the algorithms and software.
 
@@ -103,6 +103,20 @@ Do we need open infrastructure as well as open information? In short: no. Infras
 
 So policy-makers could look at ways to separate the "software" and "service" parts of a search engine's activity. What we need to do is **open** up these platforms: making their software and protocols open, and, where relevant, providing access to their platforms on fees and terms that are regulated, reasonable, universal and equitable.
 
+### The index, the crawl and personal data
+
+A search engine is not only algorithms and software. Behind the service is "a mass of algorithms, software and databases". There are two kinds of data here, and they are different things.
+
+**The crawl and the index are non-personal data. They should be open.** The crawl is a copy of the pages on the web; the index is built from it. By open I mean the software, algorithms and non-personal data are open. The crawl and the index are made from the content of the web, which others supply for free: a search engine would be of little value without access to all of the content on the web. Building and maintaining them is costly, like writing the software, so those who do it would hold remuneration rights and be paid from the fund by use. A new search service could then start from the open index, rather than having to crawl the whole web again.
+
+**Personal data is different. It is not opened.** What you search for and what you click on is yours. There are three options:
+
+1. Exclude it: personal data stays out of what is opened.
+2. Manage it in a regulated common place that is not owned or run by any one entity -- a bit like the federated identity and profile database in [Fixing Facebook](/fixing-facebook), which "would be analogous to DNS for domain names on the Internet".
+3. People own their data and decide who has access to it. This is the best option.
+
+Under the third, a search service gets personal data only from the people who choose to give it. And remember that personal data is not where the monopoly comes from (see above): opening the algorithms, the software, the crawl and the index is what lets others compete.
+
 ## Who pays for it
 
 Nothing here stops search services selling advertising, as Google does today. What changes is who can use the algorithms and software, and how the people who write them are paid.
@@ -123,4 +137,4 @@ The same fund would pay those who write the search algorithms and software. A re
 
 ---
 
-*Where the text comes from. Summary, misdiagnosis and the definition of open: [Solving the Internet Monopolies Problem](https://rufuspollock.com/post/solving-the-internet-monopolies-problem-google-facebook-etc) (2018). Attention, market share, the substitution and antagonism effects, and separating software from service: the 2010 search paper summary linked above. The Google tax: a post of August 2024. Why platforms tend to monopoly and the power over elections: [The Open Revolution](/book), prologue and Face to Face with Power. That we pay through the sellers: [Platformnomics](/platformnomics). The last sentence of "Who pays for it": [Fixing Facebook](/fixing-facebook). Google's secrecy and the lag for spam: [How Open is Google?](https://rufuspollock.com/post/how-open-is-google) (2008). Infrastructure, remuneration rights and the advertising tax: [Remuneration Rights](/remuneration-rights). New here: the diagrams, the three summary bullets, and a few joining sentences in "Who pays for it".*
+*Where the text comes from. Summary, misdiagnosis and the definition of open: [Solving the Internet Monopolies Problem](https://rufuspollock.com/post/solving-the-internet-monopolies-problem-google-facebook-etc) (2018). Attention, market share, the substitution and antagonism effects, and separating software from service: the 2010 search paper summary linked above. The Google tax: a post of August 2024. Why platforms tend to monopoly and the power over elections: [The Open Revolution](/book), prologue and Face to Face with Power. That we pay through the sellers: [Platformnomics](/platformnomics). The last sentence of "Who pays for it": [Fixing Facebook](/fixing-facebook). Google's secrecy and the lag for spam: [How Open is Google?](https://rufuspollock.com/post/how-open-is-google) (2008). Infrastructure, remuneration rights and the advertising tax: [Remuneration Rights](/remuneration-rights). New here: the diagrams, the three summary bullets, a few joining sentences in "Who pays for it", and the section on the index, the crawl and personal data (written December 2026).*
