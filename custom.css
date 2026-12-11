@@ -606,4 +606,4 @@ html:has(link[rel="canonical"][href*="/notes/"]:not([href$="/notes/open-world-ma
 .site-navbar-dropdown-item:hover { background: var(--or-accent); color: var(--or-ink); }
 
 /* Search: highlighted matches stay readable (yellow marker, ink text) */
-.search-modal-highlight, .ais-Highlight-highlighted, .ais-Snippet-highlighted { background: var(--or-accent); color: var(--or-ink); }
+.search-modal-highlight, .ais-Highlight-highlighted, .ais-Snippet-highlighted { background-color: var(--or-accent) !important; color: var(--or-ink); } /* the theme sets this with !important */
