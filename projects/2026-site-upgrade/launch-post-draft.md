@@ -6,7 +6,7 @@ created: '2026-12-11'
 
 # Draft: blog post announcing the updated site
 
-Not published. To publish: move the block below to `blog/2026-12-11-open-revolution-has-a-new-home.md`. Sources: the About page (first two paragraphs are its words, lightly cut) and the changelog entries of 9 to 11 December 2026. Sentences that are new, not taken from either, are marked in the notes at the end.
+Published on 2026-12-11 as `blog/2026-12-11-open-revolution-has-a-new-home.md`; that file is now the live text. Sources: the About page (first two paragraphs are its words, lightly cut) and the changelog entries of 9 to 11 December 2026. Sentences that are new, not taken from either, are marked in the notes at the end.
 
 ```markdown
 ---
