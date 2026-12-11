@@ -1,12 +1,11 @@
 ---
-title: "Digital Tech + Exclusive Ownership: the Hidden Source of Inequality and Instability"
-summary: "Today I want to talk to you about the hidden cause of growing inequality."
-date: 2018-04-22
-type: Blog
-layout: post
+title: "The hidden cause of growing inequality"
+description: "Rufus Pollock's TEDx talk (2018): digital technology plus exclusive ownership is driving inequality and instability, and the fix is new rules for the digital economy. Watch the talk and read the full script."
 ---
 
-https://www.youtube.com/watch?v=6V6x7jySLvc&t=6s
+<iframe class="or-video" width="560" height="315" src="https://www.youtube.com/embed/6V6x7jySLvc?start=6" title="The hidden cause of growing inequality: Rufus Pollock at TEDx" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+*Rufus Pollock at TEDx, 2018. Below is the script of the talk, which tells the story of Mr Frisbee and the magical apple tree. Want more? [Read the book](/book) or take [Diginomics 101](/diginomics), seven short lessons.*
 
 ## Introduction
 
@@ -120,4 +119,4 @@ And I’m here to say that a better world is possible. We’ve got stuck in our 
 
 And if we are willing to innovate, to create new rules, rules based on openness and remuneration rights, we can restore free enterprise, restore free markets and make a world where everyone has a chance and everyone has a choice.
 
-**[[../index|How can we do that? Find out more in my free ebook The Open Revolution »]]**
+**[How can we do that? Find out more in my free book The Open Revolution »](/book)**

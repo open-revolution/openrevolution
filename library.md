@@ -8,7 +8,7 @@ The pieces to read first, then the longer essays and the cases. Everything else,
 
 * [The Magical Apple Tree: the digital economy as a fairy tale](/magical-apple-tree)
 * [The Open Revolution: the vital struggle of open vs closed, free vs unfree](/blog/2018-06-12-the-open-revolution-vital-struggle-of-open-vs-closed) (2018)
-* [Digital Tech + Exclusive Ownership: the Hidden Source of Inequality and Instability](/blog/tedx-tech-hidden-cause-of-inequality-rufus-pollock-2018) (talk, 2018)
+* [Digital Tech + Exclusive Ownership: the Hidden Source of Inequality and Instability](/tedx) (talk, 2018)
 * [Remuneration Rights](/remuneration-rights)
 * [Fixing Facebook: How to Resolve the Facebook Monopoly and Make the Social Network Open (Again)](/fixing-facebook)
 * [The Open Revolution](/book) (the book)

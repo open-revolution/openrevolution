@@ -129,7 +129,7 @@
     },
     {
       "from": "/inequality",
-      "to": "/blog/tedx-tech-hidden-cause-of-inequality-rufus-pollock-2018",
+      "to": "/tedx",
       "permanent": true
     },
     {
@@ -194,6 +194,11 @@
     {
       "from": "/news/*",
       "to": "/blog/:splat",
+      "permanent": true
+    },
+    {
+      "from": "/blog/tedx-tech-hidden-cause-of-inequality-rufus-pollock-2018",
+      "to": "/tedx",
       "permanent": true
     }
   ],

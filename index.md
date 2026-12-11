@@ -8,7 +8,10 @@ layout: plain
 <h1><span class="or-hero-line or-hero-line--short">We dream of an open world</span></h1>
 <p class="or-hero-stand">A world in which information is openly and freely available to us all, and those who create it are paid.</p>
 <div class="or-actions"><a href="/vision" class="or-button">Read the Vision</a><a href="#join" class="or-button or-button--quiet">Help us make it happen</a></div>
-</div><div class="or-hero-art"><img src="/img/dandelion-tall.png" width="1300" height="1903" alt="A dandelion letting go of its seeds, among ones and zeros"></div></div></section><section class="or-band"><div class="or-wrap">
+</div><div class="or-hero-art"><img src="/img/dandelion-tall.png" width="1300" height="1903" alt="A dandelion letting go of its seeds, among ones and zeros"></div></div></section><section class="or-band"><div class="or-wrap or-two">
+<div><iframe class="or-video" width="560" height="315" src="https://www.youtube.com/embed/6V6x7jySLvc?start=6" title="The hidden cause of growing inequality: Rufus Pollock at TEDx" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div><p class="or-label">Watch the talk</p><h2>The hidden cause of growing inequality</h2><p>Digital technology lets us copy information at no cost. Old rules of exclusive ownership turn that into monopoly and growing inequality. Rufus Pollock at TEDx, with the story of Mr Frisbee and the magical apple tree.</p><p class="or-more"><a href="/tedx">Read the talk »</a></p></div>
+</div></section><section class="or-band"><div class="or-wrap">
 <h2 class="or-h2">As we enter a digital, information age we face a fundamental choice: open or closed.</h2>
 <div class="or-choice"><div><p><strong>Choose open</strong> and we make an open world where all non-personal information, all software, research, medical formulae, statistics, are free and open to everyone. It is a world where we are richer, freer and healthier.</p></div>
 <div class="or-closed"><p><strong>Choose closed</strong> and we get a closed world, impoverished financially and culturally, it is a dystopia of spiralling inequalities, exploitation and exclusion.</p></div></div>
@@ -59,14 +62,9 @@ layout: plain
     </div>
   </div>
 </section><section class="or-band">
-  <div class="or-wrap or-two">
+  <div class="or-wrap">
     <div>
-      <h2>Watch a Short Video</h2>
-      <h3>The Hidden Cause of Growing Inequality - TEDx</h3>
-      <iframe class="or-video" width="560" height="315" src="https://www.youtube.com/embed/6V6x7jySLvc?start=6" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </div>
-    <div>
-      <h2>From the Library</h2>
+      <h2 class="or-h2">From the Library</h2>
       <ul class="or-list">
         <li><a href="/platformnomics">Platformnomics: Platforms, Platform Monopolies &amp; How to Fix Them</a></li>
         <li><a href="/blog/2018-07-31-facebook-and-google-need-fewer-controls-not-more">The Problem with Facebook and Google is Monopoly not Privacy</a></li>
