@@ -223,22 +223,53 @@ def search(open_):
     return d
 
 
+def icon(d, kind, x, y, col=None):
+    """Small line icon centred on (x, y): dollar, eye, doc, person, lens."""
+    c = col or INK
+    st = f'fill="none" stroke="{c}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"'
+    if kind == "dollar":
+        d.out.append(f'<circle cx="{x}" cy="{y}" r="9.5" {st}/><text x="{x}" y="{y+4.5}" fill="{c}" font-size="13" font-weight="700" text-anchor="middle">$</text>')
+    elif kind == "eye":
+        d.out.append(f'<path d="M{x-11},{y} Q{x},{y-10} {x+11},{y} Q{x},{y+10} {x-11},{y} Z" {st}/><circle cx="{x}" cy="{y}" r="3.2" fill="{c}"/>')
+    elif kind == "doc":
+        d.out.append(f'<path d="M{x-7},{y-10} L{x+2},{y-10} L{x+7},{y-5} L{x+7},{y+10} L{x-7},{y+10} Z M{x+2},{y-10} L{x+2},{y-5} L{x+7},{y-5} M{x-3.5},{y} L{x+3.5},{y} M{x-3.5},{y+4.5} L{x+3.5},{y+4.5}" {st}/>')
+    elif kind == "person":
+        d.out.append(f'<circle cx="{x}" cy="{y-5}" r="4" {st}/><path d="M{x-8},{y+10} Q{x-8},{y+1} {x},{y+1} Q{x+8},{y+1} {x+8},{y+10}" {st}/>')
+    elif kind == "lens":
+        d.out.append(f'<circle cx="{x-2}" cy="{y-2}" r="6" {st}/><path d="M{x+2.5},{y+2.5} L{x+8},{y+8}" {st}/>')
+
+
 def search_platform(_=None):
-    label = ("How search works: a three-sided platform. Content providers (websites, publishers, shops) supply pages, which the search engine crawls for free. Users search and give their attention; they get results with adverts alongside. "
-             "Advertisers pay the search engine for clicks. The search engine sits in the middle: it crawls, indexes and ranks the pages, and sells the attention. Only the advertisers pay money.")
+    label = ("How search works: a three-sided platform, with the search engine in the middle. Content providers (websites, publishers, shops) give pages and get visitors. Users give their attention and get results. "
+             "Advertisers, at the side, pay for clicks and get the users' attention. Only the advertisers pay money.")
     d = D("ow-search-platform", label, 448)
     r1, r2, r3 = ROWS[:3]
-    lc, rc = colc(LX, LW), colc(RX, RW)
+    MX, MW = 40, 220
+    xl, xr = MX + 70, MX + 150
+    AX, AW = 350, 120
     d.tag(LX, r1 - 12, "Three sides, one platform in the middle")
-    d.box(LX, r1, LW, "Content providers", "websites, publishers, shops")
-    d.box(RX, r1, RW, "Advertisers", "want the users' attention")
-    d.box(LX, r2, 460, "Search engine", "crawls, indexes and ranks the pages; sells the attention")
-    d.box(LX, r3, 460, "Users", "search for free; pay with their attention")
-    d.arrow([(lc, r1 + H), (lc, r2 - 2)], "access", ["pages, crawled", "for free"], lc + 10, r1 + H + 32)
-    d.arrow([(rc, r1 + H), (rc, r2 - 2)], "money", ["pay for clicks"], rc + 10, r1 + H + 42)
-    d.arrow([(lc, r2 + H), (lc, r3 - 2)], "access", ["results, with", "adverts"], lc + 10, r2 + H + 32)
-    d.arrow([(rc, r3), (rc, r2 + H + 2)], "access", ["attention"], rc + 10, r2 + H + 42)
-    d.legend(434, [("money", "money"), ("access", "content and attention: no money")])
+    d.box(MX, r1, MW, "Content providers", "websites, publishers, shops")
+    d.box(MX, r2, MW, "Search engine", "crawls, indexes, ranks")
+    d.box(MX, r3, MW, "Users", "search for free")
+    d.box(AX, r2, AW, "Advertisers", "buy attention")
+    # content <-> engine
+    m1 = (r1 + H + r2) / 2
+    d.arrow([(xl, r1 + H), (xl, r2 - 2)], "access", ["pages"], xl - 32, m1 + 5, anchor="end")
+    icon(d, "doc", xl - 17, m1, MUTED)
+    d.arrow([(xr, r2), (xr, r1 + H + 2)], "access", ["visitors"], xr + 32, m1 + 5)
+    icon(d, "person", xr + 17, m1, MUTED)
+    # engine <-> users
+    m2 = (r2 + H + r3) / 2
+    d.arrow([(xl, r2 + H), (xl, r3 - 2)], "access", ["results"], xl - 32, m2 + 5, anchor="end")
+    icon(d, "lens", xl - 17, m2, MUTED)
+    d.arrow([(xr, r3), (xr, r2 + H + 2)], "access", ["attention"], xr + 32, m2 + 5)
+    icon(d, "eye", xr + 17, m2, MUTED)
+    # advertisers <-> engine
+    d.arrow([(AX, r2 + 18), (MX + MW + 2, r2 + 18)], "money", ["pay for clicks"], 300, r2 - 10)
+    icon(d, "dollar", 284, r2 - 15)
+    d.arrow([(MX + MW, r2 + 44), (AX - 2, r2 + 44)], "access", ["attention"], 300, r2 + H + 22)
+    icon(d, "eye", 284, r2 + H + 17, MUTED)
+    d.legend(434, [("money", "money"), ("access", "no money changes hands")])
     return d
 
 
