@@ -6,9 +6,11 @@ authors: [rufus-pollock]
 
 <p class="book-nav"><a href="/open-world">Funding an open world</a> · <a href="/funding/areas/software">Software and platforms</a></p>
 
-## Summary: Facebook could be open -- just like the Internet
+Today more than two billion people are on Facebook and Facebook has become *the* place where many "live online". With its current monopoly, Facebook get to make the rules of who gets to participate and how -- and we have no say in that process or even visibility into it. We have a better "open" way that would provide all the benefits of a well-functioning social network whilst restoring the essential freedoms of choice, participation and enterprise: **Facebook could be open, just like the Internet.**
 
-**Facebook could be open just like the Internet.** An open Facebook (or WeChat) which we dub "OpenSocial" would be be achieved by:
+Facebook is a monopoly, and that is a problem: it leaves control of fundamental freedoms -- of choice, of speech, of association, and of enterprise and innovation -- in the hands of an unregulated monopolist. The root cause is costless copying (plus platform effects) combined with monopoly rights. The solution flows from the diagnosis: make the platform open and have an open-compatible, market-oriented way to pay innovators (i.e. have [remuneration rights][rr]).
+
+An open Facebook (or WeChat) which we dub "OpenSocial" would be achieved by:
 
 * Making the key protocols that underlie a social network like Facebook open along with high quality implementations in software (key protocols would include identity/profiles, friending, posting, feed).
   * Establishing a federated identity/profile database that is not owned or run by any one entity. This would be analogous to DNS for domain names on the Internet.

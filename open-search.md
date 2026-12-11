@@ -6,9 +6,9 @@ authors: [rufus-pollock]
 
 <p class="book-nav"><a href="/open-world">Funding an open world</a> · <a href="/funding/areas/software">Software and platforms</a></p>
 
-**Search could be open, just like the Internet: open algorithms and software, many competing search services, and remuneration rights to pay the innovators.**
+When we want to search for something, billions of us turn to Google. Most people think that Google is just wonderful because it provides them with a valuable service for "free". They don't see that they do pay -- just indirectly, through the advertisers, who must in turn recoup that money from consumers. And the algorithms that decide what we see belong to one company and are mainly secret. It does not have to be this way: **search could be open, just like the Internet.**
 
-Google is a monopoly in search, and that is a problem. The root cause is costless copying (plus platform effects) combined with monopoly rights. The solution flows from the diagnosis: make these platforms open and have an open-compatible, market-oriented way to pay innovators (i.e. have [remuneration rights](/remuneration-rights)).
+Google is a monopoly in search, and that is a problem. The root cause is costless copying (plus platform effects) combined with monopoly rights. The solution flows from the diagnosis: make the platform open and have an open-compatible, market-oriented way to pay innovators (i.e. have [remuneration rights](/remuneration-rights)). That means open algorithms and software, many competing search services, and a fund that pays those who keep improving them.
 
 An open search would be achieved by:
 
