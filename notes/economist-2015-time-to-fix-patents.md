@@ -3,7 +3,7 @@ title: "Economist Article: Time to Fix Patents"
 created: 2015-08-08
 ---
 
-From [The Economist in 2015](http://www.economist.com/blog/leaders/21660522-ideas-fuel-economy-todays-patent-systems-are-rotten-way-rewarding-them-time-fix) (http://www.economist.com/node/21660559').
+From [The Economist in 2015](http://www.economist.com/news/leaders/21660522-ideas-fuel-economy-todays-patent-systems-are-rotten-way-rewarding-them-time-fix) (http://www.economist.com/node/21660559').
 
 Cites a lot of [[notes/boldrin-and-levine]]
 

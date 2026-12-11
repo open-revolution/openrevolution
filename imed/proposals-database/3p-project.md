@@ -105,13 +105,13 @@ project.
 
 **News and comment:**
 
-"'3P Project' WHO Bulletin Editorial Emphasises Urgent Need for R&D Funding Innovation." The Union. Accessed July 7, 2017. [http://www.theunion.org/news-centre/blog/3p-project-who-bulletin-editorial-emphasises-urgent-need-for-rd-innovation](http://www.theunion.org/news-centre/blog/3p-project-who-bulletin-editorial-emphasises-urgent-need-for-rd-innovation).
+"'3P Project' WHO Bulletin Editorial Emphasises Urgent Need for R&D Funding Innovation." The Union. Accessed July 7, 2017. [http://www.theunion.org/news-centre/news/3p-project-who-bulletin-editorial-emphasises-urgent-need-for-rd-innovation](http://www.theunion.org/news-centre/news/3p-project-who-bulletin-editorial-emphasises-urgent-need-for-rd-innovation).
 
 "Fundraiser -- 3P Project at Switzerland." Accessed July 7, 2017. [https://uncareer.net/vacancy/fundraiser-3p-project-86568](https://uncareer.net/vacancy/fundraiser-3p-project-86568).
 
 "The 3P Project: A New Approach to Developing Better Treatments for TB." Accessed July 7, 2017. [http://www.msfaccess.org/spotlight-on/3p-project-new-approach-developing-better-treatments-tb](http://www.msfaccess.org/spotlight-on/3p-project-new-approach-developing-better-treatments-tb).
 
-"The Union Presents '3P Project' to World Economic Forum on Africa." The Union. Accessed July 7, 2017. [http://www.theunion.org/news-centre/blog/the-union-presents-3p-project-to-world-economic-forum-on-africa](http://www.theunion.org/news-centre/blog/the-union-presents-3p-project-to-world-economic-forum-on-africa).
+"The Union Presents '3P Project' to World Economic Forum on Africa." The Union. Accessed July 7, 2017. [http://www.theunion.org/news-centre/news/the-union-presents-3p-project-to-world-economic-forum-on-africa](http://www.theunion.org/news-centre/news/the-union-presents-3p-project-to-world-economic-forum-on-africa).
 
 Grania Brigden, José Luis Castro, Lucica Ditiu, Glenda Gray, Debra Hanna, Marcus Low, Malebona Precious Matsoso, et al. "Tuberculosis and Antimicrobial Resistance -- New Models of Research and Development Needed." Bulletin of the World Health Organ 95 (2017): 317.
 

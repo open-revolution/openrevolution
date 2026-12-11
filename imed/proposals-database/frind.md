@@ -88,7 +88,7 @@ In the original proposal, FRiND was envisaged as becoming the dominant funder of
 
 EWG submission: "The Fund for R&D in Neglected Diseases (FRiND)." EWG submission, 2009. [http://www.who.int/phi/Novartis.pdf](http://www.who.int/phi/Novartis.pdf).
 
-CEWG submission: "FUND FOR RESEARCH AND DEVELOPMENT IN NEGLECTED DISEASES." CEWG submission, 2011. [http://www.who.int/phi/blog/phi\_20\_cewg\_FRiND\_en.pdf](http://www.who.int/phi/blog/phi_20_cewg_frind_en.pdf).
+CEWG submission: "FUND FOR RESEARCH AND DEVELOPMENT IN NEGLECTED DISEASES." CEWG submission, 2011. [http://www.who.int/phi/news/phi\_20\_cewg\_FRiND\_en.pdf](http://www.who.int/phi/news/phi_20_cewg_frind_en.pdf).
 
 **General information**:
 

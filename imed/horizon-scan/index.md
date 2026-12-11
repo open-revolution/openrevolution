@@ -281,7 +281,7 @@ Drummond, Michael. *Methods for the Economic Evaluation of Health Care Programme
 
 Faunce, Thomas Alured, and Hitoshi Nasu. “Three Proposals for Rewarding Novel Health Technologies Benefiting People Living in Poverty: A Comparative Analysis of Prize Funds, Health Impact Funds and a Cost-Effectiveness/ Competitive Tender Treaty.” *Public Health Ethics* 1 (2008).
 
-“Fund for Research and Development in Neglected Diseases.” CEWG submission, 2011. http://www.who.int/phi/blog/phi\_20\_cewg\_frind\_en.pdf.
+“Fund for Research and Development in Neglected Diseases.” CEWG submission, 2011. http://www.who.int/phi/news/phi\_20\_cewg\_frind\_en.pdf.
 
 “Geneva Technical Workshop on Proposals for a Cancer Innovation Fund (CIF) – Union for Affordable Cancer Treatment,” 2017. https://cancerunion.org/2017/02/01/101/.
 
@@ -335,7 +335,7 @@ Selma Stern, Simon Chorzelski, Laura Franken, Simon Völler, Heinrich Rentmeiste
 
 Stiglitz, Joseph E. “Economic Foundations of Intellectual Property Rights.” *Duke Law Journal* 57, no. 6 (2008): 1693–1724. doi:10.2307/40040630.
 
-“TDR \| New Approach Proposed for Funding and Managing Health Product R&D.” *WHO*. Accessed July 18, 2017. http://www.who.int/tdr/blog/2016/funding\_managing\_health\_product\_R\_D/en/.
+“TDR \| New Approach Proposed for Funding and Managing Health Product R&D.” *WHO*. Accessed July 18, 2017. http://www.who.int/tdr/news/2016/funding\_managing\_health\_product\_R\_D/en/.
 
 “THE 3P PROJECT. Better TB Treatment. Faster,” 2016. https://www.msfaccess.org/sites/default/files/TB\_briefing\_3P-2016\_EN.pdf.
 
