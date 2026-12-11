@@ -7,6 +7,8 @@ type: Blog
 layout: post
 ---
 
+[![The new home page: We dream of an open world.](/assets/news/2026-12-11-new-home-page.png)](/)
+
 Open Revolution is about an open world: a world in which information is openly and freely available to us all, and those who create it are paid.
 
 It began in 2018 as the site of the book. The book tells a high level story. Since then we have produced a lot of material: detailed open models for particular areas like medicine and news, and a variety of broader material about digital economics in general. Much of that material has been less accessible than it should be, either because it was unconsolidated or simply unpublished. This site is where it now lives.
@@ -14,6 +16,8 @@ It began in 2018 as the site of the book. The book tells a high level story. Sin
 Here is what is new.
 
 **The whole book, free to read online.** [The Open Revolution](/book) can now be read chapter by chapter, on a phone as well as a desk.
+
+[![The book page: The Open Revolution, rewriting the rules of the information age, with the cover.](/assets/news/2026-12-11-book-page.png)](/book)
 
 **Diginomics 101, with no sign-up.** The [seven lessons](/diginomics) on why digital is different are now open web pages.
 

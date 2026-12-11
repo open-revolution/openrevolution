@@ -607,3 +607,9 @@ html:has(link[rel="canonical"][href*="/notes/"]:not([href$="/notes/open-world-ma
 
 /* Search: highlighted matches stay readable (yellow marker, ink text) */
 .search-modal-highlight, .ais-Highlight-highlighted, .ais-Snippet-highlighted { background-color: var(--or-accent) !important; color: var(--or-ink); } /* the theme sets this with !important */
+
+/* Changelog: one column at the reading width, date above each entry (the theme's two-column grid left the text too narrow) */
+.changelog { max-width: 40rem; margin-left: auto; margin-right: auto; }
+.changelog-header, .changelog-entry { display: block; }
+.changelog-entry-meta { position: static; margin: 0 0 0.5rem; font-family: var(--or-label); color: var(--or-muted); }
+.changelog-entry-title { font-family: var(--or-display); font-weight: 400; }
