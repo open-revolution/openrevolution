@@ -8,8 +8,6 @@ authors: [rufus-pollock]
 
 **You could have an Open music system in the Netherlands and pay artists *more* than they receive now, for less than the cost of a bus ride each month.**
 
-*Music is the worked example here because it is the one the book works through. The same applies equally to other media. The figures are the book's, from 2015-18; revenues have grown since, which changes the sums but not the argument.*
-
 ## How content is funded today
 
 **By copyright: [monopoly rights](/funding/models/monopoly-rights).** Recordings, films and articles are owned, and people pay the owners for copies or for access. Total revenues for the worldwide music industry are around \$15 billion, but estimates suggest only about 13% of this goes to artists, whereas roughly a quarter is invested in marketing and promotion.
@@ -100,4 +98,4 @@ For news, the proposal is "Open News". This combines two parts:
 
 ---
 
-*This page is stitched from [Music to Our Ears](/book/music-to-our-ears), [Remuneration Rights](/remuneration-rights) and two 2017 posts on news. Figures are as given in the book, which cites its sources. The headings, the table and the linking sentences are new.*
+*Music is the worked example here because it is the one the book works through. The same applies equally to other media. The figures are the book's, from 2015-18; revenues have grown since, which changes the sums but not the argument. This page is stitched from [Music to Our Ears](/book/music-to-our-ears), [Remuneration Rights](/remuneration-rights) and two 2017 posts on news. Figures are as given in the book, which cites its sources. The headings, the table and the linking sentences are new.*

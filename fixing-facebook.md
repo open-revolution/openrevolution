@@ -6,11 +6,9 @@ authors: [rufus-pollock]
 
 <p class="book-nav"><a href="/open-world">Funding an open world</a> · <a href="/funding/areas/software">Software and platforms</a></p>
 
-*First version: July 2018, updated Sep 2018. Posted publicly in this form Jan 2020. This originated as a series of Q&As arising from the publication of [The Open Revolution][or] in June 2018.*
-
 ## Summary: Facebook could be open -- just like the Internet
 
-Facebook could be open just like the Internet. An open Facebook (or WeChat) which we dub "OpenSocial" would be be achieved by:
+**Facebook could be open just like the Internet.** An open Facebook (or WeChat) which we dub "OpenSocial" would be be achieved by:
 
 * Making the key protocols that underlie a social network like Facebook open along with high quality implementations in software (key protocols would include identity/profiles, friending, posting, feed).
   * Establishing a federated identity/profile database that is not owned or run by any one entity. This would be analogous to DNS for domain names on the Internet.
@@ -152,4 +150,4 @@ We want to make the marketplace "open" in the sense of owned by all / no-one, al
 
 ---
 
-*First published at [rufuspollock.com/fixing-facebook](https://rufuspollock.com/fixing-facebook). See also [Open Search](/open-search), [Platformnomics](/platformnomics) and [Funding software and platforms](/funding/areas/software).*
+*First version: July 2018, updated Sep 2018. Posted publicly in this form Jan 2020. This originated as a series of Q&As arising from the publication of [The Open Revolution][or] in June 2018. First published at [rufuspollock.com/fixing-facebook](https://rufuspollock.com/fixing-facebook). See also [Open Search](/open-search), [Platformnomics](/platformnomics) and [Funding software and platforms](/funding/areas/software).*

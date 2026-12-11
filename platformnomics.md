@@ -2,8 +2,6 @@
 title: "Platformnomics: Platforms, Platform Monopolies & How to Fix Them"
 ---
 
-*First version: Dec 2016, updated Feb 2018*
-
 <div class="img">
   <img src="/img/platformnomics/ubernomics-uber-lyft.jpg" />
 </div>
@@ -336,3 +334,6 @@ Uber drivers are providing rides for money. AirBnB hosts are renting their homes
 
 It's therefore time to "call time" on the "Sharing Economy" and just refer to these businesses as what they are: (digital) marketplaces.
 
+---
+
+*First version: Dec 2016, updated Feb 2018.*

@@ -8,8 +8,6 @@ authors: [rufus-pollock]
 
 **Today we pay for the research behind a medicine and for making the pill in a single price, protected by a patent. Pay for the two separately and we can have both access and innovation.**
 
-*This page brings together the work of the iMed project (Innovating Medicines Entrepreneurship and Delivery, 2017-18), in particular its white paper by Rufus Pollock, Rose Hadshar, Laurie Parma and Robert Hart.*
-
 ## How medicines are funded today
 
 ![Medicines today: taxpayers and the insured pay governments and insurers, who buy from the patent holder at one price per treatment covering research and manufacture together; with a fixed budget some patients are treated and others are not.](/assets/funding/models/medicines-today.svg)
@@ -119,4 +117,4 @@ Proposals of this kind have been made before: the Health Impact Fund of Aidan Ho
 
 ---
 
-*This page is stitched from the iMed white paper and presentation, the iMed review of funding mechanisms for medical innovation, [Remuneration Rights](/remuneration-rights) and [Making an Open World](/book/making-an-open-world). Figures are as given in the white paper (2017), which cites its sources.*
+*This page brings together the work of the iMed project (Innovating Medicines Entrepreneurship and Delivery, 2017-18), in particular its white paper by Rufus Pollock, Rose Hadshar, Laurie Parma and Robert Hart. It is stitched from the iMed white paper and presentation, the iMed review of funding mechanisms for medical innovation, [Remuneration Rights](/remuneration-rights) and [Making an Open World](/book/making-an-open-world). Figures are as given in the white paper (2017), which cites its sources.*
