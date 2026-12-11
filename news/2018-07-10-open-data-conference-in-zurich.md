@@ -1,5 +1,6 @@
 ---
 title: "Open Data Conference in Zurich"
+summary: "The bold ideas within the book are helping to reignite and refresh our personal and collective commitment to activism for a fair and sustainable information society."
 date: 2018-07-10
 slug: open-data-conference-in-zurich
 authors: [okfn]

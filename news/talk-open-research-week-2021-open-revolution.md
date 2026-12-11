@@ -1,5 +1,6 @@
 ---
 title: "Talk at The Open Research Week 2021: The Open Revolution - Making a radically fairer and free future"
+summary: "As part of The Open Research Week 2021 I presented my talk 'The Open Revolution: Making a radically fairer and free future'."
 date: 2021-02-09
 authors: [rufus-pollock]
 type: Blog

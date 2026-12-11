@@ -1,5 +1,6 @@
 ---
 title: "The essential tension: access against innovation"
+summary: "Lots of access against lots of innovation, from hippiedom to hyper monopoly capitalism. Are we stuck somewhere on this line?"
 date: 2023-05-23
 authors: [rufus-pollock]
 type: Blog

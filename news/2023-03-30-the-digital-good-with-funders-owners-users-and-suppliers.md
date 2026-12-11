@@ -1,5 +1,6 @@
 ---
 title: "The digital good, with its funders, owners, users and suppliers"
+summary: "The digital good at the centre, with suppliers, users, entrepreneur / owners and funders around it, and the sources of value in different models."
 date: 2023-03-30
 authors: [rufus-pollock]
 type: Blog

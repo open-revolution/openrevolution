@@ -1,5 +1,6 @@
 ---
 title: "Western Union and the election of 1876: what an information monopoly can do"
+summary: "Our story begins more than a century ago in the first glimmering light of the modern information age. It revolves around the telegraph – the 'Internet of the Victorian Age'."
 date: 2015-08-14
 authors: [rufus-pollock]
 type: Blog

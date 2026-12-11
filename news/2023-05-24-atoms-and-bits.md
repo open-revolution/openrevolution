@@ -1,5 +1,6 @@
 ---
 title: "Atoms and bits: facts of nature and social rules"
+summary: "Atoms: exclusive use, costly copying. Bits: non-exclusive use, costless copying. Facts of nature against social rules."
 date: 2023-05-24
 authors: [rufus-pollock]
 type: Blog

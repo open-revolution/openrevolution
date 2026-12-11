@@ -1,5 +1,6 @@
 ---
 title: "The payoffs: models placed by access against revenue"
+summary: "Models placed by access against revenue, and the access / quality trade-off: more access = lower prices = lower revenue = lower quality. However ..."
 date: 2023-03-30
 authors: [rufus-pollock]
 type: Blog

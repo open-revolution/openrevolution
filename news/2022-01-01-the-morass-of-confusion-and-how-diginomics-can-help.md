@@ -1,5 +1,6 @@
 ---
 title: "The morass of confusion, and how Diginomics can help"
+summary: "An early Diginomics brainstorm: the needs, the morass of confusion that blocks action, and the plate tec(h)tonics of the tech/info economy."
 date: 2022-01-01
 authors: [rufus-pollock]
 type: Blog

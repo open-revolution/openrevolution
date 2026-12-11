@@ -1,5 +1,6 @@
 ---
 title: "The Open Revolution: the vital struggle of open vs closed, free vs unfree"
+summary: "Today, in a digital age, who owns information controls the future, and we face a fundamental choice between Open and Closed."
 date: 2018-06-12
 slug: the-open-revolution-vital-struggle-of-open-vs-closed
 authors: [boingboing]

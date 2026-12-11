@@ -1,5 +1,6 @@
 ---
 title: "Information and Platform Coops: Collective Funding of Information Goods from Software to Platforms to Medicines"
+summary: "Information Coops are a bottom-up version of the state-coordinated funding model. In an information coop individuals voluntarily pool resources to fund information goods such as music, medicines or software."
 date: 2017-01-11
 authors: [rufus-pollock]
 type: Blog

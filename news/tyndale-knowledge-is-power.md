@@ -1,5 +1,6 @@
 ---
 title: "Knowledge is Power: William Tyndale, the printing press and the first information revolution"
+summary: "Tyndale's translation was a radical act directly threatening the established order of the Church. It was radical because it made the 'word of God' available to anyone who could read."
 date: 2015-06-13
 authors: [rufus-pollock]
 type: Blog

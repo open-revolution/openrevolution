@@ -1,5 +1,6 @@
 ---
 title: "From Open Revolution to Diginomics: a major evolution of the project is underway"
+summary: "We are evolving Open Revolution to Diginomics. This evolution reflects our broadening mission to share tools and insights for the distinct economics of the digital age ('diginomics')."
 date: 2023-01-05
 authors: [ rufus-pollock, theo-cox ]
 type: Blog

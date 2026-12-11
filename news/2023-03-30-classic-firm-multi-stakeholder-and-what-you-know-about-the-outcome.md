@@ -1,5 +1,6 @@
 ---
 title: "Classic firm, multi-stakeholder, and what you know about the outcome"
+summary: "Complexity of production, output uncertainty against input complexity, and four cases: pay for inputs, pay for outputs, pay for results, pay for effort."
 date: 2023-03-30
 authors: [rufus-pollock]
 type: Blog

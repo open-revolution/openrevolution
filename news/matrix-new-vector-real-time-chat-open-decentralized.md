@@ -1,5 +1,6 @@
 ---
 title: "Matrix and Element: a case study of funding an open protocol for real time chat"
+summary: "Matrix is a distributed comms protocol for real-time chat that looks like it is taking off. This post is about the mundane but central question of how did this stuff get funded."
 date: 2021-11-07
 authors: [rufus-pollock]
 type: Blog

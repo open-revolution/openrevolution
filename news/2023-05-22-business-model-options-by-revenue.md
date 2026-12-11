@@ -1,5 +1,6 @@
 ---
 title: "Business model options, laid out by revenue"
+summary: "Proprietary and open business models, each built from the same revenue options: user fees, public funding, third-party support, complementary services."
 date: 2023-05-22
 authors: [rufus-pollock]
 type: Blog

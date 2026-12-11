@@ -1,5 +1,6 @@
 ---
 title: "The Monopolists are Happy"
+summary: "The Open Revolution is covered in Der Freitag under the title 'The Monopolists are Happy'."
 date: 2018-07-04
 slug: the-monopolists-are-happy
 authors: [rufus-pollock]

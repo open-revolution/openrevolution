@@ -1,5 +1,6 @@
 ---
 title: "Criteria for a public-interest database: total value = use x quality - cost"
+summary: "Total value = (approx) amount of use x quality - cost of production, the criteria that feed each, and the tensions between them."
 date: 2023-05-09
 authors: [rufus-pollock]
 type: Blog

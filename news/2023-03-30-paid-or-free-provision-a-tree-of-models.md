@@ -1,5 +1,6 @@
 ---
 title: "Paid or free provision: a tree of models"
+summary: "Two early trees of models, starting from one question: paid or free provision?"
 date: 2023-03-30
 authors: [rufus-pollock]
 type: Blog

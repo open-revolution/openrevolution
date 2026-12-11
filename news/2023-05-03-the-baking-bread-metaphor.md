@@ -1,5 +1,6 @@
 ---
 title: "The baking bread metaphor: ingredients and types of bread"
+summary: "Types of bread are models; ingredients are building blocks. There are a few fundamental types of bread, and then lots of variants."
 date: 2023-05-03
 authors: [rufus-pollock]
 type: Blog

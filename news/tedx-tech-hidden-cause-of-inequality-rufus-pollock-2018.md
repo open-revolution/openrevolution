@@ -1,5 +1,6 @@
 ---
 title: "Digital Tech + Exclusive Ownership: the Hidden Source of Inequality and Instability"
+summary: "Today I want to talk to you about the hidden cause of growing inequality."
 date: 2018-04-22
 type: Blog
 layout: post

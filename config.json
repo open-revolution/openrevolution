@@ -57,6 +57,10 @@
         "name": "Book"
       },
       {
+        "href": "/news",
+        "name": "Blog"
+      },
+      {
         "href": "/library",
         "name": "Library"
       },
@@ -66,6 +70,7 @@
       }
     ]
   },
+  "enableSearch": true,
   "showSidebar": false,
   "showToc": false,
   "showBacklinks": false,

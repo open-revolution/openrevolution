@@ -1,5 +1,6 @@
 ---
 title: "Revenue source, revenue model, legal structure, supplier remuneration"
+summary: "Four columns, each a choice: revenue source, revenue model, legal structure and supplier remuneration mechanism."
 date: 2023-03-30
 authors: [rufus-pollock]
 type: Blog

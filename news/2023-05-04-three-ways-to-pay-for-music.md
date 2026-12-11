@@ -1,5 +1,6 @@
 ---
 title: "Three ways to pay for music: selected input, defined output, undefined output"
+summary: "Pay musicians, specify the music, or let the market decide: what each way of paying requires, and when each is good."
 date: 2023-05-04
 authors: [rufus-pollock]
 type: Blog

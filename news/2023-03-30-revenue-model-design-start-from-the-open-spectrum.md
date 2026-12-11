@@ -1,5 +1,6 @@
 ---
 title: "Revenue model design: start from where you want to be on the open spectrum"
+summary: "Revenue model design in three steps, starting from where you want to be on the open spectrum: closed, semi-open or fully open."
 date: 2023-03-30
 authors: [rufus-pollock]
 type: Blog

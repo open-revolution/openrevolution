@@ -1,5 +1,6 @@
 ---
 title: "Intellectual property as theft"
+summary: "The argument that the intellectual property rights that currently prevail are problematic for the digital economy has been made before, and is forcefully made again here."
 date: 2018-06-21
 slug: intellectual-property-as-theft
 authors: [elightenmenteco]

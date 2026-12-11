@@ -1,5 +1,6 @@
 ---
 title: "Linux, Android and open software: how the most used software in the world gets made and paid for"
+summary: "In 2017 more than a billion smartphones will be shipped to users everywhere from Bangladesh to Boston. Four out of every five of those phones will run the Android operating system."
 date: 2017-02-25
 authors: [rufus-pollock]
 type: Blog

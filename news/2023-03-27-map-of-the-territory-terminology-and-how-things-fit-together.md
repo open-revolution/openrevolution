@@ -1,5 +1,6 @@
 ---
 title: "Map of the territory: terminology and how things fit together"
+summary: "A brainstorm on terminology: business models decompose into building blocks, assemble into types, and are evaluated against features that sum up to outcomes."
 date: 2023-03-27
 authors: [rufus-pollock]
 type: Blog

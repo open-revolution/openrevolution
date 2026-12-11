@@ -1,5 +1,6 @@
 ---
 title: "The Wizard and the Three Dukes: a fairy tale about sharing and magic"
+summary: "Once upon a time, in the Land of Illyria a wise King had three sons. As he grew old he divided his Kingdom into three equal parts and gave one part to each of them."
 date: 2016-07-04
 authors: [rufus-pollock]
 type: Blog

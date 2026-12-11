@@ -1,5 +1,6 @@
 ---
 title: "The Problem with Facebook and Google is Monopoly not Privacy"
+summary: "Limiting Facebook and Google's access to personal data of users would make no difference to their monopoly power, or reduce the harmful effects of that power on innovation and freedom."
 date: 2018-07-31
 slug: facebook-and-google-need-fewer-controls-not-more
 authors: [rufus-pollock]
