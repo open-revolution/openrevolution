@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the money-flow pairs (today and open) for /open-world (music) and /funding/areas/software."""
+"""Generate the money-flow pairs (today and open) for /open-world (music), /funding/areas/software and /open-search."""
 import sys, os
 
 INK = "var(--or-ink, #1c1b19)"
@@ -185,10 +185,48 @@ def software(open_):
     return d
 
 
+def search(open_):
+    pid = "ow-search-open" if open_ else "ow-search-today"
+    if open_:
+        label = ("Search in an open world. Advertisers pay search services, of which there are many, competing, each running its own servers. A common payment, through taxes or a levy, goes into a remuneration fund, "
+                 "which pays those who write the search algorithms and software by how much they are used. The algorithms and software are open: anyone can use and build on them.")
+    else:
+        label = ("Search today. Advertisers pay Google, the dominant search service, for clicks, and pass the cost on to everyone in higher prices. Google keeps the money in-house. Its search algorithms and software are proprietary and mainly secret: "
+                 "only Google can use them; rivals, developers and everyone else are shut out.")
+    d = D(pid, label, 586)
+    r1, r2, r3, r4 = ROWS
+    lc, rc = colc(LX, LW), colc(RX, RW)
+    d.tag(LX, r1 - 12, "Where the money comes from")
+    d.tag(LX, r4 - 12, "Who can use it")
+    d.box(LX, r1, LW, "Advertisers", "pass the cost on in prices", "same")
+    if open_:
+        d.box(RX, r1, RW, "Everyone", "a common payment", "same")
+        d.box(RX, r2, RW, "Remuneration fund", "an independent fund", "new")
+        d.arrow([(rc, r1 + H), (rc, r2 - 2)], "money", ["taxes or", "a levy"], rc + 10, r1 + H + 32)
+        d.arrow([(rc, r2 + H), (rc, r3 - 2)], "money", ["shared out", "by use"], rc + 10, r2 + H + 32)
+        d.box(LX, r2, LW, "Search services", "many, competing", "new")
+        d.arrow([(lc, r1 + H), (lc, r2 - 2)], "money", ["pay for clicks"], lc + 10, r1 + H + 42)
+        d.box(LX, r3, 460, "Those who write the algorithms and software", "hold remuneration rights; the code is open")
+        d.box(LX, r4, 460, "Anyone", "run a search service, or build on it", "new")
+        d.arrow([(240, r3 + H), (240, r4 - 2)], "access", ["open to all"], 250, r3 + H + 42)
+    else:
+        d.box(RX, r1, RW, "Everyone", "pays through higher prices", "same")
+        d.box(LX, r2, LW, "Google", "the dominant search service")
+        d.arrow([(lc, r1 + H), (lc, r2 - 2)], "money", ["pay for clicks"], lc + 10, r1 + H + 42)
+        d.arrow([(lc, r2 + H), (lc, r3 - 2)], "money", ["kept in-house"], lc + 10, r2 + H + 42)
+        d.box(LX, r3, 460, "Google's algorithms and software", "proprietary and mainly secret")
+        d.box(LX, r4, LW, "Only Google", "can use them")
+        d.box(RX, r4, RW, "Everyone else", "rivals, developers, you", "closed")
+        d.arrow([(lc, r3 + H), (lc, r4 - 2)], "access", ["its own"], lc + 10, r3 + H + 42)
+        d.arrow([(rc, r3 + H), (rc, r4 - 14)], "access", ["shut out"], rc + 10, r3 + H + 42, bar=True)
+    d.legend(572, [("money", "money"), ("access", "the code"), ("same", "same in both"), ("new", "new")])
+    return d
+
+
 if __name__ == "__main__":
     outdir = sys.argv[1]
     os.makedirs(outdir, exist_ok=True)
-    for fn, open_, name in [(music, False, "music-today"), (music, True, "music-open"), (software, False, "software-today"), (software, True, "software-open")]:
+    for fn, open_, name in [(music, False, "music-today"), (music, True, "music-open"), (software, False, "software-today"), (software, True, "software-open"), (search, False, "search-today"), (search, True, "search-open")]:
         d = fn(open_)
         with open(os.path.join(outdir, name + ".svg"), "w") as f:
             f.write(d.svg(standalone=True) + "\n")

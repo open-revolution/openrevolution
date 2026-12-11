@@ -9,6 +9,7 @@ Essays, talks, cases and working notes on the open information society and the e
 * [The Magical Apple Tree: the digital economy as a fairy tale](/magical-apple-tree)
 * [Platformnomics: Platforms, Platform Monopolies & How to Fix Them](/platformnomics)
 * [Fixing Facebook: How to Resolve the Facebook Monopoly and Make the Social Network Open (Again)](/fixing-facebook)
+* [Open Search: How to Resolve the Google Monopoly and Make Search Open](/open-search)
 * [Remuneration Rights](/remuneration-rights)
 * [Kronos Effect](/kronos-effect)
 * [The Problem with Facebook and Google is Monopoly not Privacy](/news/2018-07-31-facebook-and-google-need-fewer-controls-not-more) (2018)

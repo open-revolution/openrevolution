@@ -152,4 +152,4 @@ We want to make the marketplace "open" in the sense of owned by all / no-one, al
 
 ---
 
-*First published at [rufuspollock.com/fixing-facebook](https://rufuspollock.com/fixing-facebook). See also [Platformnomics](/platformnomics) and [Funding software and platforms](/funding/areas/software).*
+*First published at [rufuspollock.com/fixing-facebook](https://rufuspollock.com/fixing-facebook). See also [Open Search](/open-search), [Platformnomics](/platformnomics) and [Funding software and platforms](/funding/areas/software).*
