@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the money-flow pairs (today and open) for /open-world (music), /funding/areas/software and /open-search."""
+"""Generate the money-flow pairs (today and open) for /open-world (music), /funding/areas/software and /open-search, plus the three-sided platform picture for /open-search."""
 import sys, os
 
 INK = "var(--or-ink, #1c1b19)"
@@ -223,10 +223,29 @@ def search(open_):
     return d
 
 
+def search_platform(_=None):
+    label = ("How search works: a three-sided platform. Content providers (websites, publishers, shops) supply pages, which the search engine crawls for free. Users search and give their attention; they get results with adverts alongside. "
+             "Advertisers pay the search engine for clicks. The search engine sits in the middle: it crawls, indexes and ranks the pages, and sells the attention. Only the advertisers pay money.")
+    d = D("ow-search-platform", label, 448)
+    r1, r2, r3 = ROWS[:3]
+    lc, rc = colc(LX, LW), colc(RX, RW)
+    d.tag(LX, r1 - 12, "Three sides, one platform in the middle")
+    d.box(LX, r1, LW, "Content providers", "websites, publishers, shops")
+    d.box(RX, r1, RW, "Advertisers", "want the users' attention")
+    d.box(LX, r2, 460, "Search engine", "crawls, indexes and ranks the pages; sells the attention")
+    d.box(LX, r3, 460, "Users", "search for free; pay with their attention")
+    d.arrow([(lc, r1 + H), (lc, r2 - 2)], "access", ["pages, crawled", "for free"], lc + 10, r1 + H + 32)
+    d.arrow([(rc, r1 + H), (rc, r2 - 2)], "money", ["pay for clicks"], rc + 10, r1 + H + 42)
+    d.arrow([(lc, r2 + H), (lc, r3 - 2)], "access", ["results, with", "adverts"], lc + 10, r2 + H + 32)
+    d.arrow([(rc, r3), (rc, r2 + H + 2)], "access", ["attention"], rc + 10, r2 + H + 42)
+    d.legend(434, [("money", "money"), ("access", "content and attention: no money")])
+    return d
+
+
 if __name__ == "__main__":
     outdir = sys.argv[1]
     os.makedirs(outdir, exist_ok=True)
-    for fn, open_, name in [(music, False, "music-today"), (music, True, "music-open"), (software, False, "software-today"), (software, True, "software-open"), (search, False, "search-today"), (search, True, "search-open")]:
+    for fn, open_, name in [(music, False, "music-today"), (music, True, "music-open"), (software, False, "software-today"), (software, True, "software-open"), (search, False, "search-today"), (search, True, "search-open"), (search_platform, None, "search-platform")]:
         d = fn(open_)
         with open(os.path.join(outdir, name + ".svg"), "w") as f:
             f.write(d.svg(standalone=True) + "\n")
