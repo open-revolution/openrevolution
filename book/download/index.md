@@ -16,3 +16,5 @@ The book is free. Leave your email if you'd like to hear when there is new writi
 <p class="text-sm">Send me the Open Revolution newsletter, including news about the book. Unsubscribe at any time. <a href="https://lifeitself.org/privacy-policy">Privacy policy</a></p>
 
 **No thanks, just download:** [PDF](/media/open-revolution.pdf) · [ePub](/media/open-revolution.epub)
+
+The book is free to read and share. If you value it, [pay what you can](https://buy.stripe.com/14AeVdeyW6RAfkbc4qds40e) to support the work.

@@ -59,6 +59,7 @@ layout: plain
           <li><span><span class="or-fmt">PDF</span><span class="or-price">$0</span></span><a href="/book/download" class="or-button">Download PDF</a></li>
           <li><span><span class="or-fmt">ePUB</span><span class="or-price">$0</span></span><a href="/book/download" class="or-button">Download ePUB</a></li>
         </ul>
+        <p class="or-aside">Free to read and share. If you value it, <a href="https://buy.stripe.com/14AeVdeyW6RAfkbc4qds40e" class="font-medium text-gray-900">pay what you can</a> to support the work.</p>
       </div>
       <div>
         <h3>Buy the Book</h3>
