@@ -1,20 +1,18 @@
 ---
 title: Download The Open Revolution
-description: The Open Revolution by Rufus Pollock is free to download as a PDF or ePub.
+description: The Open Revolution by Rufus Pollock is free. Leave your email and we'll send you the PDF and ePub.
 ---
 
-The book is free. Leave your email if you'd like to hear when there is new writing from Rufus Pollock. It's optional.
+The book is totally free. Leave your email and we'll send you the PDF and ePub.
 
-<form method="post" action="https://mailer.lifeitself.org/newsletter/v1" class="or-signup">
+<form method="post" action="https://mailer.lifeitself.org/subscribe" class="or-signup">
   <label for="or-email-d" class="sr-only">Email address</label>
   <input id="or-email-d" name="email" type="email" autocomplete="email" required placeholder="Enter your email">
-  <input type="hidden" name="target" value="open-revolution">
+  <input type="hidden" name="subscription" value="open-revolution-book">
   <input type="hidden" name="redirect" value="https://openrevolution.net/book/download/thanks">
-  <button type="submit">Send me new writing</button>
+  <button type="submit">Send me the book</button>
 </form>
 
-<p class="text-sm">Send me the Open Revolution newsletter, including news about the book. Unsubscribe at any time. <a href="https://lifeitself.org/privacy-policy">Privacy policy</a></p>
+<p class="text-sm">There's no obligation. If you'd like to contribute, you can give what you want now, or pay what feels right in a month, once you've had a chance to read it: we'll remind you once, and only once. No newsletters unless you ask. <a href="https://lifeitself.org/privacy-policy">Privacy policy</a></p>
 
-**No thanks, just download:** [PDF](/media/open-revolution.pdf) · [ePub](/media/open-revolution.epub)
-
-The book is free to read and share. If you value it, [pay what you can](https://buy.stripe.com/14AeVdeyW6RAfkbc4qds40e) to support the work.
+Prefer to read in your browser? [Read it online](/book/prologue).

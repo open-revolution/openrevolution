@@ -16,7 +16,7 @@ Or get the same course as one lesson a day in your inbox:
   <input type="hidden" name="subscription" value="diginomics-101">
   <input type="hidden" name="redirect" value="https://openrevolution.net/diginomics/thanks">
   <button type="submit" class="w-full max-w-xs rounded-md border border-transparent bg-gray-700 px-6 py-2 text-base font-medium text-white shadow-sm hover:bg-gray-900">Send me Lesson #1</button>
-  <p class="text-sm text-gray-500">One lesson a day for a week, from Rufus Pollock. Unsubscribe at any time. <a href="https://lifeitself.org/privacy-policy">Privacy policy</a></p>
+  <p class="text-sm text-gray-500">One lesson a day for a week, from Rufus Pollock. You'll also get the Open Revolution newsletter. Unsubscribe from either at any time. <a href="https://lifeitself.org/privacy-policy">Privacy policy</a></p>
 </form>
 
 ## What you will learn
