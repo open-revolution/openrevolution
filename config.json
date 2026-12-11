@@ -68,6 +68,12 @@
         "href": "/about",
         "name": "About"
       }
+    ],
+    "social": [
+      {
+        "label": "youtube",
+        "href": "https://www.youtube.com/@open-revolution"
+      }
     ]
   },
   "enableSearch": true,

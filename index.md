@@ -9,7 +9,7 @@ layout: plain
 <p class="or-hero-stand">A world in which information is openly and freely available to us all, and those who create it are paid.</p>
 <div class="or-actions"><a href="/vision" class="or-button">Read the Vision</a><a href="#join" class="or-button or-button--quiet">Help us make it happen</a></div>
 </div><div class="or-hero-art"><img src="/img/dandelion-tall.png" width="1300" height="1903" alt="A dandelion letting go of its seeds, among ones and zeros"></div></div></section><section class="or-band"><div class="or-wrap or-two">
-<div><iframe class="or-video" width="560" height="315" src="https://www.youtube.com/embed/6V6x7jySLvc?start=6" title="The hidden cause of growing inequality: Rufus Pollock at TEDx" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div><iframe class="or-video" width="560" height="315" src="https://www.youtube.com/embed/CWMYDiFn224?start=6" title="The hidden cause of growing inequality: Rufus Pollock at TEDx" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <div><p class="or-label">Watch the talk</p><h2>The hidden cause of growing inequality</h2><p>Digital technology lets us copy information at no cost. Old rules of exclusive ownership turn that into monopoly and growing inequality. Rufus Pollock at TEDx, with the story of Mr Frisbee and the magical apple tree.</p><p class="or-more"><a href="/tedx">Read the talk »</a></p></div>
 </div></section><section class="or-band"><div class="or-wrap">
 <h2 class="or-h2">As we enter a digital, information age we face a fundamental choice: open or closed.</h2>

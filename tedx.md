@@ -3,7 +3,7 @@ title: "The hidden cause of growing inequality"
 description: "Rufus Pollock's TEDx talk (2018): digital technology plus exclusive ownership is driving inequality and instability, and the fix is new rules for the digital economy. Watch the talk and read the full script."
 ---
 
-<iframe class="or-video" width="560" height="315" src="https://www.youtube.com/embed/6V6x7jySLvc?start=6" title="The hidden cause of growing inequality: Rufus Pollock at TEDx" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe class="or-video" width="560" height="315" src="https://www.youtube.com/embed/CWMYDiFn224?start=6" title="The hidden cause of growing inequality: Rufus Pollock at TEDx" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 *Rufus Pollock at TEDx, 2018. Below is the script of the talk, which tells the story of Mr Frisbee and the magical apple tree. Want more? [Read the book](/book) or take [Diginomics 101](/diginomics), seven short lessons.*
 
