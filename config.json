@@ -4,6 +4,7 @@
   "favicon": "/img/seed-icon.png",
   "showLogo": true,
   "analytics": "G-SZTB5WW5H4",
+  "head": "<script>window.orTurnstile=function(){var r=function(){document.querySelectorAll('form[action^=\"https://mailer.lifeitself.org/newsletter/v1\"],form[action^=\"https://mailer.lifeitself.org/subscribe\"]').forEach(function(f){if(f.querySelector('.or-turnstile'))return;var d=document.createElement('div');d.className='or-turnstile';d.style.cssText='position:absolute;flex:0 0 100%';f.appendChild(d);turnstile.render(d,{sitekey:'0x4AAAAAAGqnB3om31Htagc9',action:'signup',appearance:'interaction-only','before-interactive-callback':function(){d.style.position='static'}})})};r();new MutationObserver(r).observe(document.body,{childList:true,subtree:true})};</script><script src=\"https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=orTurnstile\" async defer></script>",
   "theme": {
     "defaultMode": "light",
     "showModeSwitch": false
